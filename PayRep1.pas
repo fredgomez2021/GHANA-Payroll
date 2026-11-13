@@ -262,8 +262,7 @@ begin
       ADODataSet2.Close;
       ADODataSet2.CommandText := 'SELECT ISNULL(EmailAdd1,'''') AS EmpEmail, Date_Hired, GhCardNumber, ATM_Number, NameOnAccount, BankName, BankBranch ' +
         'FROM dtaEmployees ' +
-        'WHERE Emp_Status = ''ACTIVE'' ' +
-        'AND ProcessIncluded = 1 ' +
+        'WHERE ProcessIncluded = 1 ' +
         'AND Employee_PIN = ' + AdoDataSet1.FieldByName('Employee_PIN').AsString;
 
       ADODataSet2.Open;

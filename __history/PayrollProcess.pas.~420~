@@ -489,7 +489,7 @@ begin
     ADODataSet1.CommandText := 'SELECT * FROM dtaEmployees (nolock) WHERE Emp_status = ''ACTIVE'' '+
       'AND ProcessIncluded = 1 ' +
 //      'AND employee_pin = 2330200 ' +
-      'AND employee_pin = 2330558 ' +
+//      'AND employee_pin = 2330755 ' +
       'ORDER BY EMPLOYEE_NAME';
   end;
 
@@ -748,530 +748,8 @@ begin
         end;
         ADODataSet2.Close;
 
-        {
-        // Check if monthly_rate > 0 for non-keyers //
-        if (ADODataSet1.FieldByName('Monthly_rate').Value > 0)
-          and (ADODataSet1.FieldByName('Primary_task_id').AsString = 'ADMIN') then
-        begin
-
-          vHoliday_Pay1 := 0;
-
-          if ADODataSet1.FieldByName('No_holiday').Value = FALSE then
-          begin
-            vSUP := FALSE;
-            // check job position code if SUP or TL
-            if not ADODataSet1.FieldByName('Job_position_code').IsNull then
-              if (ADODataSet1.FieldByName('Job_position_code').AsString = 'SUP') or
-                 (ADODataSet1.FieldByName('Job_position_code').AsString = 'GA') or
-                 (ADODataSet1.FieldByName('Job_position_code').AsString = 'TL') or
-                 (ADODataSet1.FieldByName('Job_position_code').AsString = 'PROJMGR') or
-                 (ADODataSet1.FieldByName('Job_position_code').AsString = 'PRODMGR') then
-                    vSUP := TRUE;
-            // extract data from dtaholiday_holiday //
-            ADODataSet2.CommandText := 'SELECT * FROM vwHoliday_Details WHERE Period1 = ' + sPeriod1;
-            ADODataSet2.Open;
-            if( ADODataSet2.RecordCount > 0 ) then
-            begin
-              ADODataSet2.First;
-              while not ADODataSet2.Eof do
-              begin
-                vDays := 1;
-                // check if the date_hired is less than the date of holiday
-                if not ADODataSet1.FieldByName('Date_Hired').IsNull then
-
-                  if ADODataSet1.FieldByName('Date_Hired').Value < ADODataSet2.FieldByName('HDate').Value then
-                  begin
-                    // compute for the holiday pay //
-                    //updated - april 30, 2007 //
-                    // check if monthly rate employees go to work during the holiday //
-                    if ADODataSet2.FieldByName('Holiday_type').AsString = 'Legal Holiday' then
-                    begin
-                        ADODataSet3.Close;
-                        ADODataSet3.CommandText := 'SELECT * FROM dtaTime_Summary WHERE Employee_PIN = ' +
-                          ADODataSet1.FieldByName('Employee_PIN').AsString + ' AND Work_date = ''' +
-                          ADODataSet2.FieldByName('HDate').AsString + '''';
-                        ADODataSet3.Open;
-
-                        if (ADODataSet3.RecordCount > 0) then
-                        begin
-                            vHoliday_Pay1 := vHoliday_Pay1 + ((ADODataSet1.FieldByName('Monthly_rate').Value / 21.75) * (vDays * ADODataSet2.FieldByName('Holiday_Rate').Value));
-                            vRate_Day1 := vRate_Month1 / 21.75;
-                        end
-                        else
-
-                          vNo_Holidays := vNo_Holidays - 1;
-                    end
-                    else
-                    begin
-
-                        ADODataSet3.Close;
-                        ADODataSet3.CommandText := 'SELECT * FROM dtaTime_Summary WHERE Employee_PIN = ' +
-                          ADODataSet1.FieldByName('Employee_PIN').AsString + ' AND Work_date = ''' +
-                          ADODataSet2.FieldByName('HDate').AsString + '''';
-                        ADODataSet3.Open;
-
-                        if (ADODataSet3.RecordCount > 0) then
-                        begin
-                            vHoliday_Pay1 := vHoliday_Pay1 + ((ADODataSet1.FieldByName('Monthly_rate').Value / 21.75) * (vDays * ADODataSet2.FieldByName('Holiday_Rate').Value));
-                            vRate_Day1 := vRate_Month1 / 21.75;
-                        end
-                        else
-
-                          vNo_Holidays := vNo_Holidays - 1;
-
-                      end;
-
-                  end;
-                ADODataSet2.Next;
-              end;
-            end;
-            ADODataSet2.Close;
-
-            vRate_Day1 := vRate_Month1 / 21.75;
-          end   // with_holiday
-          else
-            vNo_Holidays := 0;
-        end;
-
-        vNight_Diff_Hours := 0;
-        vNight_Diff_Hours_Hol2 := 0;
-        vBonus_Pay2 := 0;
-        vRev_Amt2 := 0;
-
-        if (ADODataSet1.FieldByName('Rate_hour').Value > 0) or
-          (ADODataSet1.FieldByName('Primary_task_id').AsString = 'ADMIN') then
-        begin
-
-          // added to allow overtime pay for monthly rate employees that are not Admin as primary task  - July 20, 2010
-          if ADODataSet1.FieldByName('Primary_task_id').AsString = 'ADMIN' then
-          begin
-            vRate_Hr2 := ADODataSet1.FieldByName('Rate_hour').Value
-          end
-          else if ADODataSet1.FieldByName('Monthly_rate').Value > 0 then
-          begin
-            // change number of working days from 21.667 to 21.74
-            vRate_Day1 := vRate_Month1 / 21.75;
-            vRate_Hr2 := vRate_Day1 / 8;
-          end;
-
-          // extract the summarized data from dtaTime_Summary
-          ADODataSet2.CommandText := 'SELECT ISNULL(SUM(Days_Work),0) AS tDays_Work,' +
-            'ISNULL(SUM(Regular_Hours),0) AS tReg_Hrs,' +
-            'ISNULL(SUM(Bonus_Pay_Day),0) AS tBonus_Pay, ' +
-            'ISNULL(SUM(Rev_Amt_Day),0) AS tRev_Amt ' +
-            'FROM dtaTime_Summary WHERE employee_pin = ' + ADODataSet1.FieldByName('Employee_PIN').AsString +
-            ' AND Work_Date BETWEEN ' + sPeriod1 + ' AND ' + sPeriod2 +
-            ' AND Regular_Hours IS NOT NULL ' +
-
-            'AND Actual_Out NOT IN (SELECT Actual_Out FROM dtaTime_Summary ' +
-              'WHERE Employee_PIN = ' + ADODataSet1.FieldByName('Employee_PIN').AsString + ' ' +
-              'AND Actual_Out IS NOT NULL ' +
-              ' AND Work_Date BETWEEN DATEADD(d,-5,' + sPeriod1 + ') AND DATEADD(d,-1,' + sPeriod1 + ') ) ';
-
-          //showmessage(adodataset2.commandtext);
-          ADODataSet2.Open;
-          if( ADODataSet2.RecordCount > 0 ) then
-          begin
-            vDays_Work2       := ADODataSet2.FieldByName('tDays_Work').Value;
-            vReg_Hrs2         := ADODataSet2.FieldByName('tReg_Hrs').Value;
-
-            if not ADODataSet1.FieldByName('Bonus_Allowed').IsNull then
-              if ADODataSet1.FieldByName('Bonus_Allowed').Value<>0 then
-                vBonus_Pay2       := ADODataSet2.FieldByName('tBonus_Pay').Value;
-            vRev_Amt2         := ADODataSet2.FieldByName('tRev_Amt').Value;
-
-            ADODataSet2.Close;
-            ADODataSet2.CommandText := 'SELECT DISTINCT Work_date' +
-              ' FROM dtaTime_Summary WHERE Employee_PIN = ' + ADODataSet1.FieldByName('Employee_PIN').AsString +
-              ' AND Work_date BETWEEN ' + sPeriod1 + ' AND ' + sPeriod2 +
-              ' AND Regular_hours IS NOT NULL';
-
-            ADODataSet2.Open;
-            if (ADODataSet2.RecordCount > 0) then
-              vDays_Work2 := ADODataSet2.RecordCount;
-
-          end;
-          ADODataSet2.Close;
-
-          // do a manual computation of night_diff hours from dtatime_detail
-          // due to failed computation of night_diff hours from EDS time extraction
-          ADODataSet2.CommandText := 'SELECT * FROM dtaTime_Detail WHERE employee_pin=' +
-            ADODataSet1.FieldByName('Employee_PIN').AsString +
-            ' AND actual_in BETWEEN ' + tPeriod1 + ' AND ' + tPeriod2 +
-            ' ORDER BY actual_in';
-          ADODataSet2.Open;
-
-        if( ADODataSet2.RecordCount > 0 ) then
-          while not ADODataSet2.Eof do
-          begin
-            // compute night diff hours //
-            // night is from 10pm to 6am //
-            if ((ADODataSet2.FieldByName('Actual_In').AsString>'') and (ADODataSet2.FieldByName('Actual_Out').AsString>'')) then
-            begin
-              myDate := StrToDateTime(ADODataSet2.FieldByName('Actual_In').AsString);
-              DecodeDateTime(myDate, myYear, myMonth, myDay, myHour, myMin, mySec, myMilli);
-              myDate2 := StrToDateTime(ADODataSet2.FieldByName('Actual_Out').AsString);
-              DecodeDateTime(myDate2, myYear2, myMonth2, myDay2, myHour2, myMin2, mySec2, myMilli2);
-
-              fromDate := EncodeDateTime(myYear, myMonth, myDay, 22, 00, 00, 00);
-              toDate := EncodeDateTime(myYear2, myMonth2, myDay2, 6, 00, 00, 00);
-
-              // check if actual-in start at 0-6 hours, then decrement the date
-              if( myHour < 10 ) then
-              begin
-                fromDate := IncDay(fromDate,-1);
-              end;
-
-              isNightDiff := false;
-              if( (fromDate >= myDate) and (fromDate <= myDate2) ) then isNightDiff := true;
-              if( (toDate >= myDate) and (toDate <= myDate2) ) then isNightDiff := true;
-              if( (myDate >= fromDate) and (myDate2 <= toDate) ) then isNightDiff := true;
-
-              if (IsNightDiff) then
-              begin
-                // compute nightdiff
-                // check if actual in is less than 10pm but not less than 6am
-                // then, set the time 10pm
-                if ( (((myHour*60)+myMin) < (22*60)) and (((myHour*60)+myMin) > (6*60)) ) then
-                  myDate := EncodeDateTime(myYear, myMonth, myDay, 22, 0, 0, 0);
-
-                // check if actual out greater than than 6am but not greater than 10pm
-                // then, set the time 6am
-                if ( (((myHour2*60)+myMin2) > (6*60)) and (((myHour2*60)+myMin2) < (22*60)) ) then
-                  myDate2 := EncodeDateTime(myYear2, myMonth2, myDay2, 6, 0, 0, 0);
-
-                // compute nightdiff
-                toDate := myDate2 - myDate;
-                DecodeDateTime(toDate, toYear, toMonth, toDay, toHour, toMin, toSec, toMilli);
-                vNight_Diff_Hours_Per_Day := 0;
-                vNight_Diff_Hours_Per_Day := toHour + (toMin/60);
-                vNight_Diff_Hours := vNight_Diff_Hours + StrToFloat(FloatToStrF(vNight_Diff_Hours_Per_Day,ffFixed,6,2));
-
-                //save to dtatime_detail (night_diff_hours_hol) if work date is holiday
-                //coded on Nov. 2, 2006
-                ADODataSet3.Close;
-                ADODataSet3.CommandText := 'SELECT * FROM dtaHoliday_Details WHERE HDate = ''' +
-                  ADODataSet2.FieldByName('Work_Date').AsString + '''';
-                ADODataSet3.Open;
-
-                // update the dtaTime_Detail
-                wID := ADODataSet2.FieldByName('Time_ID').AsString;
-
-                vNight_Diff_Hours_Hol2_Day := 0;
-                vNight_Diff_Hours_Hol2_Day1 := 0;
-
-                //start of checking date
-                if ADODataSet3.RecordCount > 0 then
-                begin
-                    vNight_Diff_Hours_Hol2_Day := vNight_Diff_Hours_Per_Day;
-
-                    vNight_Diff_Hours_Hol2_Day1 := vNight_Diff_Hours_Hol2_Day;
-                end;
-
-           //no holiday for keyers
-           if ADODataSet1.FieldByName('No_holiday').Value = FALSE then
-           begin
-               if (ADODataSet3.RecordCount > 0) then //or (ADODataSet5.RecordCount > 0)) then
-               begin
-                    SQL := 'UPDATE dtaTime_Detail SET ' +
-                      'Night_Diff_Hours = '+ FloatToStr(vNight_Diff_Hours_Per_Day) +
-                      ', Night_Diff_Hours_Hol = Night_Diff_Hours ' +
-                      ' WHERE Time_ID = '+ wID;
-                    ADOConnection1.Execute(SQL);
-
-                    SQL := 'SELECT isnull(sum(Night_Diff_Hours_Hol),0) as NDHol FROM dtaTime_Detail ' +
-                      ' WHERE Time_ID = '+ wID;
-
-                    ADODataSet4.Close;
-                    ADODataSet4.CommandText := SQL;
-                    ADODataSet4.Open;
-
-                    if (ADODataSet4.RecordCount > 0) then
-                      vNight_Diff_Hours_Hol2_Day1 := ADODataSet4.FieldByName('NDHol').Value
-                    else
-                      vNight_Diff_Hours_Hol2_Day1 := 0;
-
-
-                    // compute for night diff regular holiday
-                      ADODataSet4.Close;
-                      ADODataSet4.CommandText := 'SELECT * FROM dtaPayRates WHERE day_type = ''' +
-                        ADODataSet3.FieldByName('Holiday_Type').AsString + '''';
-                      ADODataSet4.Open;
-
-                      if ADODataSet4.RecordCount > 0 then
-                      begin
-
-                        vNight_Diff_Hours_Hol_Pay2 :=  vNight_Diff_Hours_Hol_Pay2 +
-                          (vNight_Diff_Hours_Hol2_Day1 * (vRate_Hr2 * ADODataSet4.FieldByName('nightdiff_reg').Value));
-
-                      end;
-
-                      vNight_Diff_Hours_Hol2 := vNight_Diff_Hours_Hol2 + vNight_Diff_Hours_Hol2_Day1;
-
-                end
-                else
-                begin
-                  SQL := 'UPDATE dtaTime_Detail SET ' +
-                    'Night_Diff_Hours = '+ FloatToStr(vNight_Diff_Hours_Per_Day) +
-                    'WHERE Time_ID = '+ wID;
-                  ADOConnection1.Execute(SQL);
-                end;
-
-           end;
-           // end of statement for no holiday keyers
-
-
-              //end of statement of checking if it is night diff
-              end;
-
-            // end of statement of checking if actual in and out are not equal to ''
-            end;
-            ADODataSet2.Next;
-          end;
-          ADODataSet2.Close;
-
-          //ADODataSet2.CommandText := 'SELECT ISNULL(SUM(OT),0) AS tOT FROM dtaTime_Summary WHERE AuthorizeOT = ''Yes'' AND employee_pin=' +
-          //  ADODataSet1.FieldByName('Employee_PIN').AsString + ' AND Work_Date BETWEEN ' + sPeriod1 + ' AND ' + sPeriod2;
-          //ADODataSet2.Open;
-          //if( ADODataSet2.RecordCount > 0 ) then
-          //  vOT_Hrs2 := ADODataSet2.FieldByName('tOT').Value;
-
-          //ADODataSet2.Close;
-
-          vHrs_Work2 := vReg_Hrs2 + vOT_Hrs2;
-
-          // holiday pay for keyers
-          vHoliday_Pay2 := 0;
-          vHolidayOT := 0;
-          vHolidayOTHrs := 0;
-
-          // extract data from dtaholiday_holiday //
-          ADODataSet2.CommandText := 'SELECT * FROM vwHoliday_Details WHERE Period1 = '+sPeriod1;
-          ADODataSet2.Open;
-          if( ADODataSet2.RecordCount > 0 ) then
-          begin
-            ADODataSet2.First;
-            while not ADODataSet2.Eof do
-            begin
-              vDays := 1;
-              // check if the date_hired is less than the date of holiday
-              if not ADODataSet1.FieldByName('Date_Hired').IsNull then
-                if ADODataSet1.FieldByName('Date_Hired').Value < ADODataSet2.FieldByName('HDate').Value then
-                begin
-                  // compute for the holiday pay //
-                  if ADODataSet2.FieldByName('Holiday_Type').AsString = 'Legal Holiday' then
-                  begin
-
-                    //removed as of 04/17/08 - to remove the policy
-                    //that if an employee did not go to work on the day before
-                    //the holiday and on that holiday, will not be paid.
-                    //****
-                    wDate := IncDay(ADODataSet2.FieldByName('HDate').Value, -1);
-
-                    ADODataSet3.Close;
-                    ADODataSet3.CommandText := 'SELECT * FROM dtaTime_Summary WHERE Work_date = ''' +
-                      DateTimeToStr(wDate) + ''' AND Employee_PIN = ' + ADODataSet1.FieldByName('Employee_PIN').AsString;
-                    ADODataSet3.Open;
-
-                    if ADODataSet3.RecordCount > 0 then
-                    begin
-
-                      vHol_Hrs2 := 8;
-
-
-                      //ADODataSet3.Close;
-                      //ADODataSet3.CommandText := 'SELECT * FROM dtaTime_Summary WHERE Work_date = ''' +
-                      //  ADODataSet2.FieldByName('HDate').AsString + ''' AND Employee_PIN = ' +
-                      //  ADODataSet1.FieldByName('Employee_PIN').AsString;
-                      //ADODataSet3.Open;
-
-                      holCOLA := holCOLA + 1;
-
-                    end
-
-                    else
-                    begin
-
-                      ADODataSet3.Close;
-                      ADODataSet3.CommandText := 'SELECT * FROM dtaTime_Summary WHERE Work_date = ''' +
-                        ADODataSet2.FieldByName('HDate').AsString + ''' AND Employee_PIN = ' +
-                        ADODataSet1.FieldByName('Employee_PIN').AsString;
-                      ADODataSet3.Open;
-
-                      if ADODataSet3.RecordCount > 0 then
-                      begin
-                        vHol_Hrs2 := 8;
-                        holCOLA := holCOLA + 1;
-                      end
-                      else
-                        vNo_Holidays := vNo_Holidays - 1;
-
-                    end;
-
-                  end
-                  else
-                  begin
-                    ADODataSet3.Close;
-                    ADODataSet3.CommandText := 'SELECT SUM(ISNULL(Regular_hours, 0)) AS tHolHours FROM dtaTime_Summary WHERE Employee_PIN = ' +
-                      ADODataSet1.FieldByName('Employee_PIN').AsString + ' AND Work_Date = ''' + ADODataSet2.FieldByName('HDATE').AsString + '''';
-                    ADODataSet3.Open;
-
-                    if ADODataSet3.RecordCount > 0 then
-                      if ADODataSet3.FieldByName('tHolHours').IsNull = true then
-                      begin
-                        vHol_Hrs2 := 0;
-                        vNo_Holidays := vNo_Holidays - 1;
-                      end
-                      else
-                        vHol_Hrs2 := ADODataSet3.FieldByName('tHolHours').Value;
-                   end;
-
-                  // forgot to check if the keyer reported for work on that day //
-                  //vPresent_on_Holiday := FALSE;
-
-                  //ADODataSet3.Close;
-                  //ADODataSet3.CommandText := 'SELECT * FROM dtaTime_Summary WHERE employee_pin = '+ADODataSet1.FieldByName('Employee_PIN').AsString +
-                    //' AND work_date = ''' +ADODataSet2.FieldByName('HDATE').AsString+ '''';
-                  //ADODataSet3.Open;
-
-                  //if ( ADODataSet3.RecordCount > 0 ) then vPresent_on_Holiday := TRUE;
-                  //ADODataSet3.Close;
-
-                  //if vPresent_on_Holiday then
-                  //begin
-
-                    // add holiday only if keyer reported to
-                    //ADODataSet3.Close;
-                    //ADODataSet3.CommandText := 'SELECT ISNULL(OT,0) AS tOT FROM dtaTime_Summary WHERE AuthorizeOT=''Yes'' AND employee_pin=' +
-                    //  ADODataSet1.FieldByName('Employee_PIN').AsString + ' AND work_date =''' + ADODataSet2.FieldByName('HDate').AsString + '''';
-                    //ADODataSet3.Open;
-
-                    ////edited - oct 25, 2006 due to different ot and night diff rates on holidays
-                    //if ( ADODataSet3.RecordCount > 0 ) then
-                    //begin
-                    //  vHolidayOT := ADODataSet3.FieldByName('tOT').Value;
-                    //  vHol_Hrs2 := vHol_Hrs2 + vHolidayOT;
-                    //end;
-                    //ADODataSet3.Close;
-
-                    ADODataSet3.Close;
-                    ADODataSet3.CommandText := 'SELECT * FROM dtaPayRates WHERE day_type = ''' + ADODataSet2.FieldByName('Holiday_Type').AsString + '''';
-                    ADODataSet3.Open;
-
-                    vHoliday_Pay2 := vHoliday_Pay2 + ((vHol_Hrs2-vHolidayOT) * vRate_Hr2 * ADODataSet2.FieldByName('Holiday_Rate').Value );
-
-                    vHolidayOT_Pay := vHolidayOT_Pay + (vHolidayOT * (ADODataSet3.FieldByName('overtime_rate').Value * vRate_Hr2));
-
-
-                    vHolidayOTHrs := vHolidayOTHrs + vHolidayOT;
-                    vHolidayHrs := vHolidayHrs + (vHol_Hrs2-vHolidayOT);
-
-                    vHol_Hrs2 := 0;
-                    vHolidayOT := 0;
-
-                    ADODataSet3.Close;
-                  //end;
-                end;
-              ADODataSet2.Next;
-            end;
-          end;
-          ADODataSet2.Close;
-
-        end;
-             }
 
         vBasic_Pay1 := vRate_Month1;
-
-        //vBasic_Pay2 := vRate_Month1;
-
-        {//vRate_Day1 := vRate_Month1 / 21.667;
-        if (ADODataSet1.FieldByName('Primary_task_id').AsString = 'ADMIN')
-          and (ADODataSet1.FieldByName('Rate_hour').Value = 0) then
-        begin
-          //if not vSUP then
-          vRate_Day1 := vRate_Month1 / 21;
-          vBasic_Pay1 := (vRate_Month1 / 2) - (vRate_Day1 * vDays_Absent1);
-        end
-        else if (ADODataSet1.FieldByName('Primary_task_id').AsString <> 'ADMIN')
-          and (ADODataSet1.FieldByName('Monthly_rate').Value > 0) then
-        begin
-          vBasic_Pay2 := (vRate_Month1 / 2) - (vRate_Day1 * vDays_Absent1);
-        end
-        else
-        begin
-          vBasic_Pay2 := vRate_Hr2 * vReg_Hrs2;
-        end; }
-
-        {
-        //no holiday for keyers - added on December 17, 2009 to compute no holiday for selected keyers
-        if ADODataSet1.FieldByName('No_holiday').Value = TRUE then
-        begin
-
-          vHoliday_Pay2 := 0;
-          vHolidayOT_Pay := 0;
-
-          vHolidayOTHrs := 0;
-          vHolidayHrs := 0;
-
-          vNight_Diff_Hours_Hol2 := 0;
-
-          vNo_Holidays := 0;
-
-
-          //vNight_Diff_Hours := 0;
-          vNight_Diff_Hours_Hol2_Day := 0;
-          vNight_Diff_Hours_Hol2_Day1 := 0;
-
-          vNight_Diff_Hours_Hol_Pay2 := 0;
-
-        end;
-
-
-        vDay_Off_Pay2 := (vDay_Off_Hrs2 * (vRate_Hr2 * 0.30));
-        vOTDayOffPay := (vDay_Off_OT * (vRate_Hr2 * 1.69));
-        vNDDayOffPay := (vDay_Off_ND * (vRate_Hr2 * 0.13));
-
-
-        if (ADODataSet1.FieldByName('Primary_task_id').AsString <> 'ADMIN') and
-          (ADODataSet1.FieldByName('Monthly_rate').Value > 0) then
-        begin
-          vOT_Pay2 := 0;
-          vOT_Hrs2 := 0;
-
-          vHolidayOT_Pay := 0;
-          vHolidayOTHrs := 0;
-        end
-        else
-        begin
-          vOT_Pay2 := (vRate_Hr2 * 1.25) * (vOT_Hrs2 - vHolidayOTHrs - vDay_Off_OT);    // as of 3/20/06
-          vOT_Hrs2 := vOT_Hrs2 - vHolidayOTHrs - vDay_Off_OT;
-        end;
-
-        if( vNight_Diff = TRUE ) then
-        begin
-          vNight_Diff_Pay2 := ((vRate_Hr2 * 0.10) * (vNight_Diff_Hours - vNight_Diff_Hours_Hol2 - vDay_Off_ND));
-          vNight_Diff_Hours := vNight_Diff_Hours - vNight_Diff_Hours_Hol2 - vDay_Off_ND;
-        end
-        else
-        begin
-          vNight_Diff_Hours := 0;
-          vNight_Diff_Hours_Hol2 := 0;
-          vNight_Diff_Pay2 := 0;
-          vNight_Diff_Hours_Hol_Pay2 := 0;
-        end;
-
-        if (vNight_Diff_Hours < 0) then
-        begin
-          vNight_Diff_Pay2 := 0;
-          vNight_Diff_Hours := 0;
-        end;
-        ADODataSet2.Close;
-
-
-        vUnearned_Pay := vBonus_Pay2;
-        if vBonus_Pay2 < 0 then
-          vBonus_Pay2 := 0;
-        }
 
         vGross_Pay := vBasic_Pay1 + vHoliday_Pay1 +
                       vBasic_Pay2 + vHoliday_Pay2 + vOt_Pay2 + vCOLA2 + vDay_Off_Pay2 + vNight_Diff_Pay2 + vBonus_Pay2 +
@@ -1380,50 +858,6 @@ begin
         vPrev_MPF_EE := 0;
         vPrev_MPF_ER := 0;
 
-        // check previous sss and philhealth
-        {if(day=16) then
-        begin
-          vPrev_Period := StringReplace(sPeriod1,'/16/','/1/',[rfReplaceAll]);
-          ADODataSet2.CommandText := 'SELECT * FROM dtaPayrollProcess WHERE (Employee_PIN = ' + ADODataSet1.FieldByName('Employee_PIN').AsString + ') AND (Period1 = ' + vPrev_Period + ')';
-          ADODataSet2.Open;
-          if( ADODataSet2.RecordCount > 0 ) then
-          begin
-            ADODataSet2.First;
-            if Not ADODataSet2.FieldByName('gross_pay').IsNull then
-              vPrev_Gross_Pay := ADODataSet2.FieldByName('gross_pay').Value;
-            if Not ADODataSet2.FieldByName('other_earn1').IsNull then
-              vPrev_Other_Earn1 := ADODataSet2.FieldByName('other_earn1').Value;
-            if Not ADODataSet2.FieldByName('sss_ee').IsNull then
-              vPrev_SSS_EE := ADODataSet2.FieldByName('sss_ee').Value;
-            if Not ADODataSet2.FieldByName('sss_er').IsNull then
-              vPrev_SSS_ER := ADODataSet2.FieldByName('sss_er').Value;
-            if Not ADODataSet2.FieldByName('philhealth_ee').IsNull then
-              vPrev_Philhealth_EE := ADODataSet2.FieldByName('philhealth_ee').Value;
-            if Not ADODataSet2.FieldByName('philhealth_er').IsNull then
-              vPrev_Philhealth_ER := ADODataSet2.FieldByName('philhealth_er').Value;
-            if Not ADODataSet2.FieldByName('ecc_er').IsNull then
-              vPrev_ECC_ER := ADODataSet2.FieldByName('ecc_er').Value;
-            if Not ADODataSet2.FieldByName('Basic_Pay1').IsNull then
-              vPrev_Basic_Pay1 := ADODataSet2.FieldByName('Basic_Pay1').Value;
-            if Not ADODataSet2.FieldByName('Basic_Pay2').IsNull then
-              vPrev_Basic_Pay2 := ADODataSet2.FieldByName('Basic_Pay2').Value;
-            if Not ADODataSet2.FieldByName('COLA2').IsNull then
-              vPrev_COLA2 := ADODataSet2.FieldByName('COLA2').Value;
-            if Not ADODataSet2.FieldByName('Pagibig_ee').IsNull then
-              vPrev_Pagibig_EE := ADODataSet2.FieldByName('Pagibig_ee').Value;
-            if Not ADODataSet2.FieldByName('Pagibig_er').IsNull then
-              vPrev_Pagibig_ER := ADODataSet2.FieldByName('Pagibig_er').Value;
-
-            // Added Mandatory Provident Fund - Fred: 01/24/2021
-            if Not ADODataSet2.FieldByName('MPF_EE').IsNull then
-              vPrev_MPF_EE := ADODataSet2.FieldByName('MPF_EE').Value;
-            if Not ADODataSet2.FieldByName('MPF_ER').IsNull then
-              vPrev_MPF_ER := ADODataSet2.FieldByName('MPF_ER').Value;
-          end;
-          ADODataSet2.Close;
-        end;  }
-
-
         // computation for sss //
         vSSS_EE := 0;
         vSSS_ER := 0;
@@ -1439,88 +873,10 @@ begin
         end
         else
         begin
-          vSSS_EE := vNetBasic * 0.055;
-          vSSS_ER := vNetBasic * 0.13;
+          vSSS_EE := vNetBasic * 0.05;
+          vSSS_ER := vNetBasic * 0.135;
         end;
 
-        {if ADODataSet1.FieldByName('NO_SSS').Value = FALSE then
-        begin
-          ADODataSet2.CommandText := 'SELECT * FROM dtaSSSTable WHERE range1<='+CurrToStr(vGross_Pay+vPrev_Gross_Pay)+' AND range2>='+CurrToStr(vGross_Pay+vPrev_Gross_Pay);
-          ADODataSet2.Open;
-          if( ADODataSet2.RecordCount > 0 ) then
-          begin
-            // process the extracted production of the particular employee
-            ADODataSet2.First;
-            vSSS_EE := ADODataSet2.FieldByName('sss_ee').Value - vPrev_SSS_EE;
-            vSSS_ER := ADODataSet2.FieldByName('sss_er').Value - vPrev_SSS_ER;
-            vECC_ER := ADODataSet2.FieldByName('ec_er').Value - vPrev_ECC_ER;
-
-            vMPF_EE := ADODataSet2.FieldByName('MPF_EE').Value - vPrev_MPF_EE;
-            vMPF_ER := ADODataSet2.FieldByName('MPF_ER').Value - vPrev_MPF_ER;
-          end;
-          ADODataSet2.Close;
-        end; }
-
-        // used basic pay to get philhealth contribution
-        // change gross pay to basic pay
-        {vBasic_Pay_Current := vBasic_Pay1 + vBasic_Pay2;
-        vBasic_Pay_Previous := vPrev_Basic_Pay1 + vPrev_Basic_Pay2;
-
-        // computation of philhealth
-        vPhilhealth_EE := 0;
-        vPhilhealth_ER := 0;
-        if ADODataSet1.FieldByName('NO_PHILHEALTH').Value = FALSE then
-        begin
-          ADODataSet2.CommandText := 'SELECT * FROM dtaPhilhealthTable WHERE range1<='+
-            CurrToStr(vBasic_Pay_Current+vBasic_Pay_Previous)+
-            ' AND range2>='+CurrToStr(vBasic_Pay_Current+vBasic_Pay_Previous);
-          ADODataSet2.Open;
-          if( ADODataSet2.RecordCount > 0 ) then
-          begin
-            // process the extracted production of the particular employee
-            ADODataSet2.First;
-            vPhilhealth_EE := ADODataSet2.FieldByName('ee').Value - vPrev_Philhealth_EE;
-            vPhilhealth_ER := ADODataSet2.FieldByName('er').Value - vPrev_Philhealth_ER;
-          end
-          else if ((vBasic_Pay_Current+vBasic_Pay_Previous) > 99999) then
-          begin
-            //get highest premium in PhilHealth - 05/06/2010
-            ADODataSet2.Close;
-            ADODataSet2.Commandtext := 'SELECT * FROM dtaPhilHealthTable ORDER BY range2 DESC';
-            ADODataSet2.Open;
-
-            ADODataSet2.First;
-            vPhilhealth_EE := ADODataSet2.FieldByName('ee').Value - vPrev_Philhealth_EE;
-            vPhilhealth_ER := ADODataSet2.FieldByName('er').Value - vPrev_Philhealth_ER;
-          end;
-
-          ADODataSet2.Close;
-        end;
-
-
-        vPagibig_EE := 0;
-        vPagibig_ER := 0;
-        if ADODataSet1.FieldByName('NO_PAGIBIG').Value = FALSE then
-        begin
-          // computation of pagibig
-          vPrev_MC := vPrev_Basic_Pay1 + vPrev_Basic_Pay2 + vPrev_COLA2;
-          vMC := vBasic_Pay1 + vBasic_Pay2 + vCOLA2 + vPrev_MC;
-          if( vMC <= 1500 ) then
-            begin
-              vPagibig_EE := vMC * 0.01;
-              vPagibig_ER := vMC * 0.02;
-            end
-          else
-            begin
-              vPagibig_EE := 10000 * 0.02;
-              vPagibig_ER := 10000 * 0.02;
-            end;
-          vPagibig_EE := vPagibig_EE - vPrev_Pagibig_EE;
-          vPagibig_ER := vPagibig_ER - vPrev_Pagibig_ER;
-          if vPagibig_EE < 0 then vPagibig_EE := 0;
-          if vPagibig_ER < 0 then vPagibig_ER := 0;
-        end;
-        }
 
         //vTotalAnnualSalary := 0;
         vBonusThreshold := 0;
@@ -1530,34 +886,6 @@ begin
 
         vTotalYearToMonthSalary := 0;
 
-        {// get total annual salary
-        vTotalAnnualSalary := GetAnnualSalary(ADODataSet1.FieldByName('Employee_PIN').AsString, DateTimePicker1.Date);
-        // get threshold
-        vBonusThreshold := vTotalAnnualSalary * 0.15;
-        // get total bonus
-        vTotalBonus := GetAnnualBonus(ADODataSet1.FieldByName('Employee_PIN').AsString,
-          (vBonusUPH + vBonusQuality + vBonusRetention + vBonusOthers)); }
-
-        {// get total year to month salary
-        vTotalYearToMonthSalary := GetYearToMonthSalary(ADODataSet1.FieldByName('Employee_PIN').AsString, DateTimePicker1.Date);
-        // get threshold
-        vBonusThreshold := vTotalYearToMonthSalary * 0.15;
-        // get total bonus
-        vTotalBonus := GetYearToMonthBonus(ADODataSet1.FieldByName('Employee_PIN').AsString,
-          (vBonusUPH + vBonusQuality + vBonusRetention + vBonusOthers));
-
-        // check if total bonus is greater than the threshold
-        // if it is greater, get the difference and add that to regular tax
-        // if it is less than the threshold, get 5% of it as bonus tax
-        if vTotalBonus > vBonusThreshold then
-        begin
-          vExcessBonusToAddToTax := vTotalBonus - vBonusThreshold;
-          vBonusTax := 0;
-        end
-        else
-        begin
-          vBonusTax := vTotalBonus * 0.05;
-        end; }
 
 
         vTotalBonus := (vBonusUPH + vBonusQuality + vBonusRetention +
@@ -1573,7 +901,6 @@ begin
 
 
 
-
         // compute for total gross pay
         vTaxableIncome := 0;
         vTaxableIncome := (vGross_Pay - vTotalBonus) + vExcessBonusToAddToTax;
@@ -1582,16 +909,13 @@ begin
         // from gross basic
         vMP2EmployeeShare := vNetBasic * (vMP2EmployeeShare / 100);
         vMP2EmployerShare := vNetBasic * (vMP2EmployerShare / 100);
-        
+
         // deduct sss and tier 1 from total gross before calculating tax
         vTaxableIncome := vTaxableIncome - (vSSS_EE + vMP2EmployeeShare);
 
         // withholding tax computation //
         vWith_Tax := 0;
 
-        // compute tax only on the 16th payroll period (once a month starting Feb 2019)
-        //if(day = 16) then
-        //begin
 
           if ADODataSet1.FieldByName('NO_TAX').Value = FALSE then
           begin
@@ -1640,8 +964,6 @@ begin
             ADODataSet2.Close;
           end; // no_tax
 
-        //end;
-        // compute only on the 16th payroll period
 
         // add bonus tax (if less than the threshold
         vWith_Tax := vWith_Tax + vBonusTax;
@@ -1655,10 +977,6 @@ begin
         // deduct snack bar cash advance
         vTotal_Ded := vTotal_Ded + vSBCashAdvance;
 
-
-        // temp
-        //vTotal_Ded := vTotal_Ded + vMP2EmployeeShare + vOther_EarnAfterTax1;
-        //vNet_Pay := (vGross_Pay + vOther_EarnAfterTax2) - vTotal_Ded;
 
 
         // deduct MP2 employee share
