@@ -1,0 +1,27 @@
+20/02/2026 21:28:00  BEGIN Payslip PDF Generator process
+20/02/2026 21:28:00  Retrieve mail server settings
+20/02/2026 21:28:00  Generate list to process by Individual
+20/02/2026 21:29:56  BEGIN Payslip PDF Generator process
+20/02/2026 21:29:56  Retrieve mail server settings
+20/02/2026 21:29:56  Generate list to process by Individual
+20/02/2026 21:30:09  BEGIN Payslip PDF Generator process
+20/02/2026 21:30:09  Retrieve mail server settings
+20/02/2026 21:30:09  Generate list to process by Individual
+20/02/2026 21:30:38  BEGIN Payslip PDF Generator process
+20/02/2026 21:30:38  Retrieve mail server settings
+20/02/2026 21:30:38  Generate list to process by Individual
+20/02/2026 21:31:54  BEGIN Payslip PDF Generator process
+20/02/2026 21:31:54  Retrieve mail server settings
+20/02/2026 21:32:19  Generate list to process by Individual
+20/02/2026 21:33:11  BEGIN Payslip PDF Generator process
+20/02/2026 21:33:11  Retrieve mail server settings
+20/02/2026 21:33:13  Generate list to process by Individual
+20/02/2026 21:34:44  BEGIN Payslip PDF Generator process
+20/02/2026 21:34:44  Retrieve mail server settings
+20/02/2026 21:34:51  Generate list to process by Individual
+20/02/2026 21:37:45  BEGIN Payslip PDF Generator process
+20/02/2026 21:37:45  Retrieve mail server settings
+20/02/2026 21:37:49  Generate list to process by Individual
+20/02/2026 21:37:49  Total records in the list to process: 1
+20/02/2026 21:37:49  Creating directory: D:\TESTING\APPLICATIONS\PAYSLIP PDF GENERATOR\PAYSLIP\20251216
+20/02/2026 21:37:49  Generating payslip PDF for GOMEZ, FREDRICK MONTERDE (607)

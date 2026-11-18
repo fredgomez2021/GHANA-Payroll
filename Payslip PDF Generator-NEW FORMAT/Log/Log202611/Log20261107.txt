@@ -1,0 +1,40 @@
+07/11/2026 00:10:00  BEGIN Payslip PDF Generator process
+07/11/2026 00:10:00  Retrieve mail server settings
+07/11/2026 00:10:00  Generate list to process by Individual
+07/11/2026 00:10:00  Total records in the list to process: 1
+07/11/2026 00:10:00  Directory already exists: C:\TEMP\ES IMPORT FILES\GHANA\PAYSLIP\20260921
+07/11/2026 00:10:00  Generating payslip PDF for DANSO, LORETTA (2331334)
+07/11/2026 00:10:05  Payslip PDF file generated for DANSO, LORETTA (2331334)
+07/11/2026 00:10:05  Checking if Sending of Payslip PDF is enabled
+07/11/2026 00:10:05  Sending of Payslip PDF email is not enabled
+07/11/2026 00:10:05  END of Payslip PDF Generator process
+07/11/2026 00:17:48  BEGIN Payslip PDF Generator process
+07/11/2026 00:17:48  Retrieve mail server settings
+07/11/2026 00:17:48  Generate list to process by Individual
+07/11/2026 00:17:48  Total records in the list to process: 1
+07/11/2026 00:17:48  Directory already exists: C:\TEMP\ES IMPORT FILES\GHANA\PAYSLIP\20260921
+07/11/2026 00:17:48  Generating payslip PDF for DANSO, LORETTA (2331334)
+07/11/2026 00:17:52  Payslip PDF file generated for DANSO, LORETTA (2331334)
+07/11/2026 00:17:52  Checking if Sending of Payslip PDF is enabled
+07/11/2026 00:17:52  Sending of Payslip PDF email is not enabled
+07/11/2026 00:17:52  END of Payslip PDF Generator process
+07/11/2026 00:18:32  BEGIN Payslip PDF Generator process
+07/11/2026 00:18:32  Retrieve mail server settings
+07/11/2026 00:18:32  Generate list to process by Individual
+07/11/2026 00:18:32  Total records in the list to process: 1
+07/11/2026 00:18:32  Directory already exists: C:\TEMP\ES IMPORT FILES\GHANA\PAYSLIP\20260821
+07/11/2026 00:18:32  Generating payslip PDF for DANSO, LORETTA (2331334)
+07/11/2026 00:18:35  Payslip PDF file generated for DANSO, LORETTA (2331334)
+07/11/2026 00:18:35  Checking if Sending of Payslip PDF is enabled
+07/11/2026 00:18:35  Sending of Payslip PDF email is not enabled
+07/11/2026 00:18:35  END of Payslip PDF Generator process
+07/11/2026 00:19:47  BEGIN Payslip PDF Generator process
+07/11/2026 00:19:47  Retrieve mail server settings
+07/11/2026 00:19:47  Generate list to process by Individual
+07/11/2026 00:19:47  Total records in the list to process: 1
+07/11/2026 00:19:47  Directory already exists: C:\TEMP\ES IMPORT FILES\GHANA\PAYSLIP\20260921
+07/11/2026 00:19:47  Generating payslip PDF for MPARE, RUBY ANN (2330200)
+07/11/2026 00:19:49  Payslip PDF file generated for MPARE, RUBY ANN (2330200)
+07/11/2026 00:19:49  Checking if Sending of Payslip PDF is enabled
+07/11/2026 00:19:49  Sending of Payslip PDF email is not enabled
+07/11/2026 00:19:49  END of Payslip PDF Generator process

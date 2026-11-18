@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36623.8 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Payslip PDF Generator", "Payslip PDF Generator.csproj", "{7C301467-E282-4187-AFEC-8188C826490A}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|x86 = Debug|x86
+		Release|x86 = Release|x86
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{7C301467-E282-4187-AFEC-8188C826490A}.Debug|x86.ActiveCfg = Debug|x86
+		{7C301467-E282-4187-AFEC-8188C826490A}.Debug|x86.Build.0 = Debug|x86
+		{7C301467-E282-4187-AFEC-8188C826490A}.Release|x86.ActiveCfg = Release|x86
+		{7C301467-E282-4187-AFEC-8188C826490A}.Release|x86.Build.0 = Release|x86
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {DD29A076-B486-4CD7-8A65-95F1E94B8518}
+	EndGlobalSection
+EndGlobal

@@ -1,0 +1,41 @@
+31/01/2022 14:39:38  BEGIN Payslip PDF Generator process
+31/01/2022 14:39:38  Retrieve mail server settings
+31/01/2022 14:39:38  Generate list to process by Individual
+31/01/2022 14:39:38  Total records in the list to process: 1
+31/01/2022 14:39:38  Creating directory: C:\Temp\Payslips\20220101
+31/01/2022 14:39:38  Generating payslip PDF for GOMEZ, FREDRICK MONTERDE (607)
+31/01/2022 14:39:38  Payslip PDF file generated for GOMEZ, FREDRICK MONTERDE (607)
+31/01/2022 14:39:38  Checking if Sending of Payslip PDF is enabled
+31/01/2022 14:39:38  Sending of Payslip PDF via email is selected
+31/01/2022 14:39:38  Sending Payslip PDF email to GOMEZ, FREDRICK MONTERDE(607)
+31/01/2022 14:39:38  Email found for GOMEZ, FREDRICK MONTERDE(fred.gomez@buwelo.com)
+31/01/2022 14:39:38  Attempting to send Payslip PDF...
+31/01/2022 14:39:42  Error occurred in sending mail: The SMTP server requires a secure connection or the client was not authenticated. The server response was: 5.7.0 Authentication Required. Learn more at
+31/01/2022 14:39:42  END of Payslip PDF Generator process
+31/01/2022 14:47:55  BEGIN Payslip PDF Generator process
+31/01/2022 14:47:55  Retrieve mail server settings
+31/01/2022 14:47:55  Generate list to process by Individual
+31/01/2022 14:47:55  Total records in the list to process: 1
+31/01/2022 14:47:55  Directory already exists: C:\Temp\Payslips\20220101
+31/01/2022 14:47:56  Generating payslip PDF for GOMEZ, FREDRICK MONTERDE (607)
+31/01/2022 14:47:56  Payslip PDF file generated for GOMEZ, FREDRICK MONTERDE (607)
+31/01/2022 14:47:56  Checking if Sending of Payslip PDF is enabled
+31/01/2022 14:47:56  Sending of Payslip PDF via email is selected
+31/01/2022 14:47:56  Sending Payslip PDF email to GOMEZ, FREDRICK MONTERDE(607)
+31/01/2022 14:47:56  Email found for GOMEZ, FREDRICK MONTERDE(fred.gomez@buwelo.com)
+31/01/2022 14:47:56  Attempting to send Payslip PDF...
+31/01/2022 15:18:04  BEGIN Payslip PDF Generator process
+31/01/2022 15:18:04  Retrieve mail server settings
+31/01/2022 15:18:04  Generate list to process by Individual
+31/01/2022 15:18:04  Total records in the list to process: 1
+31/01/2022 15:18:04  Directory already exists: C:\Temp\Payslips\20220101
+31/01/2022 15:18:04  Generating payslip PDF for GOMEZ, FREDRICK MONTERDE (607)
+31/01/2022 15:18:04  Payslip PDF file generated for GOMEZ, FREDRICK MONTERDE (607)
+31/01/2022 15:18:04  Checking if Sending of Payslip PDF is enabled
+31/01/2022 15:18:04  Sending of Payslip PDF via email is selected
+31/01/2022 15:18:04  Sending Payslip PDF email to GOMEZ, FREDRICK MONTERDE(607)
+31/01/2022 15:18:04  Email found for GOMEZ, FREDRICK MONTERDE(fred.gomez@buwelo.com)
+31/01/2022 15:18:04  Attempting to send Payslip PDF...
+31/01/2022 15:18:15  Payslip PDF email has been sent to GOMEZ, FREDRICK MONTERDE (fred.gomez@buwelo.com)
+31/01/2022 15:18:15  Payroll Process table has been updated
+31/01/2022 15:18:15  END of Payslip PDF Generator process

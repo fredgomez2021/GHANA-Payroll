@@ -1,0 +1,10 @@
+26/08/2026 00:19:07  BEGIN Payslip PDF Generator process
+26/08/2026 00:19:07  Retrieve mail server settings
+26/08/2026 00:19:07  Generate list to process by Individual
+26/08/2026 00:19:07  Total records in the list to process: 1
+26/08/2026 00:19:07  Directory already exists: C:\TEMP\ES IMPORT FILES\GHANA\PAYSLIP\20260720
+26/08/2026 00:19:07  Generating payslip PDF for ZIGGAH, RUTH (2330600)
+26/08/2026 00:19:13  Payslip PDF file generated for ZIGGAH, RUTH (2330600)
+26/08/2026 00:19:13  Checking if Sending of Payslip PDF is enabled
+26/08/2026 00:19:13  Sending of Payslip PDF email is not enabled
+26/08/2026 00:19:13  END of Payslip PDF Generator process

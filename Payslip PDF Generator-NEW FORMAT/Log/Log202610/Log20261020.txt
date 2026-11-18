@@ -1,0 +1,30 @@
+20/10/2026 13:48:59  BEGIN Payslip PDF Generator process
+20/10/2026 13:48:59  Retrieve mail server settings
+20/10/2026 13:48:59  Generate list to process by Individual
+20/10/2026 13:48:59  Total records in the list to process: 1
+20/10/2026 13:48:59  Creating directory: C:\TEMP\ES IMPORT FILES\GHANA\PAYSLIP\20260821
+20/10/2026 13:48:59  Generating payslip PDF for MENSAH, JOSEPH ASAMOAH (2330003)
+20/10/2026 13:49:44  Payslip PDF file generated for MENSAH, JOSEPH ASAMOAH (2330003)
+20/10/2026 13:49:44  Checking if Sending of Payslip PDF is enabled
+20/10/2026 13:49:44  Sending of Payslip PDF email is not enabled
+20/10/2026 13:49:44  END of Payslip PDF Generator process
+20/10/2026 15:34:12  BEGIN Payslip PDF Generator process
+20/10/2026 15:34:12  Retrieve mail server settings
+20/10/2026 15:34:12  Generate list to process by Individual
+20/10/2026 15:34:12  Total records in the list to process: 1
+20/10/2026 15:34:12  Creating directory: C:\TEMP\ES IMPORT FILES\GHANA\PAYSLIP\20260821
+20/10/2026 15:34:12  Generating payslip PDF for MENSAH, JOSEPH ASAMOAH (2330003)
+20/10/2026 15:34:17  Payslip PDF file generated for MENSAH, JOSEPH ASAMOAH (2330003)
+20/10/2026 15:34:17  Checking if Sending of Payslip PDF is enabled
+20/10/2026 15:34:17  Sending of Payslip PDF email is not enabled
+20/10/2026 15:34:17  END of Payslip PDF Generator process
+20/10/2026 16:01:20  BEGIN Payslip PDF Generator process
+20/10/2026 16:01:20  Retrieve mail server settings
+20/10/2026 16:01:20  Generate list to process by Individual
+20/10/2026 16:01:20  Total records in the list to process: 1
+20/10/2026 16:01:20  Directory already exists: C:\TEMP\ES IMPORT FILES\GHANA\PAYSLIP\20260821
+20/10/2026 16:01:20  Generating payslip PDF for MENSAH, JOSEPH ASAMOAH (2330003)
+20/10/2026 16:01:25  Payslip PDF file generated for MENSAH, JOSEPH ASAMOAH (2330003)
+20/10/2026 16:01:25  Checking if Sending of Payslip PDF is enabled
+20/10/2026 16:01:25  Sending of Payslip PDF email is not enabled
+20/10/2026 16:01:25  END of Payslip PDF Generator process

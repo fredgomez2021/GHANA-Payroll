@@ -1,0 +1,642 @@
+23/07/2026 09:13:13  BEGIN Payslip PDF Generator process
+23/07/2026 09:13:13  Retrieve mail server settings
+23/07/2026 09:13:13  Generate list to process by Individual
+23/07/2026 09:13:13  Total records in the list to process: 1
+23/07/2026 09:13:13  Directory already exists: C:\TEMP\ES\PAYSLIP\20260716
+23/07/2026 09:13:13  Generating payslip PDF for PAJE, MERCELINE ARCENA (766)
+23/07/2026 09:13:14  Payslip PDF file generated for PAJE, MERCELINE ARCENA (766)
+23/07/2026 09:13:14  Checking if Sending of Payslip PDF is enabled
+23/07/2026 09:13:14  Sending of Payslip PDF email is not enabled
+23/07/2026 09:13:14  END of Payslip PDF Generator process
+23/07/2026 09:16:50  BEGIN Payslip PDF Generator process
+23/07/2026 09:16:50  Retrieve mail server settings
+23/07/2026 09:16:50  Generate list to process by Individual
+23/07/2026 09:16:50  Total records in the list to process: 1
+23/07/2026 09:16:50  Directory already exists: C:\TEMP\ES\PAYSLIP\20260716
+23/07/2026 09:16:50  Generating payslip PDF for PAJE, MERCELINE ARCENA (766)
+23/07/2026 09:16:53  Payslip PDF file generated for PAJE, MERCELINE ARCENA (766)
+23/07/2026 09:16:53  Checking if Sending of Payslip PDF is enabled
+23/07/2026 09:16:53  Sending of Payslip PDF email is not enabled
+23/07/2026 09:16:53  END of Payslip PDF Generator process
+23/07/2026 09:18:46  BEGIN Payslip PDF Generator process
+23/07/2026 09:18:46  Retrieve mail server settings
+23/07/2026 09:18:46  Generate list to process by Individual
+23/07/2026 09:18:46  Total records in the list to process: 1
+23/07/2026 09:18:46  Directory already exists: C:\TEMP\ES\PAYSLIP\20260716
+23/07/2026 09:18:46  Generating payslip PDF for PAJE, MERCELINE ARCENA (766)
+23/07/2026 09:18:49  Payslip PDF file generated for PAJE, MERCELINE ARCENA (766)
+23/07/2026 09:18:49  Checking if Sending of Payslip PDF is enabled
+23/07/2026 09:18:49  Sending of Payslip PDF email is not enabled
+23/07/2026 09:18:49  END of Payslip PDF Generator process
+23/07/2026 09:24:47  BEGIN Payslip PDF Generator process
+23/07/2026 09:24:47  Retrieve mail server settings
+23/07/2026 09:24:47  Generate list to process by Individual
+23/07/2026 09:24:47  Total records in the list to process: 1
+23/07/2026 09:24:47  Directory already exists: C:\TEMP\ES\PAYSLIP\20260716
+23/07/2026 09:24:47  Generating payslip PDF for PAJE, MERCELINE ARCENA (766)
+23/07/2026 09:24:50  Payslip PDF file generated for PAJE, MERCELINE ARCENA (766)
+23/07/2026 09:24:50  Checking if Sending of Payslip PDF is enabled
+23/07/2026 09:24:50  Sending of Payslip PDF email is not enabled
+23/07/2026 09:24:50  END of Payslip PDF Generator process
+23/07/2026 09:26:00  BEGIN Payslip PDF Generator process
+23/07/2026 09:26:00  Retrieve mail server settings
+23/07/2026 09:26:00  Generate list to process by Individual
+23/07/2026 09:26:00  Total records in the list to process: 1
+23/07/2026 09:26:00  Directory already exists: C:\TEMP\ES\PAYSLIP\20260716
+23/07/2026 09:26:00  Generating payslip PDF for PAJE, MERCELINE ARCENA (766)
+23/07/2026 09:26:03  Payslip PDF file generated for PAJE, MERCELINE ARCENA (766)
+23/07/2026 09:26:03  Checking if Sending of Payslip PDF is enabled
+23/07/2026 09:26:03  Sending of Payslip PDF email is not enabled
+23/07/2026 09:26:03  END of Payslip PDF Generator process
+23/07/2026 09:26:31  BEGIN Payslip PDF Generator process
+23/07/2026 09:26:31  Retrieve mail server settings
+23/07/2026 09:26:31  Generate list to process by Individual
+23/07/2026 09:26:31  Total records in the list to process: 1
+23/07/2026 09:26:31  Directory already exists: C:\TEMP\ES\PAYSLIP\20260716
+23/07/2026 09:26:31  Generating payslip PDF for PAJE, MERCELINE ARCENA (766)
+23/07/2026 09:26:33  Payslip PDF file generated for PAJE, MERCELINE ARCENA (766)
+23/07/2026 09:26:33  Checking if Sending of Payslip PDF is enabled
+23/07/2026 09:26:33  Sending of Payslip PDF email is not enabled
+23/07/2026 09:26:33  END of Payslip PDF Generator process
+23/07/2026 09:27:12  BEGIN Payslip PDF Generator process
+23/07/2026 09:27:12  Retrieve mail server settings
+23/07/2026 09:27:12  Generate list to process by Individual
+23/07/2026 09:27:12  Total records in the list to process: 1
+23/07/2026 09:27:12  Directory already exists: C:\TEMP\ES\PAYSLIP\20260716
+23/07/2026 09:27:12  Generating payslip PDF for PAJE, MERCELINE ARCENA (766)
+23/07/2026 09:27:15  Payslip PDF file generated for PAJE, MERCELINE ARCENA (766)
+23/07/2026 09:27:15  Checking if Sending of Payslip PDF is enabled
+23/07/2026 09:27:15  Sending of Payslip PDF email is not enabled
+23/07/2026 09:27:15  END of Payslip PDF Generator process
+23/07/2026 09:27:49  BEGIN Payslip PDF Generator process
+23/07/2026 09:27:49  Retrieve mail server settings
+23/07/2026 09:27:49  Generate list to process by Individual
+23/07/2026 09:27:49  Total records in the list to process: 1
+23/07/2026 09:27:49  Directory already exists: C:\TEMP\ES\PAYSLIP\20260716
+23/07/2026 09:27:49  Generating payslip PDF for PAJE, MERCELINE ARCENA (766)
+23/07/2026 09:27:52  Payslip PDF file generated for PAJE, MERCELINE ARCENA (766)
+23/07/2026 09:27:52  Checking if Sending of Payslip PDF is enabled
+23/07/2026 09:27:52  Sending of Payslip PDF email is not enabled
+23/07/2026 09:27:52  END of Payslip PDF Generator process
+23/07/2026 09:28:38  BEGIN Payslip PDF Generator process
+23/07/2026 09:28:38  Retrieve mail server settings
+23/07/2026 09:28:38  Generate list to process by Individual
+23/07/2026 09:28:38  Total records in the list to process: 1
+23/07/2026 09:28:38  Directory already exists: C:\TEMP\ES\PAYSLIP\20260716
+23/07/2026 09:28:39  Generating payslip PDF for PAJE, MERCELINE ARCENA (766)
+23/07/2026 09:28:41  Payslip PDF file generated for PAJE, MERCELINE ARCENA (766)
+23/07/2026 09:28:41  Checking if Sending of Payslip PDF is enabled
+23/07/2026 09:28:41  Sending of Payslip PDF email is not enabled
+23/07/2026 09:28:41  END of Payslip PDF Generator process
+23/07/2026 09:29:04  BEGIN Payslip PDF Generator process
+23/07/2026 09:29:04  Retrieve mail server settings
+23/07/2026 09:29:04  Generate list to process by Individual
+23/07/2026 09:29:04  Total records in the list to process: 1
+23/07/2026 09:29:04  Directory already exists: C:\TEMP\ES\PAYSLIP\20260716
+23/07/2026 09:29:04  Generating payslip PDF for PAJE, MERCELINE ARCENA (766)
+23/07/2026 09:29:07  Payslip PDF file generated for PAJE, MERCELINE ARCENA (766)
+23/07/2026 09:29:07  Checking if Sending of Payslip PDF is enabled
+23/07/2026 09:29:07  Sending of Payslip PDF email is not enabled
+23/07/2026 09:29:07  END of Payslip PDF Generator process
+23/07/2026 09:29:31  BEGIN Payslip PDF Generator process
+23/07/2026 09:29:31  Retrieve mail server settings
+23/07/2026 09:29:31  Generate list to process by Individual
+23/07/2026 09:29:31  Total records in the list to process: 1
+23/07/2026 09:29:31  Directory already exists: C:\TEMP\ES\PAYSLIP\20260716
+23/07/2026 09:29:31  Generating payslip PDF for PAJE, MERCELINE ARCENA (766)
+23/07/2026 09:29:34  Payslip PDF file generated for PAJE, MERCELINE ARCENA (766)
+23/07/2026 09:29:34  Checking if Sending of Payslip PDF is enabled
+23/07/2026 09:29:34  Sending of Payslip PDF email is not enabled
+23/07/2026 09:29:34  END of Payslip PDF Generator process
+23/07/2026 09:30:10  BEGIN Payslip PDF Generator process
+23/07/2026 09:30:10  Retrieve mail server settings
+23/07/2026 09:30:10  Generate list to process by Individual
+23/07/2026 09:30:10  Total records in the list to process: 1
+23/07/2026 09:30:10  Directory already exists: C:\TEMP\ES\PAYSLIP\20260716
+23/07/2026 09:30:10  Generating payslip PDF for PAJE, MERCELINE ARCENA (766)
+23/07/2026 09:30:13  Payslip PDF file generated for PAJE, MERCELINE ARCENA (766)
+23/07/2026 09:30:13  Checking if Sending of Payslip PDF is enabled
+23/07/2026 09:30:13  Sending of Payslip PDF email is not enabled
+23/07/2026 09:30:13  END of Payslip PDF Generator process
+23/07/2026 09:35:37  BEGIN Payslip PDF Generator process
+23/07/2026 09:35:37  Retrieve mail server settings
+23/07/2026 09:35:37  Generate list to process by Individual
+23/07/2026 09:35:37  Total records in the list to process: 1
+23/07/2026 09:35:37  Directory already exists: C:\TEMP\ES\PAYSLIP\20260716
+23/07/2026 09:35:37  Generating payslip PDF for VALENZUELA, JEFFREY DELA CRUZ (1161)
+23/07/2026 09:35:39  Payslip PDF file generated for VALENZUELA, JEFFREY DELA CRUZ (1161)
+23/07/2026 09:35:39  Checking if Sending of Payslip PDF is enabled
+23/07/2026 09:35:39  Sending of Payslip PDF email is not enabled
+23/07/2026 09:35:39  END of Payslip PDF Generator process
+23/07/2026 09:36:20  BEGIN Payslip PDF Generator process
+23/07/2026 09:36:20  Retrieve mail server settings
+23/07/2026 09:36:20  Generate list to process by Individual
+23/07/2026 09:36:20  Total records in the list to process: 1
+23/07/2026 09:36:20  Directory already exists: C:\TEMP\ES\PAYSLIP\20260716
+23/07/2026 09:36:20  Generating payslip PDF for VALENZUELA, JEFFREY DELA CRUZ (1161)
+23/07/2026 09:36:23  Payslip PDF file generated for VALENZUELA, JEFFREY DELA CRUZ (1161)
+23/07/2026 09:36:23  Checking if Sending of Payslip PDF is enabled
+23/07/2026 09:36:23  Sending of Payslip PDF email is not enabled
+23/07/2026 09:36:23  END of Payslip PDF Generator process
+23/07/2026 09:36:52  BEGIN Payslip PDF Generator process
+23/07/2026 09:36:52  Retrieve mail server settings
+23/07/2026 09:36:52  Generate list to process by Individual
+23/07/2026 09:36:52  Total records in the list to process: 1
+23/07/2026 09:36:52  Directory already exists: C:\TEMP\ES\PAYSLIP\20260716
+23/07/2026 09:36:52  Generating payslip PDF for VALENZUELA, JEFFREY DELA CRUZ (1161)
+23/07/2026 09:36:54  Payslip PDF file generated for VALENZUELA, JEFFREY DELA CRUZ (1161)
+23/07/2026 09:36:54  Checking if Sending of Payslip PDF is enabled
+23/07/2026 09:36:54  Sending of Payslip PDF email is not enabled
+23/07/2026 09:36:54  END of Payslip PDF Generator process
+23/07/2026 09:37:14  BEGIN Payslip PDF Generator process
+23/07/2026 09:37:14  Retrieve mail server settings
+23/07/2026 09:37:14  Generate list to process by Individual
+23/07/2026 09:37:14  Total records in the list to process: 1
+23/07/2026 09:37:14  Directory already exists: C:\TEMP\ES\PAYSLIP\20260716
+23/07/2026 09:37:14  Generating payslip PDF for VALENZUELA, JEFFREY DELA CRUZ (1161)
+23/07/2026 09:37:17  Payslip PDF file generated for VALENZUELA, JEFFREY DELA CRUZ (1161)
+23/07/2026 09:37:17  Checking if Sending of Payslip PDF is enabled
+23/07/2026 09:37:17  Sending of Payslip PDF email is not enabled
+23/07/2026 09:37:17  END of Payslip PDF Generator process
+23/07/2026 09:37:40  BEGIN Payslip PDF Generator process
+23/07/2026 09:37:40  Retrieve mail server settings
+23/07/2026 09:37:40  Generate list to process by Individual
+23/07/2026 09:37:40  Total records in the list to process: 1
+23/07/2026 09:37:40  Directory already exists: C:\TEMP\ES\PAYSLIP\20260716
+23/07/2026 09:37:40  Generating payslip PDF for VALENZUELA, JEFFREY DELA CRUZ (1161)
+23/07/2026 09:37:43  Payslip PDF file generated for VALENZUELA, JEFFREY DELA CRUZ (1161)
+23/07/2026 09:37:43  Checking if Sending of Payslip PDF is enabled
+23/07/2026 09:37:43  Sending of Payslip PDF email is not enabled
+23/07/2026 09:37:43  END of Payslip PDF Generator process
+23/07/2026 09:40:02  BEGIN Payslip PDF Generator process
+23/07/2026 09:40:02  Retrieve mail server settings
+23/07/2026 09:40:02  Generate list to process by Individual
+23/07/2026 09:40:02  Total records in the list to process: 1
+23/07/2026 09:40:02  Directory already exists: C:\TEMP\ES\PAYSLIP\20260716
+23/07/2026 09:40:02  Generating payslip PDF for VALENZUELA, JEFFREY DELA CRUZ (1161)
+23/07/2026 09:40:05  Payslip PDF file generated for VALENZUELA, JEFFREY DELA CRUZ (1161)
+23/07/2026 09:40:05  Checking if Sending of Payslip PDF is enabled
+23/07/2026 09:40:05  Sending of Payslip PDF email is not enabled
+23/07/2026 09:40:05  END of Payslip PDF Generator process
+23/07/2026 09:40:21  BEGIN Payslip PDF Generator process
+23/07/2026 09:40:21  Retrieve mail server settings
+23/07/2026 09:40:21  Generate list to process by Individual
+23/07/2026 09:40:21  Total records in the list to process: 1
+23/07/2026 09:40:21  Directory already exists: C:\TEMP\ES\PAYSLIP\20260716
+23/07/2026 09:40:21  Generating payslip PDF for PAJE, MERCELINE ARCENA (766)
+23/07/2026 09:40:23  Payslip PDF file generated for PAJE, MERCELINE ARCENA (766)
+23/07/2026 09:40:23  Checking if Sending of Payslip PDF is enabled
+23/07/2026 09:40:23  Sending of Payslip PDF email is not enabled
+23/07/2026 09:40:23  END of Payslip PDF Generator process
+23/07/2026 13:53:09  BEGIN Payslip PDF Generator process
+23/07/2026 13:53:09  Retrieve mail server settings
+23/07/2026 13:53:09  Generate list to process by Individual
+23/07/2026 13:53:09  Total records in the list to process: 1
+23/07/2026 13:53:09  Directory already exists: C:\TEMP\ES\PAYSLIP\20260716
+23/07/2026 13:53:09  Generating payslip PDF for PAJE, MERCELINE ARCENA (766)
+23/07/2026 13:53:12  Payslip PDF file generated for PAJE, MERCELINE ARCENA (766)
+23/07/2026 13:53:12  Checking if Sending of Payslip PDF is enabled
+23/07/2026 13:53:12  Sending of Payslip PDF email is not enabled
+23/07/2026 13:53:12  END of Payslip PDF Generator process
+23/07/2026 14:06:30  BEGIN Payslip PDF Generator process
+23/07/2026 14:06:30  Retrieve mail server settings
+23/07/2026 14:06:30  Generate list to process by Individual
+23/07/2026 14:06:30  Total records in the list to process: 1
+23/07/2026 14:06:30  Directory already exists: C:\TEMP\ES\PAYSLIP\20260716
+23/07/2026 14:06:30  Generating payslip PDF for PAJE, MERCELINE ARCENA (766)
+23/07/2026 14:06:33  Payslip PDF file generated for PAJE, MERCELINE ARCENA (766)
+23/07/2026 14:06:33  Checking if Sending of Payslip PDF is enabled
+23/07/2026 14:06:33  Sending of Payslip PDF email is not enabled
+23/07/2026 14:06:33  END of Payslip PDF Generator process
+23/07/2026 14:10:06  BEGIN Payslip PDF Generator process
+23/07/2026 14:10:06  Retrieve mail server settings
+23/07/2026 14:10:06  Generate list to process by Individual
+23/07/2026 14:10:06  Total records in the list to process: 1
+23/07/2026 14:10:06  Directory already exists: C:\TEMP\ES\PAYSLIP\20260716
+23/07/2026 14:10:06  Generating payslip PDF for PAJE, MERCELINE ARCENA (766)
+23/07/2026 14:10:09  Payslip PDF file generated for PAJE, MERCELINE ARCENA (766)
+23/07/2026 14:10:09  Checking if Sending of Payslip PDF is enabled
+23/07/2026 14:10:09  Sending of Payslip PDF email is not enabled
+23/07/2026 14:10:09  END of Payslip PDF Generator process
+23/07/2026 14:13:03  BEGIN Payslip PDF Generator process
+23/07/2026 14:13:03  Retrieve mail server settings
+23/07/2026 14:13:03  Generate list to process by Individual
+23/07/2026 14:13:03  Total records in the list to process: 1
+23/07/2026 14:13:03  Directory already exists: C:\TEMP\ES\PAYSLIP\20260716
+23/07/2026 14:13:03  Generating payslip PDF for PAJE, MERCELINE ARCENA (766)
+23/07/2026 14:13:06  Payslip PDF file generated for PAJE, MERCELINE ARCENA (766)
+23/07/2026 14:13:06  Checking if Sending of Payslip PDF is enabled
+23/07/2026 14:13:06  Sending of Payslip PDF email is not enabled
+23/07/2026 14:13:06  END of Payslip PDF Generator process
+23/07/2026 14:13:57  BEGIN Payslip PDF Generator process
+23/07/2026 14:13:57  Retrieve mail server settings
+23/07/2026 14:13:57  Generate list to process by Individual
+23/07/2026 14:13:57  Total records in the list to process: 1
+23/07/2026 14:13:57  Directory already exists: C:\TEMP\ES\PAYSLIP\20260716
+23/07/2026 14:13:57  Generating payslip PDF for PAJE, MERCELINE ARCENA (766)
+23/07/2026 14:13:59  Payslip PDF file generated for PAJE, MERCELINE ARCENA (766)
+23/07/2026 14:13:59  Checking if Sending of Payslip PDF is enabled
+23/07/2026 14:13:59  Sending of Payslip PDF email is not enabled
+23/07/2026 14:13:59  END of Payslip PDF Generator process
+23/07/2026 14:14:52  BEGIN Payslip PDF Generator process
+23/07/2026 14:14:52  Retrieve mail server settings
+23/07/2026 14:14:52  Generate list to process by Individual
+23/07/2026 14:14:52  Total records in the list to process: 1
+23/07/2026 14:14:52  Directory already exists: C:\TEMP\ES\PAYSLIP\20260716
+23/07/2026 14:14:52  Generating payslip PDF for PAJE, MERCELINE ARCENA (766)
+23/07/2026 14:14:54  Payslip PDF file generated for PAJE, MERCELINE ARCENA (766)
+23/07/2026 14:14:54  Checking if Sending of Payslip PDF is enabled
+23/07/2026 14:14:54  Sending of Payslip PDF email is not enabled
+23/07/2026 14:14:54  END of Payslip PDF Generator process
+23/07/2026 14:15:27  BEGIN Payslip PDF Generator process
+23/07/2026 14:15:27  Retrieve mail server settings
+23/07/2026 14:15:27  Generate list to process by Individual
+23/07/2026 14:15:27  Total records in the list to process: 1
+23/07/2026 14:15:27  Directory already exists: C:\TEMP\ES\PAYSLIP\20260716
+23/07/2026 14:15:27  Generating payslip PDF for PAJE, MERCELINE ARCENA (766)
+23/07/2026 14:15:29  Payslip PDF file generated for PAJE, MERCELINE ARCENA (766)
+23/07/2026 14:15:29  Checking if Sending of Payslip PDF is enabled
+23/07/2026 14:15:29  Sending of Payslip PDF email is not enabled
+23/07/2026 14:15:29  END of Payslip PDF Generator process
+23/07/2026 14:15:55  BEGIN Payslip PDF Generator process
+23/07/2026 14:15:55  Retrieve mail server settings
+23/07/2026 14:15:55  Generate list to process by Individual
+23/07/2026 14:15:55  Total records in the list to process: 1
+23/07/2026 14:15:55  Directory already exists: C:\TEMP\ES\PAYSLIP\20260716
+23/07/2026 14:15:55  Generating payslip PDF for PAJE, MERCELINE ARCENA (766)
+23/07/2026 14:15:58  Payslip PDF file generated for PAJE, MERCELINE ARCENA (766)
+23/07/2026 14:15:58  Checking if Sending of Payslip PDF is enabled
+23/07/2026 14:15:58  Sending of Payslip PDF email is not enabled
+23/07/2026 14:15:58  END of Payslip PDF Generator process
+23/07/2026 14:17:13  BEGIN Payslip PDF Generator process
+23/07/2026 14:17:13  Retrieve mail server settings
+23/07/2026 14:17:13  Generate list to process by Individual
+23/07/2026 14:17:13  Total records in the list to process: 1
+23/07/2026 14:17:13  Directory already exists: C:\TEMP\ES\PAYSLIP\20260716
+23/07/2026 14:17:13  Generating payslip PDF for PAJE, MERCELINE ARCENA (766)
+23/07/2026 14:17:16  Payslip PDF file generated for PAJE, MERCELINE ARCENA (766)
+23/07/2026 14:17:16  Checking if Sending of Payslip PDF is enabled
+23/07/2026 14:17:16  Sending of Payslip PDF email is not enabled
+23/07/2026 14:17:16  END of Payslip PDF Generator process
+23/07/2026 14:17:40  BEGIN Payslip PDF Generator process
+23/07/2026 14:17:40  Retrieve mail server settings
+23/07/2026 14:17:40  Generate list to process by Individual
+23/07/2026 14:17:40  Total records in the list to process: 1
+23/07/2026 14:17:40  Directory already exists: C:\TEMP\ES\PAYSLIP\20260716
+23/07/2026 14:17:40  Generating payslip PDF for PAJE, MERCELINE ARCENA (766)
+23/07/2026 14:17:43  Payslip PDF file generated for PAJE, MERCELINE ARCENA (766)
+23/07/2026 14:17:43  Checking if Sending of Payslip PDF is enabled
+23/07/2026 14:17:43  Sending of Payslip PDF email is not enabled
+23/07/2026 14:17:43  END of Payslip PDF Generator process
+23/07/2026 14:18:52  BEGIN Payslip PDF Generator process
+23/07/2026 14:18:52  Retrieve mail server settings
+23/07/2026 14:18:52  Generate list to process by Individual
+23/07/2026 14:18:52  Total records in the list to process: 1
+23/07/2026 14:18:52  Directory already exists: C:\TEMP\ES\PAYSLIP\20260716
+23/07/2026 14:18:52  Generating payslip PDF for PAJE, MERCELINE ARCENA (766)
+23/07/2026 14:18:54  Payslip PDF file generated for PAJE, MERCELINE ARCENA (766)
+23/07/2026 14:18:54  Checking if Sending of Payslip PDF is enabled
+23/07/2026 14:18:54  Sending of Payslip PDF email is not enabled
+23/07/2026 14:18:54  END of Payslip PDF Generator process
+23/07/2026 14:19:54  BEGIN Payslip PDF Generator process
+23/07/2026 14:19:54  Retrieve mail server settings
+23/07/2026 14:19:54  Generate list to process by Individual
+23/07/2026 14:19:54  Total records in the list to process: 1
+23/07/2026 14:19:54  Directory already exists: C:\TEMP\ES\PAYSLIP\20260716
+23/07/2026 14:19:54  Generating payslip PDF for PAJE, MERCELINE ARCENA (766)
+23/07/2026 14:19:57  Payslip PDF file generated for PAJE, MERCELINE ARCENA (766)
+23/07/2026 14:19:57  Checking if Sending of Payslip PDF is enabled
+23/07/2026 14:19:57  Sending of Payslip PDF email is not enabled
+23/07/2026 14:19:57  END of Payslip PDF Generator process
+23/07/2026 14:20:46  BEGIN Payslip PDF Generator process
+23/07/2026 14:20:46  Retrieve mail server settings
+23/07/2026 14:20:46  Generate list to process by Individual
+23/07/2026 14:20:46  Total records in the list to process: 1
+23/07/2026 14:20:46  Directory already exists: C:\TEMP\ES\PAYSLIP\20260716
+23/07/2026 14:20:46  Generating payslip PDF for PAJE, MERCELINE ARCENA (766)
+23/07/2026 14:20:49  Payslip PDF file generated for PAJE, MERCELINE ARCENA (766)
+23/07/2026 14:20:49  Checking if Sending of Payslip PDF is enabled
+23/07/2026 14:20:49  Sending of Payslip PDF email is not enabled
+23/07/2026 14:20:49  END of Payslip PDF Generator process
+23/07/2026 14:21:14  BEGIN Payslip PDF Generator process
+23/07/2026 14:21:14  Retrieve mail server settings
+23/07/2026 14:21:14  Generate list to process by Individual
+23/07/2026 14:21:14  Total records in the list to process: 1
+23/07/2026 14:21:14  Directory already exists: C:\TEMP\ES\PAYSLIP\20260716
+23/07/2026 14:21:14  Generating payslip PDF for PAJE, MERCELINE ARCENA (766)
+23/07/2026 14:21:16  Payslip PDF file generated for PAJE, MERCELINE ARCENA (766)
+23/07/2026 14:21:16  Checking if Sending of Payslip PDF is enabled
+23/07/2026 14:21:16  Sending of Payslip PDF email is not enabled
+23/07/2026 14:21:16  END of Payslip PDF Generator process
+23/07/2026 14:22:05  BEGIN Payslip PDF Generator process
+23/07/2026 14:22:05  Retrieve mail server settings
+23/07/2026 14:22:05  Generate list to process by Individual
+23/07/2026 14:22:05  Total records in the list to process: 1
+23/07/2026 14:22:05  Directory already exists: C:\TEMP\ES\PAYSLIP\20260716
+23/07/2026 14:22:05  Generating payslip PDF for PAJE, MERCELINE ARCENA (766)
+23/07/2026 14:22:08  Payslip PDF file generated for PAJE, MERCELINE ARCENA (766)
+23/07/2026 14:22:08  Checking if Sending of Payslip PDF is enabled
+23/07/2026 14:22:08  Sending of Payslip PDF email is not enabled
+23/07/2026 14:22:08  END of Payslip PDF Generator process
+23/07/2026 14:24:04  BEGIN Payslip PDF Generator process
+23/07/2026 14:24:04  Retrieve mail server settings
+23/07/2026 14:24:04  Generate list to process by Individual
+23/07/2026 14:24:04  Total records in the list to process: 1
+23/07/2026 14:24:04  Directory already exists: C:\TEMP\ES\PAYSLIP\20260716
+23/07/2026 14:24:04  Generating payslip PDF for PAJE, MERCELINE ARCENA (766)
+23/07/2026 14:24:06  Payslip PDF file generated for PAJE, MERCELINE ARCENA (766)
+23/07/2026 14:24:06  Checking if Sending of Payslip PDF is enabled
+23/07/2026 14:24:06  Sending of Payslip PDF email is not enabled
+23/07/2026 14:24:06  END of Payslip PDF Generator process
+23/07/2026 14:25:34  BEGIN Payslip PDF Generator process
+23/07/2026 14:25:34  Retrieve mail server settings
+23/07/2026 14:25:34  Generate list to process by Individual
+23/07/2026 14:25:34  Total records in the list to process: 1
+23/07/2026 14:25:34  Directory already exists: C:\TEMP\ES\PAYSLIP\20260716
+23/07/2026 14:25:34  Generating payslip PDF for PAJE, MERCELINE ARCENA (766)
+23/07/2026 14:25:37  Payslip PDF file generated for PAJE, MERCELINE ARCENA (766)
+23/07/2026 14:25:37  Checking if Sending of Payslip PDF is enabled
+23/07/2026 14:25:37  Sending of Payslip PDF email is not enabled
+23/07/2026 14:25:37  END of Payslip PDF Generator process
+23/07/2026 14:27:03  BEGIN Payslip PDF Generator process
+23/07/2026 14:27:03  Retrieve mail server settings
+23/07/2026 14:27:03  Generate list to process by Individual
+23/07/2026 14:27:03  Total records in the list to process: 1
+23/07/2026 14:27:03  Directory already exists: C:\TEMP\ES\PAYSLIP\20260716
+23/07/2026 14:27:03  Generating payslip PDF for PAJE, MERCELINE ARCENA (766)
+23/07/2026 14:27:06  Payslip PDF file generated for PAJE, MERCELINE ARCENA (766)
+23/07/2026 14:27:06  Checking if Sending of Payslip PDF is enabled
+23/07/2026 14:27:06  Sending of Payslip PDF email is not enabled
+23/07/2026 14:27:06  END of Payslip PDF Generator process
+23/07/2026 14:28:38  BEGIN Payslip PDF Generator process
+23/07/2026 14:28:38  Retrieve mail server settings
+23/07/2026 14:28:38  Generate list to process by Individual
+23/07/2026 14:28:38  Total records in the list to process: 1
+23/07/2026 14:28:38  Directory already exists: C:\TEMP\ES\PAYSLIP\20260716
+23/07/2026 14:28:38  Generating payslip PDF for PAJE, MERCELINE ARCENA (766)
+23/07/2026 14:28:41  Payslip PDF file generated for PAJE, MERCELINE ARCENA (766)
+23/07/2026 14:28:41  Checking if Sending of Payslip PDF is enabled
+23/07/2026 14:28:41  Sending of Payslip PDF email is not enabled
+23/07/2026 14:28:41  END of Payslip PDF Generator process
+23/07/2026 14:31:37  BEGIN Payslip PDF Generator process
+23/07/2026 14:31:37  Retrieve mail server settings
+23/07/2026 14:31:37  Generate list to process by Individual
+23/07/2026 14:31:37  Total records in the list to process: 1
+23/07/2026 14:31:37  Directory already exists: C:\TEMP\ES\PAYSLIP\20260716
+23/07/2026 14:31:37  Generating payslip PDF for PAJE, MERCELINE ARCENA (766)
+23/07/2026 14:31:40  Payslip PDF file generated for PAJE, MERCELINE ARCENA (766)
+23/07/2026 14:31:40  Checking if Sending of Payslip PDF is enabled
+23/07/2026 14:31:40  Sending of Payslip PDF email is not enabled
+23/07/2026 14:31:40  END of Payslip PDF Generator process
+23/07/2026 14:32:08  BEGIN Payslip PDF Generator process
+23/07/2026 14:32:09  Retrieve mail server settings
+23/07/2026 14:32:09  Generate list to process by Individual
+23/07/2026 14:32:09  Total records in the list to process: 1
+23/07/2026 14:32:09  Directory already exists: C:\TEMP\ES\PAYSLIP\20260716
+23/07/2026 14:32:09  Generating payslip PDF for PAJE, MERCELINE ARCENA (766)
+23/07/2026 14:32:11  Payslip PDF file generated for PAJE, MERCELINE ARCENA (766)
+23/07/2026 14:32:11  Checking if Sending of Payslip PDF is enabled
+23/07/2026 14:32:11  Sending of Payslip PDF email is not enabled
+23/07/2026 14:32:11  END of Payslip PDF Generator process
+23/07/2026 14:36:41  BEGIN Payslip PDF Generator process
+23/07/2026 14:36:41  Retrieve mail server settings
+23/07/2026 14:36:41  Generate list to process by Individual
+23/07/2026 14:36:41  Total records in the list to process: 1
+23/07/2026 14:36:41  Directory already exists: C:\TEMP\ES\PAYSLIP\20260716
+23/07/2026 14:36:41  Generating payslip PDF for PAJE, MERCELINE ARCENA (766)
+23/07/2026 14:36:43  Payslip PDF file generated for PAJE, MERCELINE ARCENA (766)
+23/07/2026 14:36:43  Checking if Sending of Payslip PDF is enabled
+23/07/2026 14:36:43  Sending of Payslip PDF email is not enabled
+23/07/2026 14:36:43  END of Payslip PDF Generator process
+23/07/2026 14:38:00  BEGIN Payslip PDF Generator process
+23/07/2026 14:38:00  Retrieve mail server settings
+23/07/2026 14:38:00  Generate list to process by Individual
+23/07/2026 14:38:00  Total records in the list to process: 1
+23/07/2026 14:38:00  Directory already exists: C:\TEMP\ES\PAYSLIP\20260716
+23/07/2026 14:38:00  Generating payslip PDF for PAJE, MERCELINE ARCENA (766)
+23/07/2026 14:38:03  Payslip PDF file generated for PAJE, MERCELINE ARCENA (766)
+23/07/2026 14:38:03  Checking if Sending of Payslip PDF is enabled
+23/07/2026 14:38:03  Sending of Payslip PDF email is not enabled
+23/07/2026 14:38:03  END of Payslip PDF Generator process
+23/07/2026 14:40:18  BEGIN Payslip PDF Generator process
+23/07/2026 14:40:18  Retrieve mail server settings
+23/07/2026 14:40:18  Generate list to process by Individual
+23/07/2026 14:40:18  Total records in the list to process: 1
+23/07/2026 14:40:18  Directory already exists: C:\TEMP\ES\PAYSLIP\20260716
+23/07/2026 14:40:18  Generating payslip PDF for PAJE, MERCELINE ARCENA (766)
+23/07/2026 14:40:21  Payslip PDF file generated for PAJE, MERCELINE ARCENA (766)
+23/07/2026 14:40:21  Checking if Sending of Payslip PDF is enabled
+23/07/2026 14:40:21  Sending of Payslip PDF email is not enabled
+23/07/2026 14:40:21  END of Payslip PDF Generator process
+23/07/2026 14:41:30  BEGIN Payslip PDF Generator process
+23/07/2026 14:41:30  Retrieve mail server settings
+23/07/2026 14:41:30  Generate list to process by Individual
+23/07/2026 14:41:30  Total records in the list to process: 1
+23/07/2026 14:41:30  Directory already exists: C:\TEMP\ES\PAYSLIP\20260716
+23/07/2026 14:41:30  Generating payslip PDF for PAJE, MERCELINE ARCENA (766)
+23/07/2026 14:41:33  Payslip PDF file generated for PAJE, MERCELINE ARCENA (766)
+23/07/2026 14:41:33  Checking if Sending of Payslip PDF is enabled
+23/07/2026 14:41:33  Sending of Payslip PDF email is not enabled
+23/07/2026 14:41:33  END of Payslip PDF Generator process
+23/07/2026 14:56:49  BEGIN Payslip PDF Generator process
+23/07/2026 14:56:49  Retrieve mail server settings
+23/07/2026 14:56:49  Generate list to process by Individual
+23/07/2026 14:56:49  Total records in the list to process: 1
+23/07/2026 14:56:49  Directory already exists: C:\TEMP\ES\PAYSLIP\20260716
+23/07/2026 14:56:49  Generating payslip PDF for PAJE, MERCELINE ARCENA (766)
+23/07/2026 14:56:52  Payslip PDF file generated for PAJE, MERCELINE ARCENA (766)
+23/07/2026 14:56:52  Checking if Sending of Payslip PDF is enabled
+23/07/2026 14:56:52  Sending of Payslip PDF email is not enabled
+23/07/2026 14:56:52  END of Payslip PDF Generator process
+23/07/2026 15:01:12  BEGIN Payslip PDF Generator process
+23/07/2026 15:01:12  Retrieve mail server settings
+23/07/2026 15:01:12  Generate list to process by Individual
+23/07/2026 15:01:12  Total records in the list to process: 1
+23/07/2026 15:01:12  Directory already exists: C:\TEMP\ES\PAYSLIP\20260716
+23/07/2026 15:01:12  Generating payslip PDF for PAJE, MERCELINE ARCENA (766)
+23/07/2026 15:01:15  Payslip PDF file generated for PAJE, MERCELINE ARCENA (766)
+23/07/2026 15:01:15  Checking if Sending of Payslip PDF is enabled
+23/07/2026 15:01:15  Sending of Payslip PDF email is not enabled
+23/07/2026 15:01:15  END of Payslip PDF Generator process
+23/07/2026 15:02:56  BEGIN Payslip PDF Generator process
+23/07/2026 15:02:56  Retrieve mail server settings
+23/07/2026 15:02:56  Generate list to process by Individual
+23/07/2026 15:02:56  Total records in the list to process: 1
+23/07/2026 15:02:56  Directory already exists: C:\TEMP\ES\PAYSLIP\20260716
+23/07/2026 15:02:56  Generating payslip PDF for PAJE, MERCELINE ARCENA (766)
+23/07/2026 15:02:59  Payslip PDF file generated for PAJE, MERCELINE ARCENA (766)
+23/07/2026 15:02:59  Checking if Sending of Payslip PDF is enabled
+23/07/2026 15:02:59  Sending of Payslip PDF email is not enabled
+23/07/2026 15:02:59  END of Payslip PDF Generator process
+23/07/2026 15:03:16  BEGIN Payslip PDF Generator process
+23/07/2026 15:03:16  Retrieve mail server settings
+23/07/2026 15:03:16  Generate list to process by Individual
+23/07/2026 15:03:16  Total records in the list to process: 1
+23/07/2026 15:03:16  Directory already exists: C:\TEMP\ES\PAYSLIP\20260716
+23/07/2026 15:03:16  Generating payslip PDF for PAJE, MERCELINE ARCENA (766)
+23/07/2026 15:03:18  Payslip PDF file generated for PAJE, MERCELINE ARCENA (766)
+23/07/2026 15:03:18  Checking if Sending of Payslip PDF is enabled
+23/07/2026 15:03:18  Sending of Payslip PDF email is not enabled
+23/07/2026 15:03:18  END of Payslip PDF Generator process
+23/07/2026 15:04:02  BEGIN Payslip PDF Generator process
+23/07/2026 15:04:02  Retrieve mail server settings
+23/07/2026 15:04:02  Generate list to process by Individual
+23/07/2026 15:04:02  Total records in the list to process: 1
+23/07/2026 15:04:02  Directory already exists: C:\TEMP\ES\PAYSLIP\20260716
+23/07/2026 15:04:02  Generating payslip PDF for PAJE, MERCELINE ARCENA (766)
+23/07/2026 15:04:04  Payslip PDF file generated for PAJE, MERCELINE ARCENA (766)
+23/07/2026 15:04:04  Checking if Sending of Payslip PDF is enabled
+23/07/2026 15:04:04  Sending of Payslip PDF email is not enabled
+23/07/2026 15:04:04  END of Payslip PDF Generator process
+23/07/2026 15:05:03  BEGIN Payslip PDF Generator process
+23/07/2026 15:05:03  Retrieve mail server settings
+23/07/2026 15:05:03  Generate list to process by Individual
+23/07/2026 15:05:03  Total records in the list to process: 1
+23/07/2026 15:05:03  Directory already exists: C:\TEMP\ES\PAYSLIP\20260716
+23/07/2026 15:05:03  Generating payslip PDF for PAJE, MERCELINE ARCENA (766)
+23/07/2026 15:05:05  Payslip PDF file generated for PAJE, MERCELINE ARCENA (766)
+23/07/2026 15:05:05  Checking if Sending of Payslip PDF is enabled
+23/07/2026 15:05:05  Sending of Payslip PDF email is not enabled
+23/07/2026 15:05:05  END of Payslip PDF Generator process
+23/07/2026 15:05:23  BEGIN Payslip PDF Generator process
+23/07/2026 15:05:23  Retrieve mail server settings
+23/07/2026 15:05:23  Generate list to process by Individual
+23/07/2026 15:05:23  Total records in the list to process: 1
+23/07/2026 15:05:23  Directory already exists: C:\TEMP\ES\PAYSLIP\20260716
+23/07/2026 15:05:23  Generating payslip PDF for PAJE, MERCELINE ARCENA (766)
+23/07/2026 15:05:26  Payslip PDF file generated for PAJE, MERCELINE ARCENA (766)
+23/07/2026 15:05:26  Checking if Sending of Payslip PDF is enabled
+23/07/2026 15:05:26  Sending of Payslip PDF email is not enabled
+23/07/2026 15:05:26  END of Payslip PDF Generator process
+23/07/2026 15:08:49  BEGIN Payslip PDF Generator process
+23/07/2026 15:08:49  Retrieve mail server settings
+23/07/2026 15:08:49  Generate list to process by Individual
+23/07/2026 15:08:49  Total records in the list to process: 1
+23/07/2026 15:08:49  Directory already exists: C:\TEMP\ES\PAYSLIP\20260716
+23/07/2026 15:08:49  Generating payslip PDF for PARCO, RAMIR DEL ROSARIO (818)
+23/07/2026 15:08:51  Payslip PDF file generated for PARCO, RAMIR DEL ROSARIO (818)
+23/07/2026 15:08:51  Checking if Sending of Payslip PDF is enabled
+23/07/2026 15:08:51  Sending of Payslip PDF email is not enabled
+23/07/2026 15:08:51  END of Payslip PDF Generator process
+23/07/2026 15:10:56  BEGIN Payslip PDF Generator process
+23/07/2026 15:10:56  Retrieve mail server settings
+23/07/2026 15:10:56  Generate list to process by Individual
+23/07/2026 15:10:56  Total records in the list to process: 1
+23/07/2026 15:10:56  Directory already exists: C:\TEMP\ES\PAYSLIP\20260716
+23/07/2026 15:10:56  Generating payslip PDF for PAJE, MERCELINE ARCENA (766)
+23/07/2026 15:10:59  Payslip PDF file generated for PAJE, MERCELINE ARCENA (766)
+23/07/2026 15:10:59  Checking if Sending of Payslip PDF is enabled
+23/07/2026 15:10:59  Sending of Payslip PDF email is not enabled
+23/07/2026 15:10:59  END of Payslip PDF Generator process
+23/07/2026 16:16:05  BEGIN Payslip PDF Generator process
+23/07/2026 16:16:05  Retrieve mail server settings
+23/07/2026 16:16:05  Generate list to process by Individual
+23/07/2026 16:16:05  Total records in the list to process: 1
+23/07/2026 16:16:05  Directory already exists: C:\TEMP\ES\PAYSLIP\20260716
+23/07/2026 16:16:05  Generating payslip PDF for PAJE, MERCELINE ARCENA (766)
+23/07/2026 16:16:08  Payslip PDF file generated for PAJE, MERCELINE ARCENA (766)
+23/07/2026 16:16:08  Checking if Sending of Payslip PDF is enabled
+23/07/2026 16:16:08  Sending of Payslip PDF email is not enabled
+23/07/2026 16:16:08  END of Payslip PDF Generator process
+23/07/2026 16:26:07  BEGIN Payslip PDF Generator process
+23/07/2026 16:26:07  Retrieve mail server settings
+23/07/2026 16:26:07  Generate list to process by Individual
+23/07/2026 16:26:07  Total records in the list to process: 1
+23/07/2026 16:26:07  Directory already exists: C:\TEMP\ES\PAYSLIP\20260716
+23/07/2026 16:26:07  Generating payslip PDF for PAJE, MERCELINE ARCENA (766)
+23/07/2026 16:26:07  System Error: System.ArgumentException: Column 'GhCardNumber' does not belong to table .
+   at System.Data.DataRow.GetDataColumn(String columnName)
+   at System.Data.DataRow.get_Item(String columnName)
+   at Payslip_PDF_Generator.frmMain.ProcessAndSendPayslip() in D:\00. SOFTDEV\00. DNM\CODES\GH-PAYSLIP GENERATOR\Payslip PDF Generator\frmMain.cs:line 504
+23/07/2026 16:26:07  END of Payslip PDF Generator process
+23/07/2026 16:26:58  BEGIN Payslip PDF Generator process
+23/07/2026 16:26:58  Retrieve mail server settings
+23/07/2026 16:26:58  Generate list to process by Individual
+23/07/2026 16:26:58  Total records in the list to process: 1
+23/07/2026 16:26:58  Directory already exists: C:\TEMP\ES\PAYSLIP\20260716
+23/07/2026 16:26:58  Generating payslip PDF for PAJE, MERCELINE ARCENA (766)
+23/07/2026 16:26:58  System Error: System.ArgumentException: Column 'GhCardNumber' does not belong to table .
+   at System.Data.DataRow.GetDataColumn(String columnName)
+   at System.Data.DataRow.get_Item(String columnName)
+   at Payslip_PDF_Generator.frmMain.ProcessAndSendPayslip() in D:\00. SOFTDEV\00. DNM\CODES\GH-PAYSLIP GENERATOR\Payslip PDF Generator\frmMain.cs:line 504
+23/07/2026 16:26:58  END of Payslip PDF Generator process
+23/07/2026 16:30:23  BEGIN Payslip PDF Generator process
+23/07/2026 16:30:23  Retrieve mail server settings
+23/07/2026 16:30:23  Generate list to process by Individual
+23/07/2026 16:30:23  Total records in the list to process: 1
+23/07/2026 16:30:23  Directory already exists: C:\TEMP\ES\PAYSLIP\20260716
+23/07/2026 16:30:23  Generating payslip PDF for PAJE, MERCELINE ARCENA (766)
+23/07/2026 16:30:26  Payslip PDF file generated for PAJE, MERCELINE ARCENA (766)
+23/07/2026 16:30:26  Checking if Sending of Payslip PDF is enabled
+23/07/2026 16:30:26  Sending of Payslip PDF email is not enabled
+23/07/2026 16:30:26  END of Payslip PDF Generator process
+23/07/2026 16:31:24  BEGIN Payslip PDF Generator process
+23/07/2026 16:31:24  Retrieve mail server settings
+23/07/2026 16:31:24  Generate list to process by Individual
+23/07/2026 16:31:24  Total records in the list to process: 1
+23/07/2026 16:31:24  Directory already exists: C:\TEMP\ES\PAYSLIP\20260716
+23/07/2026 16:31:24  Generating payslip PDF for PAJE, MERCELINE ARCENA (766)
+23/07/2026 16:31:27  Payslip PDF file generated for PAJE, MERCELINE ARCENA (766)
+23/07/2026 16:31:27  Checking if Sending of Payslip PDF is enabled
+23/07/2026 16:31:27  Sending of Payslip PDF email is not enabled
+23/07/2026 16:31:27  END of Payslip PDF Generator process
+23/07/2026 16:31:38  BEGIN Payslip PDF Generator process
+23/07/2026 16:31:38  Retrieve mail server settings
+23/07/2026 16:31:38  Generate list to process by Individual
+23/07/2026 16:31:38  Total records in the list to process: 1
+23/07/2026 16:31:38  Directory already exists: C:\TEMP\ES\PAYSLIP\20260716
+23/07/2026 16:31:38  Generating payslip PDF for PAJE, MERCELINE ARCENA (766)
+23/07/2026 16:31:41  Payslip PDF file generated for PAJE, MERCELINE ARCENA (766)
+23/07/2026 16:31:41  Checking if Sending of Payslip PDF is enabled
+23/07/2026 16:31:41  Sending of Payslip PDF email is not enabled
+23/07/2026 16:31:41  END of Payslip PDF Generator process
+23/07/2026 16:31:51  BEGIN Payslip PDF Generator process
+23/07/2026 16:31:51  Retrieve mail server settings
+23/07/2026 16:31:51  Generate list to process by Individual
+23/07/2026 16:31:51  Total records in the list to process: 1
+23/07/2026 16:31:51  Directory already exists: C:\TEMP\ES\PAYSLIP\20260716
+23/07/2026 16:31:51  Generating payslip PDF for PAJE, MERCELINE ARCENA (766)
+23/07/2026 16:31:54  Payslip PDF file generated for PAJE, MERCELINE ARCENA (766)
+23/07/2026 16:31:54  Checking if Sending of Payslip PDF is enabled
+23/07/2026 16:31:54  Sending of Payslip PDF email is not enabled
+23/07/2026 16:31:54  END of Payslip PDF Generator process
+23/07/2026 16:34:31  BEGIN Payslip PDF Generator process
+23/07/2026 16:34:31  Retrieve mail server settings
+23/07/2026 16:34:31  Generate list to process by Individual
+23/07/2026 16:34:31  Total records in the list to process: 1
+23/07/2026 16:34:31  Directory already exists: C:\TEMP\ES\PAYSLIP\20260716
+23/07/2026 16:34:31  Generating payslip PDF for PAJE, MERCELINE ARCENA (766)
+23/07/2026 16:34:34  Payslip PDF file generated for PAJE, MERCELINE ARCENA (766)
+23/07/2026 16:34:34  Checking if Sending of Payslip PDF is enabled
+23/07/2026 16:34:34  Sending of Payslip PDF email is not enabled
+23/07/2026 16:34:34  END of Payslip PDF Generator process
+23/07/2026 16:37:17  BEGIN Payslip PDF Generator process
+23/07/2026 16:37:17  Retrieve mail server settings
+23/07/2026 16:37:17  Generate list to process by Individual
+23/07/2026 16:37:17  Total records in the list to process: 6
+23/07/2026 16:37:17  Directory already exists: C:\TEMP\ES\PAYSLIP\20260716
+23/07/2026 16:37:17  Generating payslip PDF for FLORES, JANCIS LAUREANO (584)
+23/07/2026 16:37:20  Payslip PDF file generated for FLORES, JANCIS LAUREANO (584)
+23/07/2026 16:37:20  Checking if Sending of Payslip PDF is enabled
+23/07/2026 16:37:20  Sending of Payslip PDF email is not enabled
+23/07/2026 16:37:20  Generating payslip PDF for MEGU, ANGELICA SARACANLAO (681)
+23/07/2026 16:37:22  Payslip PDF file generated for MEGU, ANGELICA SARACANLAO (681)
+23/07/2026 16:37:22  Checking if Sending of Payslip PDF is enabled
+23/07/2026 16:37:22  Sending of Payslip PDF email is not enabled
+23/07/2026 16:37:22  Generating payslip PDF for PAJE, MERCELINE ARCENA (766)
+23/07/2026 16:37:25  Payslip PDF file generated for PAJE, MERCELINE ARCENA (766)
+23/07/2026 16:37:25  Checking if Sending of Payslip PDF is enabled
+23/07/2026 16:37:25  Sending of Payslip PDF email is not enabled
+23/07/2026 16:37:25  Generating payslip PDF for PARCO, RAMIR DEL ROSARIO (818)
+23/07/2026 16:37:27  Payslip PDF file generated for PARCO, RAMIR DEL ROSARIO (818)
+23/07/2026 16:37:27  Checking if Sending of Payslip PDF is enabled
+23/07/2026 16:37:27  Sending of Payslip PDF email is not enabled
+23/07/2026 16:37:27  Generating payslip PDF for COLICO, MA. INNAH MAE CAMU (860)
+23/07/2026 16:37:30  Payslip PDF file generated for COLICO, MA. INNAH MAE CAMU (860)
+23/07/2026 16:37:30  Checking if Sending of Payslip PDF is enabled
+23/07/2026 16:37:30  Sending of Payslip PDF email is not enabled
+23/07/2026 16:37:30  Generating payslip PDF for VALENZUELA, JEFFREY DELA CRUZ (1161)
+23/07/2026 16:37:32  Payslip PDF file generated for VALENZUELA, JEFFREY DELA CRUZ (1161)
+23/07/2026 16:37:32  Checking if Sending of Payslip PDF is enabled
+23/07/2026 16:37:32  Sending of Payslip PDF email is not enabled
+23/07/2026 16:37:32  END of Payslip PDF Generator process

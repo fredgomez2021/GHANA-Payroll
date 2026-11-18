@@ -1,0 +1,116 @@
+F:\FREDSKIE\EXACTSTAR\Payslip PDF Generator\bin\Debug\Payslip PDF Generator.exe.config
+F:\FREDSKIE\EXACTSTAR\Payslip PDF Generator\bin\Debug\Payslip PDF Generator.exe
+F:\FREDSKIE\EXACTSTAR\Payslip PDF Generator\bin\Debug\Payslip PDF Generator.pdb
+F:\FREDSKIE\EXACTSTAR\Payslip PDF Generator\bin\Debug\itextsharp.dll
+F:\FREDSKIE\EXACTSTAR\Payslip PDF Generator\bin\Debug\itextsharp.xml
+F:\FREDSKIE\EXACTSTAR\Payslip PDF Generator\obj\x86\Debug\Payslip_PDF_Generator.frmMain.resources
+F:\FREDSKIE\EXACTSTAR\Payslip PDF Generator\obj\x86\Debug\Payslip_PDF_Generator.Properties.Resources.resources
+F:\FREDSKIE\EXACTSTAR\Payslip PDF Generator\obj\x86\Debug\Payslip PDF Generator.csproj.GenerateResource.Cache
+F:\FREDSKIE\EXACTSTAR\Payslip PDF Generator\obj\x86\Debug\Payslip PDF Generator.exe
+F:\FREDSKIE\EXACTSTAR\Payslip PDF Generator\obj\x86\Debug\Payslip PDF Generator.pdb
+F:\FREDSKIE\SVN\EXACTSTAR\Payslip PDF Generator\bin\Debug\Payslip PDF Generator.exe.config
+F:\FREDSKIE\SVN\EXACTSTAR\Payslip PDF Generator\obj\x86\Debug\Payslip PDF Generator.exe
+F:\FREDSKIE\SVN\EXACTSTAR\Payslip PDF Generator\obj\x86\Debug\Payslip PDF Generator.pdb
+F:\FREDSKIE\SVN\EXACTSTAR\Payslip PDF Generator\bin\Debug\Payslip PDF Generator.exe
+F:\FREDSKIE\SVN\EXACTSTAR\Payslip PDF Generator\bin\Debug\Payslip PDF Generator.pdb
+F:\FREDSKIE\SVN\EXACTSTAR\Payslip PDF Generator\bin\Debug\itextsharp.dll
+F:\FREDSKIE\SVN\EXACTSTAR\Payslip PDF Generator\bin\Debug\itextsharp.xml
+F:\FREDSKIE\SVN\EXACTSTAR\Payslip PDF Generator\obj\x86\Debug\Payslip PDF Generator.csprojResolveAssemblyReference.cache
+F:\FREDSKIE\SVN\EXACTSTAR\Payslip PDF Generator\obj\x86\Debug\Payslip_PDF_Generator.frmMain.resources
+F:\FREDSKIE\SVN\EXACTSTAR\Payslip PDF Generator\obj\x86\Debug\Payslip_PDF_Generator.Properties.Resources.resources
+F:\FREDSKIE\SVN\EXACTSTAR\Payslip PDF Generator\obj\x86\Debug\Payslip PDF Generator.csproj.GenerateResource.Cache
+F:\FREDSKIE\SVN\EXACTSTAR\Payslip PDF Generator\bin\Debug\DotNetZip.dll
+F:\FREDSKIE\SVN\EXACTSTAR\Payslip PDF Generator\bin\Debug\DotNetZip.xml
+G:\FREDSKIE\SVN\EXACTSTAR\Payslip PDF Generator\bin\Debug\Payslip PDF Generator.exe.config
+G:\FREDSKIE\SVN\EXACTSTAR\Payslip PDF Generator\obj\x86\Debug\Payslip PDF Generator.exe
+G:\FREDSKIE\SVN\EXACTSTAR\Payslip PDF Generator\obj\x86\Debug\Payslip PDF Generator.pdb
+G:\FREDSKIE\SVN\EXACTSTAR\Payslip PDF Generator\bin\Debug\Payslip PDF Generator.exe
+G:\FREDSKIE\SVN\EXACTSTAR\Payslip PDF Generator\bin\Debug\Payslip PDF Generator.pdb
+G:\FREDSKIE\SVN\EXACTSTAR\Payslip PDF Generator\bin\Debug\DotNetZip.dll
+G:\FREDSKIE\SVN\EXACTSTAR\Payslip PDF Generator\bin\Debug\DotNetZip.xml
+G:\FREDSKIE\SVN\EXACTSTAR\Payslip PDF Generator\obj\x86\Debug\Payslip_PDF_Generator.frmMain.resources
+G:\FREDSKIE\SVN\EXACTSTAR\Payslip PDF Generator\obj\x86\Debug\Payslip_PDF_Generator.Properties.Resources.resources
+G:\FREDSKIE\SVN\EXACTSTAR\Payslip PDF Generator\obj\x86\Debug\Payslip PDF Generator.csproj.GenerateResource.Cache
+C:\Users\dnmacabales\Desktop\New folder\Payslip PDF Generator\Payslip PDF Generator\obj\x86\Debug\Payslip PDF Generator.csproj.AssemblyReference.cache
+C:\Users\dnmacabales\Desktop\New folder\Payslip PDF Generator\Payslip PDF Generator\obj\x86\Debug\Payslip PDF Generator.exe
+C:\Users\dnmacabales\Desktop\New folder\Payslip PDF Generator\Payslip PDF Generator\obj\x86\Debug\Payslip PDF Generator.pdb
+C:\Users\dnmacabales\Desktop\New folder\Payslip PDF Generator\Payslip PDF Generator\bin\Debug\Payslip PDF Generator.exe.config
+C:\Users\dnmacabales\Desktop\New folder\Payslip PDF Generator\Payslip PDF Generator\bin\Debug\Payslip PDF Generator.exe
+C:\Users\dnmacabales\Desktop\New folder\Payslip PDF Generator\Payslip PDF Generator\bin\Debug\Payslip PDF Generator.pdb
+C:\Users\dnmacabales\Desktop\New folder\Payslip PDF Generator\Payslip PDF Generator\bin\Debug\DotNetZip.dll
+C:\Users\dnmacabales\Desktop\New folder\Payslip PDF Generator\Payslip PDF Generator\bin\Debug\DotNetZip.xml
+C:\Users\dnmacabales\Desktop\New folder\Payslip PDF Generator\Payslip PDF Generator\obj\x86\Debug\Payslip_PDF_Generator.frmMain.resources
+C:\Users\dnmacabales\Desktop\New folder\Payslip PDF Generator\Payslip PDF Generator\obj\x86\Debug\Payslip_PDF_Generator.Properties.Resources.resources
+C:\Users\dnmacabales\Desktop\New folder\Payslip PDF Generator\Payslip PDF Generator\obj\x86\Debug\Payslip PDF Generator.csproj.GenerateResource.cache
+C:\Users\dnmacabales\Desktop\New folder\Payslip PDF Generator\Payslip PDF Generator\obj\x86\Debug\Payslip PDF Generator.csproj.CoreCompileInputs.cache
+G:\FREDSKIE\SVN\EXACTSTAR\Payslip PDF Generator\obj\x86\Debug\Payslip PDF Generator.csprojResolveAssemblyReference.cache
+D:\SOURCE\EXACTSTAR\ES-PAYROLL-OTHERS\Payslip PDF Generator\bin\Debug\Payslip PDF Generator.exe.config
+D:\SOURCE\EXACTSTAR\ES-PAYROLL-OTHERS\Payslip PDF Generator\bin\Debug\Payslip PDF Generator.exe
+D:\SOURCE\EXACTSTAR\ES-PAYROLL-OTHERS\Payslip PDF Generator\bin\Debug\Payslip PDF Generator.pdb
+D:\SOURCE\EXACTSTAR\ES-PAYROLL-OTHERS\Payslip PDF Generator\bin\Debug\DotNetZip.dll
+D:\SOURCE\EXACTSTAR\ES-PAYROLL-OTHERS\Payslip PDF Generator\bin\Debug\DotNetZip.xml
+D:\SOURCE\EXACTSTAR\ES-PAYROLL-OTHERS\Payslip PDF Generator\obj\x86\Debug\Payslip PDF Generator.csproj.AssemblyReference.cache
+D:\SOURCE\EXACTSTAR\ES-PAYROLL-OTHERS\Payslip PDF Generator\obj\x86\Debug\Payslip_PDF_Generator.frmMain.resources
+D:\SOURCE\EXACTSTAR\ES-PAYROLL-OTHERS\Payslip PDF Generator\obj\x86\Debug\Payslip_PDF_Generator.Properties.Resources.resources
+D:\SOURCE\EXACTSTAR\ES-PAYROLL-OTHERS\Payslip PDF Generator\obj\x86\Debug\Payslip PDF Generator.csproj.GenerateResource.cache
+D:\SOURCE\EXACTSTAR\ES-PAYROLL-OTHERS\Payslip PDF Generator\obj\x86\Debug\Payslip PDF Generator.csproj.CoreCompileInputs.cache
+D:\SOURCE\EXACTSTAR\ES-PAYROLL-OTHERS\Payslip PDF Generator\obj\x86\Debug\Payslip .77CE183C.Up2Date
+D:\SOURCE\EXACTSTAR\ES-PAYROLL-OTHERS\Payslip PDF Generator\obj\x86\Debug\Payslip PDF Generator.exe
+D:\SOURCE\EXACTSTAR\ES-PAYROLL-OTHERS\Payslip PDF Generator\obj\x86\Debug\Payslip PDF Generator.pdb
+C:\Users\Fred\Desktop\Payslip PDF Generator\bin\Debug\Payslip PDF Generator.exe.config
+C:\Users\Fred\Desktop\Payslip PDF Generator\bin\Debug\Payslip PDF Generator.exe
+C:\Users\Fred\Desktop\Payslip PDF Generator\bin\Debug\Payslip PDF Generator.pdb
+C:\Users\Fred\Desktop\Payslip PDF Generator\bin\Debug\DotNetZip.dll
+C:\Users\Fred\Desktop\Payslip PDF Generator\bin\Debug\DotNetZip.xml
+C:\Users\Fred\Desktop\Payslip PDF Generator\obj\x86\Debug\Payslip PDF Generator.csproj.AssemblyReference.cache
+C:\Users\Fred\Desktop\Payslip PDF Generator\obj\x86\Debug\Payslip_PDF_Generator.frmMain.resources
+C:\Users\Fred\Desktop\Payslip PDF Generator\obj\x86\Debug\Payslip_PDF_Generator.Properties.Resources.resources
+C:\Users\Fred\Desktop\Payslip PDF Generator\obj\x86\Debug\Payslip PDF Generator.csproj.GenerateResource.cache
+C:\Users\Fred\Desktop\Payslip PDF Generator\obj\x86\Debug\Payslip PDF Generator.csproj.CoreCompileInputs.cache
+C:\Users\Fred\Desktop\Payslip PDF Generator\obj\x86\Debug\Payslip .77CE183C.Up2Date
+C:\Users\Fred\Desktop\Payslip PDF Generator\obj\x86\Debug\Payslip PDF Generator.exe
+C:\Users\Fred\Desktop\Payslip PDF Generator\obj\x86\Debug\Payslip PDF Generator.pdb
+D:\00. SOFTDEV\00. DNM\CODES\GH-PAYSLIP GENERATOR\Payslip PDF Generator\bin\Debug\Images\BUWELO.png
+D:\00. SOFTDEV\00. DNM\CODES\GH-PAYSLIP GENERATOR\Payslip PDF Generator\bin\Debug\Payslip PDF Generator.exe.config
+D:\00. SOFTDEV\00. DNM\CODES\GH-PAYSLIP GENERATOR\Payslip PDF Generator\bin\Debug\Payslip PDF Generator.exe
+D:\00. SOFTDEV\00. DNM\CODES\GH-PAYSLIP GENERATOR\Payslip PDF Generator\bin\Debug\Payslip PDF Generator.pdb
+D:\00. SOFTDEV\00. DNM\CODES\GH-PAYSLIP GENERATOR\Payslip PDF Generator\bin\Debug\DotNetZip.dll
+D:\00. SOFTDEV\00. DNM\CODES\GH-PAYSLIP GENERATOR\Payslip PDF Generator\bin\Debug\DotNetZip.xml
+D:\00. SOFTDEV\00. DNM\CODES\GH-PAYSLIP GENERATOR\Payslip PDF Generator\obj\x86\Debug\Payslip PDF Generator.csproj.AssemblyReference.cache
+D:\00. SOFTDEV\00. DNM\CODES\GH-PAYSLIP GENERATOR\Payslip PDF Generator\obj\x86\Debug\Payslip_PDF_Generator.frmMain.resources
+D:\00. SOFTDEV\00. DNM\CODES\GH-PAYSLIP GENERATOR\Payslip PDF Generator\obj\x86\Debug\Payslip_PDF_Generator.Properties.Resources.resources
+D:\00. SOFTDEV\00. DNM\CODES\GH-PAYSLIP GENERATOR\Payslip PDF Generator\obj\x86\Debug\Payslip PDF Generator.csproj.GenerateResource.cache
+D:\00. SOFTDEV\00. DNM\CODES\GH-PAYSLIP GENERATOR\Payslip PDF Generator\obj\x86\Debug\Payslip PDF Generator.csproj.CoreCompileInputs.cache
+D:\00. SOFTDEV\00. DNM\CODES\GH-PAYSLIP GENERATOR\Payslip PDF Generator\obj\x86\Debug\Payslip .77CE183C.Up2Date
+D:\00. SOFTDEV\00. DNM\CODES\GH-PAYSLIP GENERATOR\Payslip PDF Generator\obj\x86\Debug\Payslip PDF Generator.exe
+D:\00. SOFTDEV\00. DNM\CODES\GH-PAYSLIP GENERATOR\Payslip PDF Generator\obj\x86\Debug\Payslip PDF Generator.pdb
+D:\00. SOFTDEV\00. DNM\CODES\GH-PAYSLIP GENERATOR\Payslip PDF Generator\obj\x86\Debug\Payslip PDF Generator.exe.config
+C:\TEMP\ES IMPORT FILES\GHANA\Payslip PDF Generator\obj\x86\Debug\Payslip PDF Generator.csproj.AssemblyReference.cache
+C:\TEMP\ES IMPORT FILES\GHANA\Payslip PDF Generator\obj\x86\Debug\Payslip_PDF_Generator.frmMain.resources
+C:\TEMP\ES IMPORT FILES\GHANA\Payslip PDF Generator\obj\x86\Debug\Payslip_PDF_Generator.Properties.Resources.resources
+C:\TEMP\ES IMPORT FILES\GHANA\Payslip PDF Generator\obj\x86\Debug\Payslip PDF Generator.csproj.GenerateResource.cache
+C:\TEMP\ES IMPORT FILES\GHANA\Payslip PDF Generator\obj\x86\Debug\Payslip PDF Generator.csproj.CoreCompileInputs.cache
+C:\TEMP\ES IMPORT FILES\GHANA\Payslip PDF Generator\obj\x86\Debug\Payslip PDF Generator.exe
+C:\TEMP\ES IMPORT FILES\GHANA\Payslip PDF Generator\obj\x86\Debug\Payslip PDF Generator.pdb
+C:\TEMP\ES IMPORT FILES\GHANA\Payslip PDF Generator\bin\Debug\Images\BUWELO.png
+C:\TEMP\ES IMPORT FILES\GHANA\Payslip PDF Generator\bin\Debug\Payslip PDF Generator.exe.config
+C:\TEMP\ES IMPORT FILES\GHANA\Payslip PDF Generator\bin\Debug\Payslip PDF Generator.exe
+C:\TEMP\ES IMPORT FILES\GHANA\Payslip PDF Generator\bin\Debug\Payslip PDF Generator.pdb
+C:\TEMP\ES IMPORT FILES\GHANA\Payslip PDF Generator\bin\Debug\DotNetZip.dll
+C:\TEMP\ES IMPORT FILES\GHANA\Payslip PDF Generator\bin\Debug\DotNetZip.xml
+C:\TEMP\ES IMPORT FILES\GHANA\Payslip PDF Generator\obj\x86\Debug\Payslip .77CE183C.Up2Date
+C:\TEMP\ES IMPORT FILES\GHANA\Payslip PDF Generator-NEW FORMAT\bin\Debug\Images\BUWELO.png
+C:\TEMP\ES IMPORT FILES\GHANA\Payslip PDF Generator-NEW FORMAT\bin\Debug\Images\BuweloLogo.png
+C:\TEMP\ES IMPORT FILES\GHANA\Payslip PDF Generator-NEW FORMAT\bin\Debug\Payslip PDF Generator.exe.config
+C:\TEMP\ES IMPORT FILES\GHANA\Payslip PDF Generator-NEW FORMAT\bin\Debug\Payslip PDF Generator.exe
+C:\TEMP\ES IMPORT FILES\GHANA\Payslip PDF Generator-NEW FORMAT\bin\Debug\Payslip PDF Generator.pdb
+C:\TEMP\ES IMPORT FILES\GHANA\Payslip PDF Generator-NEW FORMAT\bin\Debug\DotNetZip.dll
+C:\TEMP\ES IMPORT FILES\GHANA\Payslip PDF Generator-NEW FORMAT\bin\Debug\DotNetZip.xml
+C:\TEMP\ES IMPORT FILES\GHANA\Payslip PDF Generator-NEW FORMAT\obj\x86\Debug\Payslip PDF Generator.csproj.AssemblyReference.cache
+C:\TEMP\ES IMPORT FILES\GHANA\Payslip PDF Generator-NEW FORMAT\obj\x86\Debug\Payslip_PDF_Generator.frmMain.resources
+C:\TEMP\ES IMPORT FILES\GHANA\Payslip PDF Generator-NEW FORMAT\obj\x86\Debug\Payslip_PDF_Generator.Properties.Resources.resources
+C:\TEMP\ES IMPORT FILES\GHANA\Payslip PDF Generator-NEW FORMAT\obj\x86\Debug\Payslip PDF Generator.csproj.GenerateResource.cache
+C:\TEMP\ES IMPORT FILES\GHANA\Payslip PDF Generator-NEW FORMAT\obj\x86\Debug\Payslip PDF Generator.csproj.CoreCompileInputs.cache
+C:\TEMP\ES IMPORT FILES\GHANA\Payslip PDF Generator-NEW FORMAT\obj\x86\Debug\Payslip .77CE183C.Up2Date
+C:\TEMP\ES IMPORT FILES\GHANA\Payslip PDF Generator-NEW FORMAT\obj\x86\Debug\Payslip PDF Generator.exe
+C:\TEMP\ES IMPORT FILES\GHANA\Payslip PDF Generator-NEW FORMAT\obj\x86\Debug\Payslip PDF Generator.pdb

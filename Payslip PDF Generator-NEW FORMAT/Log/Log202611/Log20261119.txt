@@ -1,0 +1,20 @@
+19/11/2026 00:53:11  BEGIN Payslip PDF Generator process
+19/11/2026 00:53:11  Retrieve mail server settings
+19/11/2026 00:53:11  Generate list to process by Individual
+19/11/2026 00:53:11  Total records in the list to process: 1
+19/11/2026 00:53:11  Directory already exists: C:\TEMP\ES IMPORT FILES\GHANA\PAYSLIP\20260921
+19/11/2026 00:53:11  Generating payslip PDF for PENNEIGH, HENRY (2330374)
+19/11/2026 00:55:23  Payslip PDF file generated for PENNEIGH, HENRY (2330374)
+19/11/2026 00:55:23  Checking if Sending of Payslip PDF is enabled
+19/11/2026 00:55:23  Sending of Payslip PDF email is not enabled
+19/11/2026 00:55:24  END of Payslip PDF Generator process
+19/11/2026 00:59:05  BEGIN Payslip PDF Generator process
+19/11/2026 00:59:05  Retrieve mail server settings
+19/11/2026 00:59:05  Generate list to process by Individual
+19/11/2026 00:59:05  Total records in the list to process: 1
+19/11/2026 00:59:05  Directory already exists: C:\TEMP\ES IMPORT FILES\GHANA\PAYSLIP\20260921
+19/11/2026 00:59:05  Generating payslip PDF for PENNEIGH, HENRY (2330374)
+19/11/2026 00:59:14  Payslip PDF file generated for PENNEIGH, HENRY (2330374)
+19/11/2026 00:59:14  Checking if Sending of Payslip PDF is enabled
+19/11/2026 00:59:14  Sending of Payslip PDF email is not enabled
+19/11/2026 00:59:14  END of Payslip PDF Generator process

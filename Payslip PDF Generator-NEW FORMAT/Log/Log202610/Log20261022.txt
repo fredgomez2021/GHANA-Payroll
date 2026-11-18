@@ -1,0 +1,72 @@
+22/10/2026 00:14:35  BEGIN Payslip PDF Generator process
+22/10/2026 00:14:35  Retrieve mail server settings
+22/10/2026 00:14:35  Generate list to process by Individual
+22/10/2026 00:14:35  Total records in the list to process: 1
+22/10/2026 00:14:35  Creating directory: C:\TEMP\ES IMPORT FILES\GHANA\PAYSLIPx\20260821
+22/10/2026 00:14:35  Generating payslip PDF for MENSAH, JOSEPH ASAMOAH (2330003)
+22/10/2026 00:15:14  Payslip PDF file generated for MENSAH, JOSEPH ASAMOAH (2330003)
+22/10/2026 00:15:14  Checking if Sending of Payslip PDF is enabled
+22/10/2026 00:15:14  Sending of Payslip PDF email is not enabled
+22/10/2026 00:15:14  END of Payslip PDF Generator process
+22/10/2026 09:49:44  BEGIN Payslip PDF Generator process
+22/10/2026 09:49:44  Retrieve mail server settings
+22/10/2026 09:49:44  Generate list to process by Individual
+22/10/2026 09:49:44  No records found.
+22/10/2026 09:50:05  BEGIN Payslip PDF Generator process
+22/10/2026 09:50:05  Retrieve mail server settings
+22/10/2026 09:50:05  Generate list to process by Individual
+22/10/2026 09:50:05  No records found.
+22/10/2026 09:50:09  BEGIN Payslip PDF Generator process
+22/10/2026 09:50:09  Retrieve mail server settings
+22/10/2026 09:50:09  Generate list to process by Individual
+22/10/2026 09:50:09  No records found.
+22/10/2026 10:08:19  BEGIN Payslip PDF Generator process
+22/10/2026 10:08:19  Retrieve mail server settings
+22/10/2026 10:08:19  Generate list to process by Individual
+22/10/2026 10:08:19  Total records in the list to process: 1
+22/10/2026 10:08:19  Directory already exists: C:\TEMP\ES IMPORT FILES\GHANA\PAYSLIP\20260821
+22/10/2026 10:08:19  Generating payslip PDF for OSEI, FRANCISCA NANA (2330224)
+22/10/2026 10:08:28  Payslip PDF file generated for OSEI, FRANCISCA NANA (2330224)
+22/10/2026 10:08:28  Checking if Sending of Payslip PDF is enabled
+22/10/2026 10:08:28  Sending of Payslip PDF email is not enabled
+22/10/2026 10:08:28  END of Payslip PDF Generator process
+22/10/2026 10:10:21  BEGIN Payslip PDF Generator process
+22/10/2026 10:10:22  Retrieve mail server settings
+22/10/2026 10:10:22  Generate list to process by Individual
+22/10/2026 10:10:22  Total records in the list to process: 1
+22/10/2026 10:10:22  Directory already exists: C:\TEMP\ES IMPORT FILES\GHANA\PAYSLIP\20260821
+22/10/2026 10:10:22  Generating payslip PDF for NTI, MARTIN OBENG (2330095)
+22/10/2026 10:10:24  Payslip PDF file generated for NTI, MARTIN OBENG (2330095)
+22/10/2026 10:10:24  Checking if Sending of Payslip PDF is enabled
+22/10/2026 10:10:24  Sending of Payslip PDF email is not enabled
+22/10/2026 10:10:24  END of Payslip PDF Generator process
+22/10/2026 12:29:57  BEGIN Payslip PDF Generator process
+22/10/2026 12:29:57  Retrieve mail server settings
+22/10/2026 12:29:57  Generate list to process by Individual
+22/10/2026 12:29:57  Total records in the list to process: 1
+22/10/2026 12:29:57  Directory already exists: C:\TEMP\ES IMPORT FILES\GHANA\PAYSLIP\20260821
+22/10/2026 12:29:57  Generating payslip PDF for NTI, MARTIN OBENG (2330095)
+22/10/2026 12:30:01  Payslip PDF file generated for NTI, MARTIN OBENG (2330095)
+22/10/2026 12:30:01  Checking if Sending of Payslip PDF is enabled
+22/10/2026 12:30:01  Sending of Payslip PDF email is not enabled
+22/10/2026 12:30:01  END of Payslip PDF Generator process
+22/10/2026 15:51:28  BEGIN Payslip PDF Generator process
+22/10/2026 15:51:28  Retrieve mail server settings
+22/10/2026 15:51:28  Generate list to process by Individual
+22/10/2026 15:51:28  Total records in the list to process: 1
+22/10/2026 15:51:28  Directory already exists: C:\TEMP\ES IMPORT FILES\GHANA\PAYSLIP\20260821
+22/10/2026 15:51:28  Generating payslip PDF for NTI, MARTIN OBENG (2330095)
+22/10/2026 15:51:33  Payslip PDF file generated for NTI, MARTIN OBENG (2330095)
+22/10/2026 15:51:33  Checking if Sending of Payslip PDF is enabled
+22/10/2026 15:51:33  Sending of Payslip PDF email is not enabled
+22/10/2026 15:51:33  END of Payslip PDF Generator process
+22/10/2026 15:53:50  BEGIN Payslip PDF Generator process
+22/10/2026 15:53:50  Retrieve mail server settings
+22/10/2026 15:53:50  Generate list to process by Individual
+22/10/2026 15:53:50  Total records in the list to process: 1
+22/10/2026 15:53:50  Directory already exists: C:\TEMP\ES IMPORT FILES\GHANA\PAYSLIP\20260821
+22/10/2026 15:53:50  Generating payslip PDF for NTI, MARTIN OBENG (2330095)
+22/10/2026 15:53:52  Payslip PDF file generated for NTI, MARTIN OBENG (2330095)
+22/10/2026 15:53:52  Checking if Sending of Payslip PDF is enabled
+22/10/2026 15:53:52  Sending of Payslip PDF email is not enabled
+22/10/2026 15:53:52  END of Payslip PDF Generator process

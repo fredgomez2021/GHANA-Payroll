@@ -1,0 +1,66 @@
+08/10/2026 13:34:20  BEGIN Payslip PDF Generator process
+08/10/2026 13:34:20  Retrieve mail server settings
+08/10/2026 13:34:20  Generate list to process by Individual
+08/10/2026 13:34:20  Total records in the list to process: 1
+08/10/2026 13:34:20  Creating directory: C:\TEMP\ES IMPORT FILES\GHANA\PAYSLIP\20260821
+08/10/2026 13:34:20  Generating payslip PDF for MENSAH, JOSEPH ASAMOAH (2330003)
+08/10/2026 13:34:25  Payslip PDF file generated for MENSAH, JOSEPH ASAMOAH (2330003)
+08/10/2026 13:34:25  Checking if Sending of Payslip PDF is enabled
+08/10/2026 13:34:25  Sending of Payslip PDF email is not enabled
+08/10/2026 13:34:25  END of Payslip PDF Generator process
+08/10/2026 13:35:11  BEGIN Payslip PDF Generator process
+08/10/2026 13:35:11  Retrieve mail server settings
+08/10/2026 13:35:11  Generate list to process by Individual
+08/10/2026 13:35:11  Total records in the list to process: 1
+08/10/2026 13:35:11  Directory already exists: C:\TEMP\ES IMPORT FILES\GHANA\PAYSLIP\20260821
+08/10/2026 13:35:11  Generating payslip PDF for MENSAH, JOSEPH ASAMOAH (2330003)
+08/10/2026 13:35:16  Payslip PDF file generated for MENSAH, JOSEPH ASAMOAH (2330003)
+08/10/2026 13:35:16  Checking if Sending of Payslip PDF is enabled
+08/10/2026 13:35:16  Sending of Payslip PDF email is not enabled
+08/10/2026 13:35:16  END of Payslip PDF Generator process
+08/10/2026 14:08:11  BEGIN Payslip PDF Generator process
+08/10/2026 14:08:11  Retrieve mail server settings
+08/10/2026 14:08:11  Generate list to process by Individual
+08/10/2026 14:08:11  Total records in the list to process: 1
+08/10/2026 14:08:11  Directory already exists: C:\TEMP\ES IMPORT FILES\GHANA\PAYSLIP\20260821
+08/10/2026 14:08:11  Generating payslip PDF for MENSAH, JOSEPH ASAMOAH (2330003)
+08/10/2026 14:08:15  Payslip PDF file generated for MENSAH, JOSEPH ASAMOAH (2330003)
+08/10/2026 14:08:15  Checking if Sending of Payslip PDF is enabled
+08/10/2026 14:08:15  Sending of Payslip PDF email is not enabled
+08/10/2026 14:08:15  END of Payslip PDF Generator process
+08/10/2026 14:09:58  BEGIN Payslip PDF Generator process
+08/10/2026 14:09:58  Retrieve mail server settings
+08/10/2026 14:09:58  Generate list to process by Individual
+08/10/2026 14:09:58  Total records in the list to process: 1
+08/10/2026 14:09:58  Directory already exists: C:\TEMP\ES IMPORT FILES\GHANA\PAYSLIP\20260821
+08/10/2026 14:09:58  Generating payslip PDF for MENSAH, JOSEPH ASAMOAH (2330003)
+08/10/2026 14:10:07  Payslip PDF file generated for MENSAH, JOSEPH ASAMOAH (2330003)
+08/10/2026 14:10:07  Checking if Sending of Payslip PDF is enabled
+08/10/2026 14:10:07  Sending of Payslip PDF email is not enabled
+08/10/2026 14:10:07  END of Payslip PDF Generator process
+08/10/2026 16:48:43  BEGIN Payslip PDF Generator process
+08/10/2026 16:48:43  Retrieve mail server settings
+08/10/2026 16:48:43  Generate list to process by Individual
+08/10/2026 16:48:43  Total records in the list to process: 1
+08/10/2026 16:48:43  Directory already exists: C:\TEMP\ES IMPORT FILES\GHANA\PAYSLIP\20260821
+08/10/2026 16:48:43  Generating payslip PDF for MENSAH, JOSEPH ASAMOAH (2330003)
+08/10/2026 16:50:32  BEGIN Payslip PDF Generator process
+08/10/2026 16:50:32  Retrieve mail server settings
+08/10/2026 16:50:32  Generate list to process by Individual
+08/10/2026 16:50:32  Total records in the list to process: 1
+08/10/2026 16:50:32  Directory already exists: C:\TEMP\ES IMPORT FILES\GHANA\PAYSLIP\20260821
+08/10/2026 16:50:32  Generating payslip PDF for MENSAH, JOSEPH ASAMOAH (2330003)
+08/10/2026 16:50:39  Payslip PDF file generated for MENSAH, JOSEPH ASAMOAH (2330003)
+08/10/2026 16:50:39  Checking if Sending of Payslip PDF is enabled
+08/10/2026 16:50:39  Sending of Payslip PDF email is not enabled
+08/10/2026 16:50:39  END of Payslip PDF Generator process
+08/10/2026 16:51:55  BEGIN Payslip PDF Generator process
+08/10/2026 16:51:55  Retrieve mail server settings
+08/10/2026 16:51:55  Generate list to process by Individual
+08/10/2026 16:51:55  Total records in the list to process: 1
+08/10/2026 16:51:55  Directory already exists: C:\TEMP\ES IMPORT FILES\GHANA\PAYSLIP\20260821
+08/10/2026 16:51:55  Generating payslip PDF for MENSAH, JOSEPH ASAMOAH (2330003)
+08/10/2026 16:51:59  Payslip PDF file generated for MENSAH, JOSEPH ASAMOAH (2330003)
+08/10/2026 16:51:59  Checking if Sending of Payslip PDF is enabled
+08/10/2026 16:51:59  Sending of Payslip PDF email is not enabled
+08/10/2026 16:51:59  END of Payslip PDF Generator process

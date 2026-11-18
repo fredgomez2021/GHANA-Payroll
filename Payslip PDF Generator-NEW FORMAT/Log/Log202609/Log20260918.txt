@@ -1,0 +1,20 @@
+18/09/2026 09:28:03  BEGIN Payslip PDF Generator process
+18/09/2026 09:28:03  Retrieve mail server settings
+18/09/2026 09:28:03  Generate list to process by Individual
+18/09/2026 09:28:03  Total records in the list to process: 1
+18/09/2026 09:28:03  Directory already exists: C:\TEMP\ES IMPORT FILES\GHANA\PAYSLIP\20260721
+18/09/2026 09:28:03  Generating payslip PDF for ADAGLO, JACOB (2330167)
+18/09/2026 09:28:07  Payslip PDF file generated for ADAGLO, JACOB (2330167)
+18/09/2026 09:28:07  Checking if Sending of Payslip PDF is enabled
+18/09/2026 09:28:07  Sending of Payslip PDF email is not enabled
+18/09/2026 09:28:07  END of Payslip PDF Generator process
+18/09/2026 16:02:06  BEGIN Payslip PDF Generator process
+18/09/2026 16:02:06  Retrieve mail server settings
+18/09/2026 16:02:06  Generate list to process by Individual
+18/09/2026 16:02:06  Total records in the list to process: 1
+18/09/2026 16:02:06  Directory already exists: C:\TEMP\ES IMPORT FILES\GHANA\PAYSLIP\20260721
+18/09/2026 16:02:06  Generating payslip PDF for ADAGLO, JACOB (2330167)
+18/09/2026 16:02:11  Payslip PDF file generated for ADAGLO, JACOB (2330167)
+18/09/2026 16:02:11  Checking if Sending of Payslip PDF is enabled
+18/09/2026 16:02:11  Sending of Payslip PDF email is not enabled
+18/09/2026 16:02:11  END of Payslip PDF Generator process

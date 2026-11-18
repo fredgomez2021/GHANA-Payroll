@@ -1,0 +1,2 @@
+14/03/2025 09:20:41  Email found for GOMEZ, FREDRICK MONTERDE(fred.gomez@buwelo.com)
+14/03/2025 09:20:49  Error occurred in sending mail: The SMTP server requires a secure connection or the client was not authenticated. The server response was: 5.7.0 Must issue a STARTTLS command first. For more information, go to

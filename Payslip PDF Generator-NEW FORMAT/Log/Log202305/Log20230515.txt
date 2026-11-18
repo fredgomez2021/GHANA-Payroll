@@ -1,0 +1,20 @@
+15/05/2023 21:13:57  BEGIN Payslip PDF Generator process
+15/05/2023 21:13:57  Retrieve mail server settings
+15/05/2023 21:13:57  Generate list to process by Individual
+15/05/2023 21:13:57  Total records in the list to process: 1
+15/05/2023 21:13:57  Directory already exists: D:\TESTING\APPLICATIONS\PAYSLIP PDF GENERATOR\PAYSLIP\20230416
+15/05/2023 21:13:58  Generating payslip PDF for GOMEZ, FREDRICK MONTERDE (607)
+15/05/2023 21:17:09  BEGIN Payslip PDF Generator process
+15/05/2023 21:17:09  Retrieve mail server settings
+15/05/2023 21:17:09  Generate list to process by Individual
+15/05/2023 21:17:09  Total records in the list to process: 1
+15/05/2023 21:17:09  Directory already exists: D:\TESTING\APPLICATIONS\PAYSLIP PDF GENERATOR\PAYSLIP\20230416
+15/05/2023 21:17:09  Generating payslip PDF for GOMEZ, FREDRICK MONTERDE (607)
+15/05/2023 21:17:09  Payslip PDF file generated for GOMEZ, FREDRICK MONTERDE (607)
+15/05/2023 21:17:09  Checking if Sending of Payslip PDF is enabled
+15/05/2023 21:17:09  Sending of Payslip PDF via email is selected
+15/05/2023 21:17:09  Sending Payslip PDF email to GOMEZ, FREDRICK MONTERDE(607)
+15/05/2023 21:17:09  Email found for GOMEZ, FREDRICK MONTERDE(fred.gomez@buwelo.com)
+15/05/2023 21:17:09  Attempting to send Payslip PDF...
+15/05/2023 21:17:11  Error occurred in sending mail: The SMTP server requires a secure connection or the client was not authenticated. The server response was: 5.7.0 Authentication Required. Learn more at
+15/05/2023 21:17:11  END of Payslip PDF Generator process

@@ -1,0 +1,34 @@
+01/11/2021 10:20:15  BEGIN Payslip PDF Generator process
+01/11/2021 10:20:15  Retrieve mail server settings
+01/11/2021 10:20:15  Generate list to process by Individual
+01/11/2021 10:20:15  Total records in the list to process: 1
+01/11/2021 10:20:15  Creating directory: C:\Temp\Payslips\20211001
+01/11/2021 10:20:15  Generating payslip PDF for GOMEZ, FREDRICK MONTERDE (607)
+01/11/2021 10:20:15  Payslip PDF file generated for GOMEZ, FREDRICK MONTERDE (607)
+01/11/2021 10:20:15  Checking if Sending of Payslip PDF is enabled
+01/11/2021 10:20:15  Sending of Payslip PDF email is not enabled
+01/11/2021 10:20:15  END of Payslip PDF Generator process
+01/11/2021 10:20:45  BEGIN Payslip PDF Generator process
+01/11/2021 10:20:45  Retrieve mail server settings
+01/11/2021 10:20:45  Generate list to process by Individual
+01/11/2021 10:20:45  Total records in the list to process: 1
+01/11/2021 10:20:45  Directory already exists: C:\Temp\Payslips\20211001
+01/11/2021 10:20:45  Generating payslip PDF for GOMEZ, FREDRICK MONTERDE (607)
+01/11/2021 10:20:45  Payslip PDF file generated for GOMEZ, FREDRICK MONTERDE (607)
+01/11/2021 10:20:45  Checking if Sending of Payslip PDF is enabled
+01/11/2021 10:20:45  Sending of Payslip PDF via email is selected
+01/11/2021 10:20:45  Sending Payslip PDF email to GOMEZ, FREDRICK MONTERDE(607)
+01/11/2021 10:20:45  Email found for GOMEZ, FREDRICK MONTERDE(fred.gomez@buwelo.com)
+01/11/2021 10:20:45  Attempting to send Payslip PDF...
+01/11/2021 10:20:47  Error occurred in sending mail: The SMTP server requires a secure connection or the client was not authenticated. The server response was: 5.7.0 Authentication Required. Learn more at
+01/11/2021 10:20:47  END of Payslip PDF Generator process
+01/11/2021 10:23:33  BEGIN Payslip PDF Generator process
+01/11/2021 10:23:33  Retrieve mail server settings
+01/11/2021 10:23:33  Generate list to process by Individual
+01/11/2021 10:23:34  Total records in the list to process: 1
+01/11/2021 10:23:34  Directory already exists: C:\Temp\Payslips\20211001
+01/11/2021 10:23:34  Generating payslip PDF for GOMEZ, FREDRICK MONTERDE (607)
+01/11/2021 10:23:34  Payslip PDF file generated for GOMEZ, FREDRICK MONTERDE (607)
+01/11/2021 10:23:34  Checking if Sending of Payslip PDF is enabled
+01/11/2021 10:23:34  Sending of Payslip PDF email is not enabled
+01/11/2021 10:23:34  END of Payslip PDF Generator process

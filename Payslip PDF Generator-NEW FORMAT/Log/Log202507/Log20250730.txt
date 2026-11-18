@@ -1,0 +1,260 @@
+30/07/2025 00:07:33  BEGIN Payslip PDF Generator process
+30/07/2025 00:07:33  Retrieve mail server settings
+30/07/2025 00:07:33  Generate list to process by Individual
+30/07/2025 00:07:33  Total records in the list to process: 1
+30/07/2025 00:07:33  Creating directory: D:\TESTING\APPLICATIONS\PAYSLIP PDF GENERATOR\PAYSLIP\20250701
+30/07/2025 00:07:33  Generating payslip PDF for GOMEZ, FREDRICK MONTERDE (607)
+30/07/2025 00:09:38  BEGIN Payslip PDF Generator process
+30/07/2025 00:09:38  Retrieve mail server settings
+30/07/2025 00:09:38  Generate list to process by Individual
+30/07/2025 00:09:38  Total records in the list to process: 1
+30/07/2025 00:09:38  Directory already exists: D:\TESTING\APPLICATIONS\PAYSLIP PDF GENERATOR\PAYSLIP\20250701
+30/07/2025 00:09:38  Generating payslip PDF for GOMEZ, FREDRICK MONTERDE (607)
+30/07/2025 00:09:44  Payslip PDF file generated for GOMEZ, FREDRICK MONTERDE (607)
+30/07/2025 00:09:44  Checking if Sending of Payslip PDF is enabled
+30/07/2025 00:09:44  Sending of Payslip PDF via email is selected
+30/07/2025 00:09:44  Sending Payslip PDF email to GOMEZ, FREDRICK MONTERDE(607)
+30/07/2025 00:09:44  Email found for GOMEZ, FREDRICK MONTERDE(fred.gomez@buwelo.com)
+30/07/2025 00:09:44  Attempting to send Payslip PDF...
+30/07/2025 00:09:45  Error occurred in sending mail: The SMTP server requires a secure connection or the client was not authenticated. The server response was: 5.7.0 Must issue a STARTTLS command first. For more information, go to
+30/07/2025 00:09:45  END of Payslip PDF Generator process
+30/07/2025 00:12:47  BEGIN Payslip PDF Generator process
+30/07/2025 00:12:47  Retrieve mail server settings
+30/07/2025 00:12:47  Generate list to process by Individual
+30/07/2025 00:12:47  Total records in the list to process: 1
+30/07/2025 00:12:47  Creating directory: D:\TESTING\APPLICATIONS\PAYSLIP PDF GENERATOR\PAYSLIP\20250701
+30/07/2025 00:12:47  Generating payslip PDF for GOMEZ, FREDRICK MONTERDE (607)
+30/07/2025 00:19:58  BEGIN Payslip PDF Generator process
+30/07/2025 00:19:58  Retrieve mail server settings
+30/07/2025 00:20:03  Generate list to process by Individual
+30/07/2025 00:20:06  Total records in the list to process: 1
+30/07/2025 00:20:07  Directory already exists: D:\TESTING\APPLICATIONS\PAYSLIP PDF GENERATOR\PAYSLIP\20250701
+30/07/2025 00:20:28  Generating payslip PDF for GOMEZ, FREDRICK MONTERDE (607)
+30/07/2025 00:22:23  Payslip PDF file generated for GOMEZ, FREDRICK MONTERDE (607)
+30/07/2025 00:22:23  Checking if Sending of Payslip PDF is enabled
+30/07/2025 00:22:23  Sending of Payslip PDF email is not enabled
+30/07/2025 00:22:23  END of Payslip PDF Generator process
+30/07/2025 00:27:04  BEGIN Payslip PDF Generator process
+30/07/2025 00:27:04  Retrieve mail server settings
+30/07/2025 00:27:04  Generate list to process by Individual
+30/07/2025 00:27:04  Total records in the list to process: 1
+30/07/2025 00:27:04  Creating directory: D:\TESTING\APPLICATIONS\PAYSLIP PDF GENERATOR\PAYSLIP\20250701
+30/07/2025 00:27:04  Generating payslip PDF for GOMEZ, FREDRICK MONTERDE (607)
+30/07/2025 00:27:07  Payslip PDF file generated for GOMEZ, FREDRICK MONTERDE (607)
+30/07/2025 00:27:07  Checking if Sending of Payslip PDF is enabled
+30/07/2025 00:27:07  Sending of Payslip PDF email is not enabled
+30/07/2025 00:27:07  END of Payslip PDF Generator process
+30/07/2025 00:33:12  BEGIN Payslip PDF Generator process
+30/07/2025 00:33:12  Retrieve mail server settings
+30/07/2025 00:33:12  Generate list to process by Individual
+30/07/2025 00:33:12  Total records in the list to process: 1
+30/07/2025 00:33:12  Creating directory: D:\TESTING\APPLICATIONS\PAYSLIP PDF GENERATOR\PAYSLIP\20250701
+30/07/2025 00:33:12  Generating payslip PDF for GOMEZ, FREDRICK MONTERDE (607)
+30/07/2025 00:33:14  Payslip PDF file generated for GOMEZ, FREDRICK MONTERDE (607)
+30/07/2025 00:33:14  Checking if Sending of Payslip PDF is enabled
+30/07/2025 00:33:14  Sending of Payslip PDF email is not enabled
+30/07/2025 00:33:14  END of Payslip PDF Generator process
+30/07/2025 00:38:55  BEGIN Payslip PDF Generator process
+30/07/2025 00:38:55  Retrieve mail server settings
+30/07/2025 00:38:55  Generate list to process by Individual
+30/07/2025 00:38:55  Total records in the list to process: 1
+30/07/2025 00:38:55  Creating directory: D:\TESTING\APPLICATIONS\PAYSLIP PDF GENERATOR\PAYSLIP\20250701
+30/07/2025 00:38:55  Generating payslip PDF for GOMEZ, FREDRICK MONTERDE (607)
+30/07/2025 00:38:57  Payslip PDF file generated for GOMEZ, FREDRICK MONTERDE (607)
+30/07/2025 00:38:57  Checking if Sending of Payslip PDF is enabled
+30/07/2025 00:38:57  Sending of Payslip PDF email is not enabled
+30/07/2025 00:38:57  END of Payslip PDF Generator process
+30/07/2025 00:44:29  BEGIN Payslip PDF Generator process
+30/07/2025 00:44:29  Retrieve mail server settings
+30/07/2025 00:44:29  Generate list to process by Individual
+30/07/2025 00:44:29  Total records in the list to process: 1
+30/07/2025 00:44:29  Creating directory: D:\TESTING\APPLICATIONS\PAYSLIP PDF GENERATOR\PAYSLIP\20250701
+30/07/2025 00:44:29  Generating payslip PDF for GOMEZ, FREDRICK MONTERDE (607)
+30/07/2025 00:44:31  Payslip PDF file generated for GOMEZ, FREDRICK MONTERDE (607)
+30/07/2025 00:44:31  Checking if Sending of Payslip PDF is enabled
+30/07/2025 00:44:31  Sending of Payslip PDF email is not enabled
+30/07/2025 00:44:31  END of Payslip PDF Generator process
+30/07/2025 00:49:08  BEGIN Payslip PDF Generator process
+30/07/2025 00:49:08  Retrieve mail server settings
+30/07/2025 00:49:08  Generate list to process by Individual
+30/07/2025 00:49:08  Total records in the list to process: 1
+30/07/2025 00:49:08  Directory already exists: D:\TESTING\APPLICATIONS\PAYSLIP PDF GENERATOR\PAYSLIP\20250701
+30/07/2025 00:49:08  Generating payslip PDF for GOMEZ, FREDRICK MONTERDE (607)
+30/07/2025 00:49:10  Payslip PDF file generated for GOMEZ, FREDRICK MONTERDE (607)
+30/07/2025 00:49:10  Checking if Sending of Payslip PDF is enabled
+30/07/2025 00:49:10  Sending of Payslip PDF email is not enabled
+30/07/2025 00:49:10  END of Payslip PDF Generator process
+30/07/2025 00:52:31  BEGIN Payslip PDF Generator process
+30/07/2025 00:52:31  Retrieve mail server settings
+30/07/2025 00:52:31  Generate list to process by Individual
+30/07/2025 00:52:31  Total records in the list to process: 1
+30/07/2025 00:52:31  Directory already exists: D:\TESTING\APPLICATIONS\PAYSLIP PDF GENERATOR\PAYSLIP\20250701
+30/07/2025 00:52:31  Generating payslip PDF for GOMEZ, FREDRICK MONTERDE (607)
+30/07/2025 00:52:34  Payslip PDF file generated for GOMEZ, FREDRICK MONTERDE (607)
+30/07/2025 00:52:34  Checking if Sending of Payslip PDF is enabled
+30/07/2025 00:52:34  Sending of Payslip PDF email is not enabled
+30/07/2025 00:52:34  END of Payslip PDF Generator process
+30/07/2025 19:17:22  BEGIN Payslip PDF Generator process
+30/07/2025 19:17:22  Retrieve mail server settings
+30/07/2025 19:17:22  Generate list to process by Individual
+30/07/2025 19:17:22  Total records in the list to process: 1
+30/07/2025 19:17:22  Directory already exists: D:\TESTING\APPLICATIONS\PAYSLIP PDF GENERATOR\PAYSLIP\20250701
+30/07/2025 19:17:22  Generating payslip PDF for GOMEZ, FREDRICK MONTERDE (607)
+30/07/2025 19:17:26  Payslip PDF file generated for GOMEZ, FREDRICK MONTERDE (607)
+30/07/2025 19:17:26  Checking if Sending of Payslip PDF is enabled
+30/07/2025 19:17:26  Sending of Payslip PDF email is not enabled
+30/07/2025 19:17:26  END of Payslip PDF Generator process
+30/07/2025 19:19:49  BEGIN Payslip PDF Generator process
+30/07/2025 19:19:49  Retrieve mail server settings
+30/07/2025 19:19:49  Generate list to process by Individual
+30/07/2025 19:19:49  Total records in the list to process: 1
+30/07/2025 19:19:49  Directory already exists: D:\TESTING\APPLICATIONS\PAYSLIP PDF GENERATOR\PAYSLIP\20250701
+30/07/2025 19:19:49  Generating payslip PDF for GOMEZ, FREDRICK MONTERDE (607)
+30/07/2025 19:19:52  Payslip PDF file generated for GOMEZ, FREDRICK MONTERDE (607)
+30/07/2025 19:19:52  Checking if Sending of Payslip PDF is enabled
+30/07/2025 19:19:52  Sending of Payslip PDF email is not enabled
+30/07/2025 19:19:52  END of Payslip PDF Generator process
+30/07/2025 19:20:36  BEGIN Payslip PDF Generator process
+30/07/2025 19:20:36  Retrieve mail server settings
+30/07/2025 19:20:36  Generate list to process by Individual
+30/07/2025 19:20:36  Total records in the list to process: 1
+30/07/2025 19:20:36  Directory already exists: D:\TESTING\APPLICATIONS\PAYSLIP PDF GENERATOR\PAYSLIP\20250701
+30/07/2025 19:20:36  Generating payslip PDF for GOMEZ, FREDRICK MONTERDE (607)
+30/07/2025 19:20:54  Payslip PDF file generated for GOMEZ, FREDRICK MONTERDE (607)
+30/07/2025 19:20:54  Checking if Sending of Payslip PDF is enabled
+30/07/2025 19:20:54  Sending of Payslip PDF email is not enabled
+30/07/2025 19:20:54  END of Payslip PDF Generator process
+30/07/2025 19:22:45  BEGIN Payslip PDF Generator process
+30/07/2025 19:22:45  Retrieve mail server settings
+30/07/2025 19:22:45  Generate list to process by Individual
+30/07/2025 19:22:45  Total records in the list to process: 1
+30/07/2025 19:22:45  Directory already exists: D:\TESTING\APPLICATIONS\PAYSLIP PDF GENERATOR\PAYSLIP\20250701
+30/07/2025 19:22:45  Generating payslip PDF for GOMEZ, FREDRICK MONTERDE (607)
+30/07/2025 19:22:52  Payslip PDF file generated for GOMEZ, FREDRICK MONTERDE (607)
+30/07/2025 19:22:52  Checking if Sending of Payslip PDF is enabled
+30/07/2025 19:22:52  Sending of Payslip PDF email is not enabled
+30/07/2025 19:22:52  END of Payslip PDF Generator process
+30/07/2025 19:23:27  BEGIN Payslip PDF Generator process
+30/07/2025 19:23:27  Retrieve mail server settings
+30/07/2025 19:23:27  Generate list to process by Individual
+30/07/2025 19:23:28  Total records in the list to process: 1
+30/07/2025 19:23:28  Directory already exists: D:\TESTING\APPLICATIONS\PAYSLIP PDF GENERATOR\PAYSLIP\20250701
+30/07/2025 19:23:28  Generating payslip PDF for GOMEZ, FREDRICK MONTERDE (607)
+30/07/2025 19:23:32  Payslip PDF file generated for GOMEZ, FREDRICK MONTERDE (607)
+30/07/2025 19:23:32  Checking if Sending of Payslip PDF is enabled
+30/07/2025 19:23:32  Sending of Payslip PDF email is not enabled
+30/07/2025 19:23:32  END of Payslip PDF Generator process
+30/07/2025 19:23:57  BEGIN Payslip PDF Generator process
+30/07/2025 19:23:57  Retrieve mail server settings
+30/07/2025 19:23:57  Generate list to process by Individual
+30/07/2025 19:23:57  Total records in the list to process: 1
+30/07/2025 19:23:57  Directory already exists: D:\TESTING\APPLICATIONS\PAYSLIP PDF GENERATOR\PAYSLIP\20250701
+30/07/2025 19:23:57  Generating payslip PDF for GOMEZ, FREDRICK MONTERDE (607)
+30/07/2025 19:26:06  BEGIN Payslip PDF Generator process
+30/07/2025 19:26:06  Retrieve mail server settings
+30/07/2025 19:26:10  Generate list to process by Individual
+30/07/2025 19:26:11  Total records in the list to process: 1
+30/07/2025 19:26:11  Directory already exists: D:\TESTING\APPLICATIONS\PAYSLIP PDF GENERATOR\PAYSLIP\20250701
+30/07/2025 19:26:11  Generating payslip PDF for GOMEZ, FREDRICK MONTERDE (607)
+30/07/2025 19:26:21  Payslip PDF file generated for GOMEZ, FREDRICK MONTERDE (607)
+30/07/2025 19:26:21  Checking if Sending of Payslip PDF is enabled
+30/07/2025 19:26:21  Sending of Payslip PDF email is not enabled
+30/07/2025 19:26:21  END of Payslip PDF Generator process
+30/07/2025 19:29:57  BEGIN Payslip PDF Generator process
+30/07/2025 19:29:57  Retrieve mail server settings
+30/07/2025 19:29:57  Generate list to process by Individual
+30/07/2025 19:29:57  Total records in the list to process: 1
+30/07/2025 19:29:57  Directory already exists: D:\TESTING\APPLICATIONS\PAYSLIP PDF GENERATOR\PAYSLIP\20250701
+30/07/2025 19:29:57  Generating payslip PDF for GOMEZ, FREDRICK MONTERDE (607)
+30/07/2025 19:30:01  Payslip PDF file generated for GOMEZ, FREDRICK MONTERDE (607)
+30/07/2025 19:30:01  Checking if Sending of Payslip PDF is enabled
+30/07/2025 19:30:01  Sending of Payslip PDF email is not enabled
+30/07/2025 19:30:01  END of Payslip PDF Generator process
+30/07/2025 19:30:47  BEGIN Payslip PDF Generator process
+30/07/2025 19:30:47  Retrieve mail server settings
+30/07/2025 19:30:47  Generate list to process by Individual
+30/07/2025 19:30:47  Total records in the list to process: 1
+30/07/2025 19:30:47  Directory already exists: D:\TESTING\APPLICATIONS\PAYSLIP PDF GENERATOR\PAYSLIP\20250701
+30/07/2025 19:30:47  Generating payslip PDF for GOMEZ, FREDRICK MONTERDE (607)
+30/07/2025 19:30:52  Payslip PDF file generated for GOMEZ, FREDRICK MONTERDE (607)
+30/07/2025 19:30:52  Checking if Sending of Payslip PDF is enabled
+30/07/2025 19:30:52  Sending of Payslip PDF email is not enabled
+30/07/2025 19:30:52  END of Payslip PDF Generator process
+30/07/2025 19:35:11  BEGIN Payslip PDF Generator process
+30/07/2025 19:35:11  Retrieve mail server settings
+30/07/2025 19:35:11  Generate list to process by Individual
+30/07/2025 19:35:11  Total records in the list to process: 1
+30/07/2025 19:35:11  Directory already exists: D:\TESTING\APPLICATIONS\PAYSLIP PDF GENERATOR\PAYSLIP\20250701
+30/07/2025 19:35:11  Generating payslip PDF for GOMEZ, FREDRICK MONTERDE (607)
+30/07/2025 19:35:14  Payslip PDF file generated for GOMEZ, FREDRICK MONTERDE (607)
+30/07/2025 19:35:14  Checking if Sending of Payslip PDF is enabled
+30/07/2025 19:35:14  Sending of Payslip PDF email is not enabled
+30/07/2025 19:35:14  END of Payslip PDF Generator process
+30/07/2025 19:37:27  BEGIN Payslip PDF Generator process
+30/07/2025 19:37:27  Retrieve mail server settings
+30/07/2025 19:37:27  Generate list to process by Individual
+30/07/2025 19:37:27  Total records in the list to process: 1
+30/07/2025 19:37:27  Directory already exists: D:\TESTING\APPLICATIONS\PAYSLIP PDF GENERATOR\PAYSLIP\20250701
+30/07/2025 19:37:27  Generating payslip PDF for GOMEZ, FREDRICK MONTERDE (607)
+30/07/2025 19:37:29  Payslip PDF file generated for GOMEZ, FREDRICK MONTERDE (607)
+30/07/2025 19:37:29  Checking if Sending of Payslip PDF is enabled
+30/07/2025 19:37:29  Sending of Payslip PDF email is not enabled
+30/07/2025 19:37:29  END of Payslip PDF Generator process
+30/07/2025 19:39:20  BEGIN Payslip PDF Generator process
+30/07/2025 19:39:20  Retrieve mail server settings
+30/07/2025 19:39:20  Generate list to process by Individual
+30/07/2025 19:39:20  Total records in the list to process: 1
+30/07/2025 19:39:20  Directory already exists: D:\TESTING\APPLICATIONS\PAYSLIP PDF GENERATOR\PAYSLIP\20250701
+30/07/2025 19:39:20  Generating payslip PDF for GOMEZ, FREDRICK MONTERDE (607)
+30/07/2025 19:39:22  Payslip PDF file generated for GOMEZ, FREDRICK MONTERDE (607)
+30/07/2025 19:39:22  Checking if Sending of Payslip PDF is enabled
+30/07/2025 19:39:22  Sending of Payslip PDF email is not enabled
+30/07/2025 19:39:22  END of Payslip PDF Generator process
+30/07/2025 19:40:58  BEGIN Payslip PDF Generator process
+30/07/2025 19:40:58  Retrieve mail server settings
+30/07/2025 19:40:58  Generate list to process by Individual
+30/07/2025 19:41:12  BEGIN Payslip PDF Generator process
+30/07/2025 19:41:12  Retrieve mail server settings
+30/07/2025 19:41:12  Generate list to process by Individual
+30/07/2025 19:41:24  BEGIN Payslip PDF Generator process
+30/07/2025 19:41:24  Retrieve mail server settings
+30/07/2025 19:41:24  Generate list to process by Individual
+30/07/2025 19:41:33  BEGIN Payslip PDF Generator process
+30/07/2025 19:41:33  Retrieve mail server settings
+30/07/2025 19:41:33  Generate list to process by Individual
+30/07/2025 19:42:01  BEGIN Payslip PDF Generator process
+30/07/2025 19:42:01  Retrieve mail server settings
+30/07/2025 19:42:04  Generate list to process by Individual
+30/07/2025 19:44:14  BEGIN Payslip PDF Generator process
+30/07/2025 19:44:14  Retrieve mail server settings
+30/07/2025 19:44:16  Generate list to process by Individual
+30/07/2025 19:45:22  BEGIN Payslip PDF Generator process
+30/07/2025 19:45:22  Retrieve mail server settings
+30/07/2025 19:45:24  Generate list to process by Individual
+30/07/2025 19:45:24  Total records in the list to process: 1
+30/07/2025 19:45:24  Creating directory: D:\TESTING\APPLICATIONS\PAYSLIP PDF GENERATOR\PAYSLIP\20250501
+30/07/2025 19:45:24  Generating payslip PDF for ACAYEN, CEDRIC SALCEDO (4787)
+30/07/2025 19:45:26  Payslip PDF file generated for ACAYEN, CEDRIC SALCEDO (4787)
+30/07/2025 19:45:26  Checking if Sending of Payslip PDF is enabled
+30/07/2025 19:45:26  Sending of Payslip PDF email is not enabled
+30/07/2025 19:45:26  END of Payslip PDF Generator process
+30/07/2025 19:50:24  BEGIN Payslip PDF Generator process
+30/07/2025 19:50:24  Retrieve mail server settings
+30/07/2025 19:50:24  Generate list to process by Individual
+30/07/2025 19:50:24  Total records in the list to process: 1
+30/07/2025 19:50:24  Directory already exists: D:\TESTING\APPLICATIONS\PAYSLIP PDF GENERATOR\PAYSLIP\20250501
+30/07/2025 19:50:24  Generating payslip PDF for ACAYEN, CEDRIC SALCEDO (4787)
+30/07/2025 19:50:27  Payslip PDF file generated for ACAYEN, CEDRIC SALCEDO (4787)
+30/07/2025 19:50:27  Checking if Sending of Payslip PDF is enabled
+30/07/2025 19:50:27  Sending of Payslip PDF email is not enabled
+30/07/2025 19:50:27  END of Payslip PDF Generator process
+30/07/2025 19:52:15  BEGIN Payslip PDF Generator process
+30/07/2025 19:52:15  Retrieve mail server settings
+30/07/2025 19:52:15  Generate list to process by Individual
+30/07/2025 19:52:15  Total records in the list to process: 1
+30/07/2025 19:52:15  Directory already exists: D:\TESTING\APPLICATIONS\PAYSLIP PDF GENERATOR\PAYSLIP\20250501
+30/07/2025 19:52:15  Generating payslip PDF for ACAYEN, CEDRIC SALCEDO (4787)
+30/07/2025 19:52:18  Payslip PDF file generated for ACAYEN, CEDRIC SALCEDO (4787)
+30/07/2025 19:52:18  Checking if Sending of Payslip PDF is enabled
+30/07/2025 19:52:18  Sending of Payslip PDF email is not enabled
+30/07/2025 19:52:18  END of Payslip PDF Generator process

@@ -1,0 +1,677 @@
+18/10/2021 09:53:19  BEGIN Payslip PDF Generator process
+18/10/2021 09:53:19  Retrieve mail server settings
+18/10/2021 09:53:19  Generate list to process by Individual
+18/10/2021 10:00:14  BEGIN Payslip PDF Generator process
+18/10/2021 10:00:14  Retrieve mail server settings
+18/10/2021 10:00:14  Generate list to process by Department
+18/10/2021 10:00:39  BEGIN Payslip PDF Generator process
+18/10/2021 10:00:39  Retrieve mail server settings
+18/10/2021 10:00:39  Generate list to process by Department
+18/10/2021 10:02:28  BEGIN Payslip PDF Generator process
+18/10/2021 10:02:28  Retrieve mail server settings
+18/10/2021 10:02:44  Generate list to process by Department
+18/10/2021 10:06:16  BEGIN Payslip PDF Generator process
+18/10/2021 10:06:16  Retrieve mail server settings
+18/10/2021 10:06:42  Generate list to process by Department
+18/10/2021 10:14:28  BEGIN Payslip PDF Generator process
+18/10/2021 10:14:28  Retrieve mail server settings
+18/10/2021 10:18:59  BEGIN Payslip PDF Generator process
+18/10/2021 10:18:59  Retrieve mail server settings
+18/10/2021 10:19:02  Generate list to process by Individual
+18/10/2021 10:20:35  BEGIN Payslip PDF Generator process
+18/10/2021 10:20:35  Retrieve mail server settings
+18/10/2021 10:20:41  Generate list to process by Individual
+18/10/2021 10:21:48  BEGIN Payslip PDF Generator process
+18/10/2021 10:21:48  Retrieve mail server settings
+18/10/2021 10:21:49  Generate list to process by Individual
+18/10/2021 10:23:44  BEGIN Payslip PDF Generator process
+18/10/2021 10:23:44  Retrieve mail server settings
+18/10/2021 10:23:45  Generate list to process by Individual
+18/10/2021 10:24:34  BEGIN Payslip PDF Generator process
+18/10/2021 10:24:34  Retrieve mail server settings
+18/10/2021 10:24:36  Generate list to process by Individual
+18/10/2021 10:25:38  BEGIN Payslip PDF Generator process
+18/10/2021 10:25:39  Retrieve mail server settings
+18/10/2021 10:26:00  Generate list to process by Individual
+18/10/2021 10:27:33  BEGIN Payslip PDF Generator process
+18/10/2021 10:27:33  Retrieve mail server settings
+18/10/2021 10:27:35  Generate list to process by Individual
+18/10/2021 10:29:08  BEGIN Payslip PDF Generator process
+18/10/2021 10:29:08  Retrieve mail server settings
+18/10/2021 10:29:11  Generate list to process by Individual
+18/10/2021 10:32:30  BEGIN Payslip PDF Generator process
+18/10/2021 10:32:30  Retrieve mail server settings
+18/10/2021 10:32:32  Generate list to process by Individual
+18/10/2021 10:46:33  BEGIN Payslip PDF Generator process
+18/10/2021 10:46:33  Retrieve mail server settings
+18/10/2021 10:49:32  BEGIN Payslip PDF Generator process
+18/10/2021 10:49:32  Retrieve mail server settings
+18/10/2021 10:49:49  BEGIN Payslip PDF Generator process
+18/10/2021 10:49:49  Retrieve mail server settings
+18/10/2021 10:49:53  Generate list to process by Individual
+18/10/2021 10:51:01  BEGIN Payslip PDF Generator process
+18/10/2021 10:51:01  Retrieve mail server settings
+18/10/2021 10:51:09  Generate list to process by Individual
+18/10/2021 10:51:41  BEGIN Payslip PDF Generator process
+18/10/2021 10:51:41  Retrieve mail server settings
+18/10/2021 10:51:43  Generate list to process by Individual
+18/10/2021 10:53:11  BEGIN Payslip PDF Generator process
+18/10/2021 10:53:11  Retrieve mail server settings
+18/10/2021 10:53:22  Generate list to process by Individual
+18/10/2021 11:04:46  BEGIN Payslip PDF Generator process
+18/10/2021 11:04:46  Retrieve mail server settings
+18/10/2021 11:04:47  Generate list to process by Individual
+18/10/2021 11:05:53  BEGIN Payslip PDF Generator process
+18/10/2021 11:05:53  Retrieve mail server settings
+18/10/2021 11:05:54  Generate list to process by Department
+18/10/2021 11:10:25  BEGIN Payslip PDF Generator process
+18/10/2021 11:10:27  Retrieve mail server settings
+18/10/2021 11:10:48  Generate list to process by Individual
+18/10/2021 11:19:30  BEGIN Payslip PDF Generator process
+18/10/2021 11:19:30  Retrieve mail server settings
+18/10/2021 11:19:33  Generate list to process by Individual
+18/10/2021 11:20:47  BEGIN Payslip PDF Generator process
+18/10/2021 11:20:47  Retrieve mail server settings
+18/10/2021 11:20:48  Generate list to process by Individual
+18/10/2021 11:20:53  Total records in the list to process: 1
+18/10/2021 11:20:53  Creating directory: C:\Temp\Payslips\20210816
+18/10/2021 11:20:57  Generating payslip PDF for VALENZUELA, JEFFREY DELA CRUZ (1161)
+18/10/2021 11:21:54  Payslip PDF file generated for VALENZUELA, JEFFREY DELA CRUZ (1161)
+18/10/2021 11:21:54  Checking if Sending of Payslip PDF is enabled
+18/10/2021 11:21:55  Sending of Payslip PDF email is not enabled
+18/10/2021 11:21:57  END of Payslip PDF Generator process
+18/10/2021 11:37:29  BEGIN Payslip PDF Generator process
+18/10/2021 11:37:29  Retrieve mail server settings
+18/10/2021 11:37:31  Generate list to process by Individual
+18/10/2021 11:37:34  Total records in the list to process: 1
+18/10/2021 11:37:36  Creating directory: C:\Temp\Payslips\20210816
+18/10/2021 11:38:10  Generating payslip PDF for VALENZUELA, JEFFREY DELA CRUZ (1161)
+18/10/2021 11:39:48  Payslip PDF file generated for VALENZUELA, JEFFREY DELA CRUZ (1161)
+18/10/2021 11:39:48  Checking if Sending of Payslip PDF is enabled
+18/10/2021 11:39:49  Sending of Payslip PDF email is not enabled
+18/10/2021 11:39:51  END of Payslip PDF Generator process
+18/10/2021 11:44:13  BEGIN Payslip PDF Generator process
+18/10/2021 11:44:13  Retrieve mail server settings
+18/10/2021 11:44:14  Generate list to process by Individual
+18/10/2021 11:44:14  Total records in the list to process: 1
+18/10/2021 11:44:14  Directory already exists: C:\Temp\Payslips\20210816
+18/10/2021 11:44:14  Generating payslip PDF for VALENZUELA, JEFFREY DELA CRUZ (1161)
+18/10/2021 11:44:15  Payslip PDF file generated for VALENZUELA, JEFFREY DELA CRUZ (1161)
+18/10/2021 11:44:15  Checking if Sending of Payslip PDF is enabled
+18/10/2021 11:44:15  Sending of Payslip PDF email is not enabled
+18/10/2021 11:44:15  END of Payslip PDF Generator process
+18/10/2021 11:45:32  BEGIN Payslip PDF Generator process
+18/10/2021 11:45:32  Retrieve mail server settings
+18/10/2021 11:45:32  Generate list to process by Individual
+18/10/2021 11:45:33  Total records in the list to process: 1
+18/10/2021 11:45:33  Directory already exists: C:\Temp\Payslips\20210816
+18/10/2021 11:45:33  Generating payslip PDF for VALENZUELA, JEFFREY DELA CRUZ (1161)
+18/10/2021 11:45:33  Payslip PDF file generated for VALENZUELA, JEFFREY DELA CRUZ (1161)
+18/10/2021 11:45:33  Checking if Sending of Payslip PDF is enabled
+18/10/2021 11:45:33  Sending of Payslip PDF email is not enabled
+18/10/2021 11:45:33  END of Payslip PDF Generator process
+18/10/2021 11:49:08  BEGIN Payslip PDF Generator process
+18/10/2021 11:49:08  Retrieve mail server settings
+18/10/2021 11:49:08  Generate list to process by Individual
+18/10/2021 11:49:09  Total records in the list to process: 1
+18/10/2021 11:49:09  Directory already exists: C:\Temp\Payslips\20210816
+18/10/2021 11:49:09  Generating payslip PDF for VALENZUELA, JEFFREY DELA CRUZ (1161)
+18/10/2021 11:49:09  Payslip PDF file generated for VALENZUELA, JEFFREY DELA CRUZ (1161)
+18/10/2021 11:49:09  Checking if Sending of Payslip PDF is enabled
+18/10/2021 11:49:09  Sending of Payslip PDF email is not enabled
+18/10/2021 11:49:09  END of Payslip PDF Generator process
+18/10/2021 11:49:59  BEGIN Payslip PDF Generator process
+18/10/2021 11:49:59  Retrieve mail server settings
+18/10/2021 11:49:59  Generate list to process by Individual
+18/10/2021 11:50:10  BEGIN Payslip PDF Generator process
+18/10/2021 11:50:10  Retrieve mail server settings
+18/10/2021 11:50:10  Generate list to process by Individual
+18/10/2021 11:50:33  BEGIN Payslip PDF Generator process
+18/10/2021 11:50:33  Retrieve mail server settings
+18/10/2021 11:50:33  Generate list to process by Individual
+18/10/2021 11:50:34  Total records in the list to process: 1
+18/10/2021 11:50:34  Directory already exists: C:\Temp\Payslips\20210816
+18/10/2021 11:50:34  Generating payslip PDF for VALENZUELA, JEFFREY DELA CRUZ (1161)
+18/10/2021 11:50:34  Payslip PDF file generated for VALENZUELA, JEFFREY DELA CRUZ (1161)
+18/10/2021 11:50:34  Checking if Sending of Payslip PDF is enabled
+18/10/2021 11:50:34  Sending of Payslip PDF email is not enabled
+18/10/2021 11:50:34  END of Payslip PDF Generator process
+18/10/2021 13:41:09  BEGIN Payslip PDF Generator process
+18/10/2021 13:41:09  Retrieve mail server settings
+18/10/2021 13:41:09  Generate list to process by Individual
+18/10/2021 13:41:10  Total records in the list to process: 6
+18/10/2021 13:41:10  Directory already exists: C:\Temp\Payslips\20210816
+18/10/2021 13:41:10  Generating payslip PDF for FLORES, JANCIS LAUREANO (584)
+18/10/2021 13:41:10  Payslip PDF file generated for FLORES, JANCIS LAUREANO (584)
+18/10/2021 13:41:10  Checking if Sending of Payslip PDF is enabled
+18/10/2021 13:41:10  Sending of Payslip PDF email is not enabled
+18/10/2021 13:41:10  Generating payslip PDF for MEGU, ANGELICA SARACANLAO (681)
+18/10/2021 13:41:10  Payslip PDF file generated for MEGU, ANGELICA SARACANLAO (681)
+18/10/2021 13:41:10  Checking if Sending of Payslip PDF is enabled
+18/10/2021 13:41:10  Sending of Payslip PDF email is not enabled
+18/10/2021 13:41:10  Generating payslip PDF for PAJE, MERCELINE ARCENA (766)
+18/10/2021 13:41:10  Payslip PDF file generated for PAJE, MERCELINE ARCENA (766)
+18/10/2021 13:41:10  Checking if Sending of Payslip PDF is enabled
+18/10/2021 13:41:10  Sending of Payslip PDF email is not enabled
+18/10/2021 13:41:10  Generating payslip PDF for PARCO, RAMIR DEL ROSARIO (818)
+18/10/2021 13:41:10  Payslip PDF file generated for PARCO, RAMIR DEL ROSARIO (818)
+18/10/2021 13:41:10  Checking if Sending of Payslip PDF is enabled
+18/10/2021 13:41:10  Sending of Payslip PDF email is not enabled
+18/10/2021 13:41:10  Generating payslip PDF for COLICO, MA. INNAH MAE CAMU (860)
+18/10/2021 13:41:10  Payslip PDF file generated for COLICO, MA. INNAH MAE CAMU (860)
+18/10/2021 13:41:10  Checking if Sending of Payslip PDF is enabled
+18/10/2021 13:41:10  Sending of Payslip PDF email is not enabled
+18/10/2021 13:41:10  Generating payslip PDF for VALENZUELA, JEFFREY DELA CRUZ (1161)
+18/10/2021 13:41:10  Payslip PDF file generated for VALENZUELA, JEFFREY DELA CRUZ (1161)
+18/10/2021 13:41:10  Checking if Sending of Payslip PDF is enabled
+18/10/2021 13:41:10  Sending of Payslip PDF email is not enabled
+18/10/2021 13:41:10  END of Payslip PDF Generator process
+18/10/2021 13:47:57  BEGIN Payslip PDF Generator process
+18/10/2021 13:47:57  Retrieve mail server settings
+18/10/2021 13:47:57  Generate list to process by Individual
+18/10/2021 13:48:10  BEGIN Payslip PDF Generator process
+18/10/2021 13:48:10  Retrieve mail server settings
+18/10/2021 13:48:10  Generate list to process by Individual
+18/10/2021 13:48:12  Total records in the list to process: 1
+18/10/2021 13:48:12  Directory already exists: C:\Temp\Payslips\20210816
+18/10/2021 13:48:12  Generating payslip PDF for VALENZUELA, JEFFREY DELA CRUZ (1161)
+18/10/2021 13:48:12  Payslip PDF file generated for VALENZUELA, JEFFREY DELA CRUZ (1161)
+18/10/2021 13:48:12  Checking if Sending of Payslip PDF is enabled
+18/10/2021 13:48:12  Sending of Payslip PDF email is not enabled
+18/10/2021 13:48:12  END of Payslip PDF Generator process
+18/10/2021 13:49:22  BEGIN Payslip PDF Generator process
+18/10/2021 13:49:22  Retrieve mail server settings
+18/10/2021 13:49:22  Generate list to process by Individual
+18/10/2021 13:49:23  Total records in the list to process: 1
+18/10/2021 13:49:23  Directory already exists: C:\Temp\Payslips\20210816
+18/10/2021 13:49:23  Generating payslip PDF for VALENZUELA, JEFFREY DELA CRUZ (1161)
+18/10/2021 13:49:23  Payslip PDF file generated for VALENZUELA, JEFFREY DELA CRUZ (1161)
+18/10/2021 13:49:23  Checking if Sending of Payslip PDF is enabled
+18/10/2021 13:49:23  Sending of Payslip PDF email is not enabled
+18/10/2021 13:49:23  END of Payslip PDF Generator process
+18/10/2021 13:50:50  BEGIN Payslip PDF Generator process
+18/10/2021 13:50:50  Retrieve mail server settings
+18/10/2021 13:50:50  Generate list to process by Individual
+18/10/2021 13:50:51  Total records in the list to process: 1
+18/10/2021 13:50:51  Directory already exists: C:\Temp\Payslips\20210816
+18/10/2021 13:50:51  Generating payslip PDF for VALENZUELA, JEFFREY DELA CRUZ (1161)
+18/10/2021 13:50:51  Payslip PDF file generated for VALENZUELA, JEFFREY DELA CRUZ (1161)
+18/10/2021 13:50:51  Checking if Sending of Payslip PDF is enabled
+18/10/2021 13:50:51  Sending of Payslip PDF email is not enabled
+18/10/2021 13:50:51  END of Payslip PDF Generator process
+18/10/2021 13:54:37  BEGIN Payslip PDF Generator process
+18/10/2021 13:54:37  Retrieve mail server settings
+18/10/2021 13:54:37  Generate list to process by Individual
+18/10/2021 13:54:37  Total records in the list to process: 1
+18/10/2021 13:54:37  Directory already exists: C:\Temp\Payslips\20210816
+18/10/2021 13:54:37  Generating payslip PDF for VALENZUELA, JEFFREY DELA CRUZ (1161)
+18/10/2021 13:54:37  Payslip PDF file generated for VALENZUELA, JEFFREY DELA CRUZ (1161)
+18/10/2021 13:54:37  Checking if Sending of Payslip PDF is enabled
+18/10/2021 13:54:37  Sending of Payslip PDF email is not enabled
+18/10/2021 13:54:37  END of Payslip PDF Generator process
+18/10/2021 13:56:59  BEGIN Payslip PDF Generator process
+18/10/2021 13:56:59  Retrieve mail server settings
+18/10/2021 13:56:59  Generate list to process by Individual
+18/10/2021 13:56:59  Total records in the list to process: 1
+18/10/2021 13:56:59  Directory already exists: C:\Temp\Payslips\20210816
+18/10/2021 13:56:59  Generating payslip PDF for VALENZUELA, JEFFREY DELA CRUZ (1161)
+18/10/2021 13:56:59  Payslip PDF file generated for VALENZUELA, JEFFREY DELA CRUZ (1161)
+18/10/2021 13:56:59  Checking if Sending of Payslip PDF is enabled
+18/10/2021 13:56:59  Sending of Payslip PDF email is not enabled
+18/10/2021 13:56:59  END of Payslip PDF Generator process
+18/10/2021 13:58:28  BEGIN Payslip PDF Generator process
+18/10/2021 13:58:28  Retrieve mail server settings
+18/10/2021 13:58:28  Generate list to process by Individual
+18/10/2021 13:58:28  Total records in the list to process: 1
+18/10/2021 13:58:28  Directory already exists: C:\Temp\Payslips\20210816
+18/10/2021 13:58:28  Generating payslip PDF for VALENZUELA, JEFFREY DELA CRUZ (1161)
+18/10/2021 13:58:28  Payslip PDF file generated for VALENZUELA, JEFFREY DELA CRUZ (1161)
+18/10/2021 13:58:28  Checking if Sending of Payslip PDF is enabled
+18/10/2021 13:58:28  Sending of Payslip PDF email is not enabled
+18/10/2021 13:58:28  END of Payslip PDF Generator process
+18/10/2021 14:00:19  BEGIN Payslip PDF Generator process
+18/10/2021 14:00:19  Retrieve mail server settings
+18/10/2021 14:00:20  Generate list to process by Individual
+18/10/2021 14:00:21  Total records in the list to process: 1
+18/10/2021 14:00:21  Directory already exists: C:\Temp\Payslips\20210816
+18/10/2021 14:00:21  Generating payslip PDF for VALENZUELA, JEFFREY DELA CRUZ (1161)
+18/10/2021 14:00:21  Payslip PDF file generated for VALENZUELA, JEFFREY DELA CRUZ (1161)
+18/10/2021 14:00:21  Checking if Sending of Payslip PDF is enabled
+18/10/2021 14:00:21  Sending of Payslip PDF email is not enabled
+18/10/2021 14:00:21  END of Payslip PDF Generator process
+18/10/2021 14:01:38  BEGIN Payslip PDF Generator process
+18/10/2021 14:01:38  Retrieve mail server settings
+18/10/2021 14:01:38  Generate list to process by Individual
+18/10/2021 14:01:38  Total records in the list to process: 1
+18/10/2021 14:01:38  Directory already exists: C:\Temp\Payslips\20210816
+18/10/2021 14:01:38  Generating payslip PDF for VALENZUELA, JEFFREY DELA CRUZ (1161)
+18/10/2021 14:01:38  Payslip PDF file generated for VALENZUELA, JEFFREY DELA CRUZ (1161)
+18/10/2021 14:01:38  Checking if Sending of Payslip PDF is enabled
+18/10/2021 14:01:38  Sending of Payslip PDF email is not enabled
+18/10/2021 14:01:38  END of Payslip PDF Generator process
+18/10/2021 14:02:47  BEGIN Payslip PDF Generator process
+18/10/2021 14:02:47  Retrieve mail server settings
+18/10/2021 14:02:47  Generate list to process by Individual
+18/10/2021 14:02:47  Total records in the list to process: 1
+18/10/2021 14:02:47  Directory already exists: C:\Temp\Payslips\20210816
+18/10/2021 14:02:47  Generating payslip PDF for VALENZUELA, JEFFREY DELA CRUZ (1161)
+18/10/2021 14:02:48  Payslip PDF file generated for VALENZUELA, JEFFREY DELA CRUZ (1161)
+18/10/2021 14:02:48  Checking if Sending of Payslip PDF is enabled
+18/10/2021 14:02:48  Sending of Payslip PDF email is not enabled
+18/10/2021 14:02:48  END of Payslip PDF Generator process
+18/10/2021 14:05:45  BEGIN Payslip PDF Generator process
+18/10/2021 14:05:45  Retrieve mail server settings
+18/10/2021 14:05:45  Generate list to process by Individual
+18/10/2021 14:05:46  Total records in the list to process: 1
+18/10/2021 14:05:46  Directory already exists: C:\Temp\Payslips\20210816
+18/10/2021 14:05:46  Generating payslip PDF for VALENZUELA, JEFFREY DELA CRUZ (1161)
+18/10/2021 14:05:46  Payslip PDF file generated for VALENZUELA, JEFFREY DELA CRUZ (1161)
+18/10/2021 14:05:46  Checking if Sending of Payslip PDF is enabled
+18/10/2021 14:05:46  Sending of Payslip PDF email is not enabled
+18/10/2021 14:05:46  END of Payslip PDF Generator process
+18/10/2021 14:07:14  BEGIN Payslip PDF Generator process
+18/10/2021 14:07:14  Retrieve mail server settings
+18/10/2021 14:07:15  Generate list to process by Individual
+18/10/2021 14:07:16  Total records in the list to process: 1
+18/10/2021 14:07:16  Directory already exists: C:\Temp\Payslips\20210816
+18/10/2021 14:07:16  Generating payslip PDF for VALENZUELA, JEFFREY DELA CRUZ (1161)
+18/10/2021 14:07:16  Payslip PDF file generated for VALENZUELA, JEFFREY DELA CRUZ (1161)
+18/10/2021 14:07:16  Checking if Sending of Payslip PDF is enabled
+18/10/2021 14:07:16  Sending of Payslip PDF email is not enabled
+18/10/2021 14:07:16  END of Payslip PDF Generator process
+18/10/2021 14:19:45  BEGIN Payslip PDF Generator process
+18/10/2021 14:19:45  Retrieve mail server settings
+18/10/2021 14:19:46  Generate list to process by Individual
+18/10/2021 14:19:46  Total records in the list to process: 1
+18/10/2021 14:19:46  Directory already exists: C:\Temp\Payslips\20210816
+18/10/2021 14:19:46  Generating payslip PDF for VALENZUELA, JEFFREY DELA CRUZ (1161)
+18/10/2021 14:19:47  Payslip PDF file generated for VALENZUELA, JEFFREY DELA CRUZ (1161)
+18/10/2021 14:19:47  Checking if Sending of Payslip PDF is enabled
+18/10/2021 14:19:47  Sending of Payslip PDF email is not enabled
+18/10/2021 14:19:47  END of Payslip PDF Generator process
+18/10/2021 14:35:30  BEGIN Payslip PDF Generator process
+18/10/2021 14:35:30  Retrieve mail server settings
+18/10/2021 14:35:31  Generate list to process by Individual
+18/10/2021 14:35:31  Total records in the list to process: 1
+18/10/2021 14:35:31  Directory already exists: C:\Temp\Payslips\20210816
+18/10/2021 14:35:31  Generating payslip PDF for VALENZUELA, JEFFREY DELA CRUZ (1161)
+18/10/2021 14:35:31  Payslip PDF file generated for VALENZUELA, JEFFREY DELA CRUZ (1161)
+18/10/2021 14:35:31  Checking if Sending of Payslip PDF is enabled
+18/10/2021 14:35:31  Sending of Payslip PDF email is not enabled
+18/10/2021 14:35:31  END of Payslip PDF Generator process
+18/10/2021 14:38:26  BEGIN Payslip PDF Generator process
+18/10/2021 14:38:26  Retrieve mail server settings
+18/10/2021 14:38:27  Generate list to process by Individual
+18/10/2021 14:38:28  Total records in the list to process: 1
+18/10/2021 14:38:28  Directory already exists: C:\Temp\Payslips\20210816
+18/10/2021 14:38:28  Generating payslip PDF for VALENZUELA, JEFFREY DELA CRUZ (1161)
+18/10/2021 14:38:28  Payslip PDF file generated for VALENZUELA, JEFFREY DELA CRUZ (1161)
+18/10/2021 14:38:28  Checking if Sending of Payslip PDF is enabled
+18/10/2021 14:38:28  Sending of Payslip PDF email is not enabled
+18/10/2021 14:38:28  END of Payslip PDF Generator process
+18/10/2021 14:38:50  BEGIN Payslip PDF Generator process
+18/10/2021 14:38:50  Retrieve mail server settings
+18/10/2021 14:38:50  Generate list to process by Individual
+18/10/2021 14:38:50  Total records in the list to process: 1
+18/10/2021 14:38:50  Directory already exists: C:\Temp\Payslips\20210816
+18/10/2021 14:38:50  Generating payslip PDF for VALENZUELA, JEFFREY DELA CRUZ (1161)
+18/10/2021 14:38:51  Payslip PDF file generated for VALENZUELA, JEFFREY DELA CRUZ (1161)
+18/10/2021 14:38:51  Checking if Sending of Payslip PDF is enabled
+18/10/2021 14:38:51  Sending of Payslip PDF email is not enabled
+18/10/2021 14:38:51  END of Payslip PDF Generator process
+18/10/2021 14:41:10  BEGIN Payslip PDF Generator process
+18/10/2021 14:41:10  Retrieve mail server settings
+18/10/2021 14:41:10  Generate list to process by Individual
+18/10/2021 14:41:11  Total records in the list to process: 1
+18/10/2021 14:41:11  Directory already exists: C:\Temp\Payslips\20210816
+18/10/2021 14:41:11  Generating payslip PDF for VALENZUELA, JEFFREY DELA CRUZ (1161)
+18/10/2021 14:41:11  Payslip PDF file generated for VALENZUELA, JEFFREY DELA CRUZ (1161)
+18/10/2021 14:41:11  Checking if Sending of Payslip PDF is enabled
+18/10/2021 14:41:11  Sending of Payslip PDF email is not enabled
+18/10/2021 14:41:11  END of Payslip PDF Generator process
+18/10/2021 14:50:13  BEGIN Payslip PDF Generator process
+18/10/2021 14:50:13  Retrieve mail server settings
+18/10/2021 14:50:14  Generate list to process by Individual
+18/10/2021 14:50:14  Total records in the list to process: 1
+18/10/2021 14:50:14  Directory already exists: C:\Temp\Payslips\20210816
+18/10/2021 14:50:14  Generating payslip PDF for VALENZUELA, JEFFREY DELA CRUZ (1161)
+18/10/2021 14:50:14  Payslip PDF file generated for VALENZUELA, JEFFREY DELA CRUZ (1161)
+18/10/2021 14:50:14  Checking if Sending of Payslip PDF is enabled
+18/10/2021 14:50:14  Sending of Payslip PDF email is not enabled
+18/10/2021 14:50:14  END of Payslip PDF Generator process
+18/10/2021 14:52:33  BEGIN Payslip PDF Generator process
+18/10/2021 14:52:33  Retrieve mail server settings
+18/10/2021 14:52:34  Generate list to process by Individual
+18/10/2021 14:52:37  Total records in the list to process: 1
+18/10/2021 14:52:37  Directory already exists: C:\Temp\Payslips\20210816
+18/10/2021 14:52:37  Generating payslip PDF for VALENZUELA, JEFFREY DELA CRUZ (1161)
+18/10/2021 14:52:37  Payslip PDF file generated for VALENZUELA, JEFFREY DELA CRUZ (1161)
+18/10/2021 14:52:37  Checking if Sending of Payslip PDF is enabled
+18/10/2021 14:52:37  Sending of Payslip PDF email is not enabled
+18/10/2021 14:52:37  END of Payslip PDF Generator process
+18/10/2021 14:55:45  BEGIN Payslip PDF Generator process
+18/10/2021 14:55:45  Retrieve mail server settings
+18/10/2021 14:55:46  Generate list to process by Individual
+18/10/2021 14:55:47  Total records in the list to process: 1
+18/10/2021 14:55:47  Directory already exists: C:\Temp\Payslips\20210816
+18/10/2021 14:55:47  Generating payslip PDF for VALENZUELA, JEFFREY DELA CRUZ (1161)
+18/10/2021 14:55:47  Payslip PDF file generated for VALENZUELA, JEFFREY DELA CRUZ (1161)
+18/10/2021 14:55:47  Checking if Sending of Payslip PDF is enabled
+18/10/2021 14:55:47  Sending of Payslip PDF email is not enabled
+18/10/2021 14:55:47  END of Payslip PDF Generator process
+18/10/2021 14:57:27  BEGIN Payslip PDF Generator process
+18/10/2021 14:57:27  Retrieve mail server settings
+18/10/2021 14:57:27  Generate list to process by Individual
+18/10/2021 14:57:28  Total records in the list to process: 1
+18/10/2021 14:57:28  Directory already exists: C:\Temp\Payslips\20210816
+18/10/2021 14:57:28  Generating payslip PDF for VALENZUELA, JEFFREY DELA CRUZ (1161)
+18/10/2021 14:57:28  Payslip PDF file generated for VALENZUELA, JEFFREY DELA CRUZ (1161)
+18/10/2021 14:57:28  Checking if Sending of Payslip PDF is enabled
+18/10/2021 14:57:28  Sending of Payslip PDF email is not enabled
+18/10/2021 14:57:28  END of Payslip PDF Generator process
+18/10/2021 15:04:07  BEGIN Payslip PDF Generator process
+18/10/2021 15:04:07  Retrieve mail server settings
+18/10/2021 15:04:08  Generate list to process by Individual
+18/10/2021 15:04:29  BEGIN Payslip PDF Generator process
+18/10/2021 15:04:29  Retrieve mail server settings
+18/10/2021 15:04:30  Generate list to process by Individual
+18/10/2021 15:04:30  Total records in the list to process: 1
+18/10/2021 15:04:30  Directory already exists: C:\Temp\Payslips\20210816
+18/10/2021 15:04:30  Generating payslip PDF for VALENZUELA, JEFFREY DELA CRUZ (1161)
+18/10/2021 15:04:30  Payslip PDF file generated for VALENZUELA, JEFFREY DELA CRUZ (1161)
+18/10/2021 15:04:30  Checking if Sending of Payslip PDF is enabled
+18/10/2021 15:04:30  Sending of Payslip PDF email is not enabled
+18/10/2021 15:04:30  END of Payslip PDF Generator process
+18/10/2021 15:08:19  BEGIN Payslip PDF Generator process
+18/10/2021 15:08:19  Retrieve mail server settings
+18/10/2021 15:08:19  Generate list to process by Individual
+18/10/2021 15:08:19  Total records in the list to process: 1
+18/10/2021 15:08:19  Directory already exists: C:\Temp\Payslips\20210816
+18/10/2021 15:08:19  Generating payslip PDF for VALENZUELA, JEFFREY DELA CRUZ (1161)
+18/10/2021 15:08:19  Payslip PDF file generated for VALENZUELA, JEFFREY DELA CRUZ (1161)
+18/10/2021 15:08:19  Checking if Sending of Payslip PDF is enabled
+18/10/2021 15:08:19  Sending of Payslip PDF email is not enabled
+18/10/2021 15:08:19  END of Payslip PDF Generator process
+18/10/2021 15:12:12  BEGIN Payslip PDF Generator process
+18/10/2021 15:12:12  Retrieve mail server settings
+18/10/2021 15:12:12  Generate list to process by Individual
+18/10/2021 15:12:12  Total records in the list to process: 1
+18/10/2021 15:12:12  Directory already exists: C:\Temp\Payslips\20210816
+18/10/2021 15:12:12  Generating payslip PDF for VALENZUELA, JEFFREY DELA CRUZ (1161)
+18/10/2021 15:12:12  Payslip PDF file generated for VALENZUELA, JEFFREY DELA CRUZ (1161)
+18/10/2021 15:12:12  Checking if Sending of Payslip PDF is enabled
+18/10/2021 15:12:12  Sending of Payslip PDF email is not enabled
+18/10/2021 15:12:12  END of Payslip PDF Generator process
+18/10/2021 15:13:00  BEGIN Payslip PDF Generator process
+18/10/2021 15:13:00  Retrieve mail server settings
+18/10/2021 15:13:00  Generate list to process by Individual
+18/10/2021 15:13:00  Total records in the list to process: 1
+18/10/2021 15:13:00  Directory already exists: C:\Temp\Payslips\20210816
+18/10/2021 15:13:00  Generating payslip PDF for VALENZUELA, JEFFREY DELA CRUZ (1161)
+18/10/2021 15:13:00  Payslip PDF file generated for VALENZUELA, JEFFREY DELA CRUZ (1161)
+18/10/2021 15:13:00  Checking if Sending of Payslip PDF is enabled
+18/10/2021 15:13:00  Sending of Payslip PDF email is not enabled
+18/10/2021 15:13:00  END of Payslip PDF Generator process
+18/10/2021 15:13:55  BEGIN Payslip PDF Generator process
+18/10/2021 15:13:55  Retrieve mail server settings
+18/10/2021 15:13:55  Generate list to process by Individual
+18/10/2021 15:13:55  Total records in the list to process: 1
+18/10/2021 15:13:55  Directory already exists: C:\Temp\Payslips\20210816
+18/10/2021 15:13:55  Generating payslip PDF for VALENZUELA, JEFFREY DELA CRUZ (1161)
+18/10/2021 15:13:55  Payslip PDF file generated for VALENZUELA, JEFFREY DELA CRUZ (1161)
+18/10/2021 15:13:55  Checking if Sending of Payslip PDF is enabled
+18/10/2021 15:13:55  Sending of Payslip PDF email is not enabled
+18/10/2021 15:13:55  END of Payslip PDF Generator process
+18/10/2021 15:15:42  BEGIN Payslip PDF Generator process
+18/10/2021 15:15:42  Retrieve mail server settings
+18/10/2021 15:15:42  Generate list to process by Individual
+18/10/2021 15:15:42  Total records in the list to process: 1
+18/10/2021 15:15:42  Directory already exists: C:\Temp\Payslips\20210816
+18/10/2021 15:15:42  Generating payslip PDF for VALENZUELA, JEFFREY DELA CRUZ (1161)
+18/10/2021 15:15:42  Payslip PDF file generated for VALENZUELA, JEFFREY DELA CRUZ (1161)
+18/10/2021 15:15:42  Checking if Sending of Payslip PDF is enabled
+18/10/2021 15:15:42  Sending of Payslip PDF email is not enabled
+18/10/2021 15:15:42  END of Payslip PDF Generator process
+18/10/2021 15:16:05  BEGIN Payslip PDF Generator process
+18/10/2021 15:16:05  Retrieve mail server settings
+18/10/2021 15:16:05  Generate list to process by Individual
+18/10/2021 15:16:05  Total records in the list to process: 1
+18/10/2021 15:16:05  Directory already exists: C:\Temp\Payslips\20210816
+18/10/2021 15:16:05  Generating payslip PDF for VALENZUELA, JEFFREY DELA CRUZ (1161)
+18/10/2021 15:16:05  Payslip PDF file generated for VALENZUELA, JEFFREY DELA CRUZ (1161)
+18/10/2021 15:16:05  Checking if Sending of Payslip PDF is enabled
+18/10/2021 15:16:05  Sending of Payslip PDF email is not enabled
+18/10/2021 15:16:05  END of Payslip PDF Generator process
+18/10/2021 15:20:17  BEGIN Payslip PDF Generator process
+18/10/2021 15:20:17  Retrieve mail server settings
+18/10/2021 15:20:17  Generate list to process by Individual
+18/10/2021 15:20:17  Total records in the list to process: 1
+18/10/2021 15:20:17  Directory already exists: C:\Temp\Payslips\20210816
+18/10/2021 15:20:17  Generating payslip PDF for VALENZUELA, JEFFREY DELA CRUZ (1161)
+18/10/2021 15:20:17  Payslip PDF file generated for VALENZUELA, JEFFREY DELA CRUZ (1161)
+18/10/2021 15:20:17  Checking if Sending of Payslip PDF is enabled
+18/10/2021 15:20:17  Sending of Payslip PDF email is not enabled
+18/10/2021 15:20:17  END of Payslip PDF Generator process
+18/10/2021 15:20:45  BEGIN Payslip PDF Generator process
+18/10/2021 15:20:45  Retrieve mail server settings
+18/10/2021 15:20:45  Generate list to process by Individual
+18/10/2021 15:20:45  Total records in the list to process: 1
+18/10/2021 15:20:45  Directory already exists: C:\Temp\Payslips\20210816
+18/10/2021 15:20:45  Generating payslip PDF for VALENZUELA, JEFFREY DELA CRUZ (1161)
+18/10/2021 15:20:45  Payslip PDF file generated for VALENZUELA, JEFFREY DELA CRUZ (1161)
+18/10/2021 15:20:45  Checking if Sending of Payslip PDF is enabled
+18/10/2021 15:20:45  Sending of Payslip PDF email is not enabled
+18/10/2021 15:20:45  END of Payslip PDF Generator process
+18/10/2021 15:21:24  BEGIN Payslip PDF Generator process
+18/10/2021 15:21:24  Retrieve mail server settings
+18/10/2021 15:21:24  Generate list to process by Individual
+18/10/2021 15:21:24  Total records in the list to process: 1
+18/10/2021 15:21:24  Directory already exists: C:\Temp\Payslips\20210816
+18/10/2021 15:21:24  Generating payslip PDF for VALENZUELA, JEFFREY DELA CRUZ (1161)
+18/10/2021 15:21:24  Payslip PDF file generated for VALENZUELA, JEFFREY DELA CRUZ (1161)
+18/10/2021 15:21:24  Checking if Sending of Payslip PDF is enabled
+18/10/2021 15:21:24  Sending of Payslip PDF email is not enabled
+18/10/2021 15:21:24  END of Payslip PDF Generator process
+18/10/2021 15:22:04  BEGIN Payslip PDF Generator process
+18/10/2021 15:22:04  Retrieve mail server settings
+18/10/2021 15:22:04  Generate list to process by Individual
+18/10/2021 15:22:04  Total records in the list to process: 1
+18/10/2021 15:22:04  Directory already exists: C:\Temp\Payslips\20210816
+18/10/2021 15:22:04  Generating payslip PDF for VALENZUELA, JEFFREY DELA CRUZ (1161)
+18/10/2021 15:22:04  Payslip PDF file generated for VALENZUELA, JEFFREY DELA CRUZ (1161)
+18/10/2021 15:22:04  Checking if Sending of Payslip PDF is enabled
+18/10/2021 15:22:04  Sending of Payslip PDF email is not enabled
+18/10/2021 15:22:04  END of Payslip PDF Generator process
+18/10/2021 15:37:00  BEGIN Payslip PDF Generator process
+18/10/2021 15:37:00  Retrieve mail server settings
+18/10/2021 15:37:00  Generate list to process by Individual
+18/10/2021 15:37:00  Total records in the list to process: 1
+18/10/2021 15:37:00  Directory already exists: C:\Temp\Payslips\20210816
+18/10/2021 15:37:00  Generating payslip PDF for VALENZUELA, JEFFREY DELA CRUZ (1161)
+18/10/2021 15:37:00  Payslip PDF file generated for VALENZUELA, JEFFREY DELA CRUZ (1161)
+18/10/2021 15:37:00  Checking if Sending of Payslip PDF is enabled
+18/10/2021 15:37:00  Sending of Payslip PDF email is not enabled
+18/10/2021 15:37:00  END of Payslip PDF Generator process
+18/10/2021 15:37:37  BEGIN Payslip PDF Generator process
+18/10/2021 15:37:37  Retrieve mail server settings
+18/10/2021 15:37:37  Generate list to process by Individual
+18/10/2021 15:37:37  Total records in the list to process: 1
+18/10/2021 15:37:37  Directory already exists: C:\Temp\Payslips\20210816
+18/10/2021 15:37:37  Generating payslip PDF for VALENZUELA, JEFFREY DELA CRUZ (1161)
+18/10/2021 15:37:37  Payslip PDF file generated for VALENZUELA, JEFFREY DELA CRUZ (1161)
+18/10/2021 15:37:37  Checking if Sending of Payslip PDF is enabled
+18/10/2021 15:37:37  Sending of Payslip PDF email is not enabled
+18/10/2021 15:37:37  END of Payslip PDF Generator process
+18/10/2021 15:51:41  BEGIN Payslip PDF Generator process
+18/10/2021 15:51:41  Retrieve mail server settings
+18/10/2021 15:51:41  Generate list to process by Individual
+18/10/2021 15:51:41  Total records in the list to process: 1
+18/10/2021 15:51:41  Directory already exists: C:\Temp\Payslips\20210816
+18/10/2021 15:51:41  Generating payslip PDF for VALENZUELA, JEFFREY DELA CRUZ (1161)
+18/10/2021 15:51:41  Payslip PDF file generated for VALENZUELA, JEFFREY DELA CRUZ (1161)
+18/10/2021 15:51:41  Checking if Sending of Payslip PDF is enabled
+18/10/2021 15:51:41  Sending of Payslip PDF email is not enabled
+18/10/2021 15:51:41  END of Payslip PDF Generator process
+18/10/2021 16:11:32  BEGIN Payslip PDF Generator process
+18/10/2021 16:11:32  Retrieve mail server settings
+18/10/2021 16:11:32  Generate list to process by Individual
+18/10/2021 16:11:32  Total records in the list to process: 1
+18/10/2021 16:11:32  Directory already exists: C:\Temp\Payslips\20210816
+18/10/2021 16:11:32  Generating payslip PDF for VALENZUELA, JEFFREY DELA CRUZ (1161)
+18/10/2021 16:11:32  Payslip PDF file generated for VALENZUELA, JEFFREY DELA CRUZ (1161)
+18/10/2021 16:11:32  Checking if Sending of Payslip PDF is enabled
+18/10/2021 16:11:32  Sending of Payslip PDF email is not enabled
+18/10/2021 16:11:32  END of Payslip PDF Generator process
+18/10/2021 16:16:20  BEGIN Payslip PDF Generator process
+18/10/2021 16:16:20  Retrieve mail server settings
+18/10/2021 16:16:20  Generate list to process by Individual
+18/10/2021 16:16:20  Total records in the list to process: 1
+18/10/2021 16:16:20  Directory already exists: C:\Temp\Payslips\20210816
+18/10/2021 16:16:20  Generating payslip PDF for VALENZUELA, JEFFREY DELA CRUZ (1161)
+18/10/2021 16:16:20  Payslip PDF file generated for VALENZUELA, JEFFREY DELA CRUZ (1161)
+18/10/2021 16:16:20  Checking if Sending of Payslip PDF is enabled
+18/10/2021 16:16:20  Sending of Payslip PDF email is not enabled
+18/10/2021 16:16:20  END of Payslip PDF Generator process
+18/10/2021 16:17:23  BEGIN Payslip PDF Generator process
+18/10/2021 16:17:23  Retrieve mail server settings
+18/10/2021 16:17:23  Generate list to process by Individual
+18/10/2021 16:17:23  Total records in the list to process: 1
+18/10/2021 16:17:23  Directory already exists: C:\Temp\Payslips\20210816
+18/10/2021 16:17:23  Generating payslip PDF for VALENZUELA, JEFFREY DELA CRUZ (1161)
+18/10/2021 16:17:23  Payslip PDF file generated for VALENZUELA, JEFFREY DELA CRUZ (1161)
+18/10/2021 16:17:23  Checking if Sending of Payslip PDF is enabled
+18/10/2021 16:17:23  Sending of Payslip PDF email is not enabled
+18/10/2021 16:17:23  END of Payslip PDF Generator process
+18/10/2021 16:23:39  BEGIN Payslip PDF Generator process
+18/10/2021 16:23:39  Retrieve mail server settings
+18/10/2021 16:23:39  Generate list to process by Individual
+18/10/2021 16:23:39  Total records in the list to process: 1
+18/10/2021 16:23:39  Directory already exists: C:\Temp\Payslips\20210816
+18/10/2021 16:23:40  Generating payslip PDF for VALENZUELA, JEFFREY DELA CRUZ (1161)
+18/10/2021 16:23:40  Payslip PDF file generated for VALENZUELA, JEFFREY DELA CRUZ (1161)
+18/10/2021 16:23:40  Checking if Sending of Payslip PDF is enabled
+18/10/2021 16:23:40  Sending of Payslip PDF email is not enabled
+18/10/2021 16:23:40  END of Payslip PDF Generator process
+18/10/2021 16:28:03  BEGIN Payslip PDF Generator process
+18/10/2021 16:28:03  Retrieve mail server settings
+18/10/2021 16:28:03  Generate list to process by Individual
+18/10/2021 16:28:03  Total records in the list to process: 1
+18/10/2021 16:28:03  Directory already exists: C:\Temp\Payslips\20210816
+18/10/2021 16:28:03  Generating payslip PDF for VALENZUELA, JEFFREY DELA CRUZ (1161)
+18/10/2021 16:28:03  Payslip PDF file generated for VALENZUELA, JEFFREY DELA CRUZ (1161)
+18/10/2021 16:28:03  Checking if Sending of Payslip PDF is enabled
+18/10/2021 16:28:03  Sending of Payslip PDF email is not enabled
+18/10/2021 16:28:03  END of Payslip PDF Generator process
+18/10/2021 16:30:53  BEGIN Payslip PDF Generator process
+18/10/2021 16:30:53  Retrieve mail server settings
+18/10/2021 16:30:53  Generate list to process by Individual
+18/10/2021 16:30:53  Total records in the list to process: 1
+18/10/2021 16:30:53  Directory already exists: C:\Temp\Payslips\20210816
+18/10/2021 16:30:53  Generating payslip PDF for VALENZUELA, JEFFREY DELA CRUZ (1161)
+18/10/2021 16:30:53  Payslip PDF file generated for VALENZUELA, JEFFREY DELA CRUZ (1161)
+18/10/2021 16:30:53  Checking if Sending of Payslip PDF is enabled
+18/10/2021 16:30:53  Sending of Payslip PDF email is not enabled
+18/10/2021 16:30:53  END of Payslip PDF Generator process
+18/10/2021 16:32:24  BEGIN Payslip PDF Generator process
+18/10/2021 16:32:24  Retrieve mail server settings
+18/10/2021 16:32:24  Generate list to process by Individual
+18/10/2021 16:32:24  Total records in the list to process: 1
+18/10/2021 16:32:24  Directory already exists: C:\Temp\Payslips\20210816
+18/10/2021 16:32:24  Generating payslip PDF for VALENZUELA, JEFFREY DELA CRUZ (1161)
+18/10/2021 16:32:24  Payslip PDF file generated for VALENZUELA, JEFFREY DELA CRUZ (1161)
+18/10/2021 16:32:24  Checking if Sending of Payslip PDF is enabled
+18/10/2021 16:32:24  Sending of Payslip PDF email is not enabled
+18/10/2021 16:32:24  END of Payslip PDF Generator process
+18/10/2021 16:40:07  BEGIN Payslip PDF Generator process
+18/10/2021 16:40:07  Retrieve mail server settings
+18/10/2021 16:40:07  Generate list to process by Individual
+18/10/2021 16:40:07  Total records in the list to process: 1
+18/10/2021 16:40:07  Directory already exists: C:\Temp\Payslips\20210816
+18/10/2021 16:40:07  Generating payslip PDF for VALENZUELA, JEFFREY DELA CRUZ (1161)
+18/10/2021 16:40:07  Payslip PDF file generated for VALENZUELA, JEFFREY DELA CRUZ (1161)
+18/10/2021 16:40:07  Checking if Sending of Payslip PDF is enabled
+18/10/2021 16:40:07  Sending of Payslip PDF email is not enabled
+18/10/2021 16:40:07  END of Payslip PDF Generator process
+18/10/2021 16:57:13  BEGIN Payslip PDF Generator process
+18/10/2021 16:57:13  Retrieve mail server settings
+18/10/2021 16:57:13  Generate list to process by Individual
+18/10/2021 16:57:13  Total records in the list to process: 1
+18/10/2021 16:57:13  Directory already exists: C:\Temp\Payslips\20210816
+18/10/2021 16:57:13  Generating payslip PDF for VALENZUELA, JEFFREY DELA CRUZ (1161)
+18/10/2021 16:57:13  Payslip PDF file generated for VALENZUELA, JEFFREY DELA CRUZ (1161)
+18/10/2021 16:57:13  Checking if Sending of Payslip PDF is enabled
+18/10/2021 16:57:13  Sending of Payslip PDF email is not enabled
+18/10/2021 16:57:13  END of Payslip PDF Generator process
+18/10/2021 16:57:57  BEGIN Payslip PDF Generator process
+18/10/2021 16:57:57  Retrieve mail server settings
+18/10/2021 16:57:57  Generate list to process by Individual
+18/10/2021 16:57:57  Total records in the list to process: 1
+18/10/2021 16:57:57  Directory already exists: C:\Temp\Payslips\20210816
+18/10/2021 16:57:57  Generating payslip PDF for VALENZUELA, JEFFREY DELA CRUZ (1161)
+18/10/2021 16:57:57  Payslip PDF file generated for VALENZUELA, JEFFREY DELA CRUZ (1161)
+18/10/2021 16:57:57  Checking if Sending of Payslip PDF is enabled
+18/10/2021 16:57:57  Sending of Payslip PDF email is not enabled
+18/10/2021 16:57:57  END of Payslip PDF Generator process
+18/10/2021 17:01:53  BEGIN Payslip PDF Generator process
+18/10/2021 17:01:53  Retrieve mail server settings
+18/10/2021 17:01:53  Generate list to process by Individual
+18/10/2021 17:01:53  Total records in the list to process: 1
+18/10/2021 17:01:53  Directory already exists: C:\Temp\Payslips\20210816
+18/10/2021 17:01:53  Generating payslip PDF for VALENZUELA, JEFFREY DELA CRUZ (1161)
+18/10/2021 17:01:54  Payslip PDF file generated for VALENZUELA, JEFFREY DELA CRUZ (1161)
+18/10/2021 17:01:54  Checking if Sending of Payslip PDF is enabled
+18/10/2021 17:01:54  Sending of Payslip PDF email is not enabled
+18/10/2021 17:01:54  END of Payslip PDF Generator process
+18/10/2021 17:12:15  BEGIN Payslip PDF Generator process
+18/10/2021 17:12:15  Retrieve mail server settings
+18/10/2021 17:12:15  Generate list to process by Individual
+18/10/2021 17:12:15  Total records in the list to process: 1
+18/10/2021 17:12:15  Directory already exists: C:\Temp\Payslips\20210816
+18/10/2021 17:12:15  Generating payslip PDF for VALENZUELA, JEFFREY DELA CRUZ (1161)
+18/10/2021 17:12:15  Payslip PDF file generated for VALENZUELA, JEFFREY DELA CRUZ (1161)
+18/10/2021 17:12:15  Checking if Sending of Payslip PDF is enabled
+18/10/2021 17:12:15  Sending of Payslip PDF email is not enabled
+18/10/2021 17:12:15  END of Payslip PDF Generator process
+18/10/2021 17:16:06  BEGIN Payslip PDF Generator process
+18/10/2021 17:16:06  Retrieve mail server settings
+18/10/2021 17:16:06  Generate list to process by Individual
+18/10/2021 17:16:06  Total records in the list to process: 1
+18/10/2021 17:16:06  Directory already exists: C:\Temp\Payslips\20210816
+18/10/2021 17:16:06  Generating payslip PDF for VALENZUELA, JEFFREY DELA CRUZ (1161)
+18/10/2021 17:16:06  Payslip PDF file generated for VALENZUELA, JEFFREY DELA CRUZ (1161)
+18/10/2021 17:16:06  Checking if Sending of Payslip PDF is enabled
+18/10/2021 17:16:06  Sending of Payslip PDF email is not enabled
+18/10/2021 17:16:06  END of Payslip PDF Generator process
+18/10/2021 17:48:48  BEGIN Payslip PDF Generator process
+18/10/2021 17:48:48  Retrieve mail server settings
+18/10/2021 17:48:48  Generate list to process by Individual
+18/10/2021 17:48:48  Total records in the list to process: 1
+18/10/2021 17:48:48  Directory already exists: C:\Temp\Payslips\20210816
+18/10/2021 17:48:48  Generating payslip PDF for VALENZUELA, JEFFREY DELA CRUZ (1161)
+18/10/2021 17:48:48  Payslip PDF file generated for VALENZUELA, JEFFREY DELA CRUZ (1161)
+18/10/2021 17:48:48  Checking if Sending of Payslip PDF is enabled
+18/10/2021 17:48:48  Sending of Payslip PDF email is not enabled
+18/10/2021 17:48:48  END of Payslip PDF Generator process
+18/10/2021 17:56:11  BEGIN Payslip PDF Generator process
+18/10/2021 17:56:11  Retrieve mail server settings
+18/10/2021 17:56:11  Generate list to process by Individual
+18/10/2021 17:56:11  Total records in the list to process: 1
+18/10/2021 17:56:11  Directory already exists: C:\Temp\Payslips\20210816
+18/10/2021 17:56:11  Generating payslip PDF for VALENZUELA, JEFFREY DELA CRUZ (1161)
+18/10/2021 17:56:12  Payslip PDF file generated for VALENZUELA, JEFFREY DELA CRUZ (1161)
+18/10/2021 17:56:12  Checking if Sending of Payslip PDF is enabled
+18/10/2021 17:56:12  Sending of Payslip PDF email is not enabled
+18/10/2021 17:56:12  END of Payslip PDF Generator process
+18/10/2021 17:57:24  BEGIN Payslip PDF Generator process
+18/10/2021 17:57:24  Retrieve mail server settings
+18/10/2021 17:57:24  Generate list to process by Individual
+18/10/2021 17:57:31  BEGIN Payslip PDF Generator process
+18/10/2021 17:57:31  Retrieve mail server settings
+18/10/2021 17:57:31  Generate list to process by Individual
+18/10/2021 17:57:31  Total records in the list to process: 1
+18/10/2021 17:57:31  Directory already exists: C:\Temp\Payslips\20210816
+18/10/2021 17:57:31  Generating payslip PDF for VALENZUELA, JEFFREY DELA CRUZ (1161)
+18/10/2021 17:57:31  Payslip PDF file generated for VALENZUELA, JEFFREY DELA CRUZ (1161)
+18/10/2021 17:57:31  Checking if Sending of Payslip PDF is enabled
+18/10/2021 17:57:31  Sending of Payslip PDF email is not enabled
+18/10/2021 17:57:31  END of Payslip PDF Generator process
