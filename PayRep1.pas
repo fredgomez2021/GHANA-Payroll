@@ -223,26 +223,27 @@ begin
     oSheet.Cells[row,12] := 'Commission Bonus';
     oSheet.Cells[row,13] := 'Retention Bonus';
     oSheet.Cells[row,14] := 'Other Bonus';
-    oSheet.Cells[row,15] := 'Ops Bonus';
+    oSheet.Cells[row,15] := 'Profit Sharing';
+    oSheet.Cells[row,16] := 'Ops Bonus';
 
-    oSheet.Cells[row,16] := 'Gross Pay';
-    oSheet.Cells[row,17] := 'With Tax';
-    oSheet.Cells[row,18] := 'Total Ded';
-    oSheet.Cells[row,19] := 'Net Pay';
-    oSheet.Cells[row,20] := 'SSS EE';
-    oSheet.Cells[row,21] := 'SSS ER';
-    oSheet.Cells[row,22] := 'TIER EE';
-    oSheet.Cells[row,23] := 'TIER ER';
-    oSheet.Cells[row,24] := 'Total Payroll Expense';
-    oSheet.Cells[row,25] := 'Hire Date Grouping';
+    oSheet.Cells[row,17] := 'Gross Pay';
+    oSheet.Cells[row,18] := 'With Tax';
+    oSheet.Cells[row,19] := 'Total Ded';
+    oSheet.Cells[row,20] := 'Net Pay';
+    oSheet.Cells[row,21] := 'SSS EE';
+    oSheet.Cells[row,22] := 'SSS ER';
+    oSheet.Cells[row,23] := 'TIER EE';
+    oSheet.Cells[row,24] := 'TIER ER';
+    oSheet.Cells[row,25] := 'Total Payroll Expense';
+    oSheet.Cells[row,26] := 'Hire Date Grouping';
 
-    oSheet.Cells[row,26] := 'Email';
-    oSheet.Cells[row,27] := 'GH Card No.';
+    oSheet.Cells[row,27] := 'Email';
+    oSheet.Cells[row,28] := 'GH Card No.';
 
-    oSheet.Cells[row,28] := 'Account Number';
-    oSheet.Cells[row,29] := 'Name on Account';
-    oSheet.Cells[row,30] := 'Bank Name';
-    oSheet.Cells[row,31] := 'Bank Branch';
+    oSheet.Cells[row,29] := 'Account Number';
+    oSheet.Cells[row,30] := 'Name on Account';
+    oSheet.Cells[row,31] := 'Bank Name';
+    oSheet.Cells[row,32] := 'Bank Branch';
 
     row := 4;
 
@@ -283,17 +284,18 @@ begin
       oSheet.Cells[row,12] := AdoDataSet1.FieldByName('Bonus_Quality').AsString;
       oSheet.Cells[row,13] := AdoDataSet1.FieldByName('Bonus_Retention').AsString;
       oSheet.Cells[row,14] := AdoDataSet1.FieldByName('Bonus_Others').AsString;
-      oSheet.Cells[row,15] := AdoDataSet1.FieldByName('Bonus_FreeField1').AsString;
-      oSheet.Cells[row,16] := AdoDataSet1.FieldByName('Gross_Pay').AsString;
-      oSheet.Cells[row,17] := AdoDataSet1.FieldByName('With_Tax').AsString;
+      oSheet.Cells[row,15] := AdoDataSet1.FieldByName('Bonus_Profit_Sharing').AsString;
+      oSheet.Cells[row,16] := AdoDataSet1.FieldByName('Bonus_FreeField1').AsString;
+      oSheet.Cells[row,17] := AdoDataSet1.FieldByName('Gross_Pay').AsString;
+      oSheet.Cells[row,18] := AdoDataSet1.FieldByName('With_Tax').AsString;
 
-      oSheet.Cells[row,18] := AdoDataSet1.FieldByName('Total_Ded').AsString;
-      oSheet.Cells[row,19] := AdoDataSet1.FieldByName('Net_Pay').AsString;
-      oSheet.Cells[row,20] := AdoDataSet1.FieldByName('SSS_EE').AsString;
-      oSheet.Cells[row,21] := AdoDataSet1.FieldByName('SSS_ER').AsString;
-      oSheet.Cells[row,22] := AdoDataSet1.FieldByName('MP2_EE').AsString;
-      oSheet.Cells[row,23] := AdoDataSet1.FieldByName('MP2_ER').AsString;
-      oSheet.Cells[row,24] := AdoDataSet1.FieldByName('TPay_Exp').AsString;
+      oSheet.Cells[row,19] := AdoDataSet1.FieldByName('Total_Ded').AsString;
+      oSheet.Cells[row,20] := AdoDataSet1.FieldByName('Net_Pay').AsString;
+      oSheet.Cells[row,21] := AdoDataSet1.FieldByName('SSS_EE').AsString;
+      oSheet.Cells[row,22] := AdoDataSet1.FieldByName('SSS_ER').AsString;
+      oSheet.Cells[row,23] := AdoDataSet1.FieldByName('MP2_EE').AsString;
+      oSheet.Cells[row,24] := AdoDataSet1.FieldByName('MP2_ER').AsString;
+      oSheet.Cells[row,25] := AdoDataSet1.FieldByName('TPay_Exp').AsString;
 
       // get hired date
       dtDateHired := StrToDateTime(ADODataSet2.FieldByName('Date_Hired').AsString);
@@ -316,23 +318,23 @@ begin
         sDateHiredGrouping := 'More than 90 days';
       end;
 
-      oSheet.Cells[row,25] := sDateHiredGrouping;
+      oSheet.Cells[row,26] := sDateHiredGrouping;
       
 
       // set background color to green
       // total payroll expense
-      oSheet.Range['BB'+IntToStr(row)+':BB'+IntToStr(row)].Interior.Color := clLIME;
+      oSheet.Range['BC'+IntToStr(row)+':BC'+IntToStr(row)].Interior.Color := clLIME;
 
       //oSheet.Cells[row,56] := StrToFloat(ADODataSet1.FieldByName('hrsWorked').AsString);
 
       // show employee email
-      oSheet.Cells[row,26] := ADODataSet2.FieldByName('EmpEmail').AsString;
-      oSheet.Cells[row,27] := ADODataSet2.FieldByName('GhCardNumber').AsString;
+      oSheet.Cells[row,27] := ADODataSet2.FieldByName('EmpEmail').AsString;
+      oSheet.Cells[row,28] := ADODataSet2.FieldByName('GhCardNumber').AsString;
 
-      oSheet.Cells[row,28] := ADODataSet2.FieldByName('ATM_Number').AsString;
-      oSheet.Cells[row,29] := ADODataSet2.FieldByName('NameOnAccount').AsString;
-      oSheet.Cells[row,30] := ADODataSet2.FieldByName('BankName').AsString;
-      oSheet.Cells[row,31] := ADODataSet2.FieldByName('BankBranch').AsString;
+      oSheet.Cells[row,29] := ADODataSet2.FieldByName('ATM_Number').AsString;
+      oSheet.Cells[row,30] := ADODataSet2.FieldByName('NameOnAccount').AsString;
+      oSheet.Cells[row,31] := ADODataSet2.FieldByName('BankName').AsString;
+      oSheet.Cells[row,32] := ADODataSet2.FieldByName('BankBranch').AsString;
 
 
       row := row + 1;
@@ -354,20 +356,21 @@ begin
     oSheet.Cells[row+1,12] := '=SUM(L4:L' + IntToStr(row) + ')';
     oSheet.Cells[row+1,13] := '=SUM(M4:M' + IntToStr(row) + ')';
     oSheet.Cells[row+1,14] := '=SUM(N4:N' + IntToStr(row) + ')';
-    oSheet.Cells[row+1,15] := '=SUM(O4:O' + IntToStr(row) + ')';
-    oSheet.Cells[row+1,16] := '=SUM(P4:P' + IntToStr(row) + ')'; // gross
-    oSheet.Cells[row+1,17] := '=SUM(Q4:Q' + IntToStr(row) + ')'; // tax
-    oSheet.Cells[row+1,18] := '=SUM(R4:R' + IntToStr(row) + ')'; // total ded
-    oSheet.Cells[row+1,19] := '=SUM(S4:S' + IntToStr(row) + ')'; // net pay
-    oSheet.Cells[row+1,20] := '=SUM(T4:T' + IntToStr(row) + ')'; // SSS EE
-    oSheet.Cells[row+1,21] := '=SUM(U4:U' + IntToStr(row) + ')'; // SSS ER
-    oSheet.Cells[row+1,22] := '=SUM(V4:V' + IntToStr(row) + ')'; //TIER EE
-    oSheet.Cells[row+1,23] := '=SUM(W4:W' + IntToStr(row) + ')'; //TIER ER
-    oSheet.Cells[row+1,24] := '=SUM(X4:X' + IntToStr(row) + ')';
+    oSheet.Cells[row+1,15] := '=SUM(O4:O' + IntToStr(row) + ')'; // profit sharing
+    oSheet.Cells[row+1,16] := '=SUM(P4:P' + IntToStr(row) + ')';
+    oSheet.Cells[row+1,17] := '=SUM(Q4:Q' + IntToStr(row) + ')'; // gross
+    oSheet.Cells[row+1,18] := '=SUM(R4:R' + IntToStr(row) + ')'; // tax
+    oSheet.Cells[row+1,19] := '=SUM(S4:S' + IntToStr(row) + ')'; // total ded
+    oSheet.Cells[row+1,20] := '=SUM(T4:T' + IntToStr(row) + ')'; // net pay
+    oSheet.Cells[row+1,21] := '=SUM(U4:U' + IntToStr(row) + ')'; // SSS EE
+    oSheet.Cells[row+1,22] := '=SUM(V4:V' + IntToStr(row) + ')'; // SSS ER
+    oSheet.Cells[row+1,23] := '=SUM(W4:W' + IntToStr(row) + ')'; //TIER EE
+    oSheet.Cells[row+1,24] := '=SUM(X4:X' + IntToStr(row) + ')'; //TIER ER
+    oSheet.Cells[row+1,25] := '=SUM(Y4:Y' + IntToStr(row) + ')';
 
     // FORMATTING //
     // basic pay - net pay
-    oSheet.Columns['F:W'].Style := 'Comma';
+    oSheet.Columns['F:X'].Style := 'Comma';
     // sss er - percentage
     //oSheet.Columns['AS:BC'].Style := 'Comma';
     // other earnings before tax
@@ -383,7 +386,7 @@ begin
 
     // set background color to green
     // total payroll expense
-    oSheet.Range['W'+IntToStr(row+1)+':W'+IntToStr(row+1)].Interior.Color := clLIME;
+    oSheet.Range['X'+IntToStr(row+1)+':X'+IntToStr(row+1)].Interior.Color := clLIME;
 
 
     //write average at the bottom of total (rows)
@@ -392,8 +395,8 @@ begin
     ADODATASET1.Open;
 
     // average
-    oSheet.Cells[row + 3,23] := 'Average';
-    oSheet.Cells[row + 3,24] := ADODATASET1.FieldByName('Average').AsString;
+    oSheet.Cells[row + 3,24] := 'Average';
+    oSheet.Cells[row + 3,25] := ADODATASET1.FieldByName('Average').AsString;
 
     ADODATASET1.Close;
 
@@ -428,21 +431,22 @@ begin
     oSheet.Cells[row,9] := 'Quality Bonus';
     oSheet.Cells[row,10] := 'Retention Bonus';
     oSheet.Cells[row,11] := 'Other Bonus';
-    oSheet.Cells[row,12] := 'FreeField Bonus';
-    oSheet.Cells[row,13] := 'Gross Pay';
-    oSheet.Cells[row,14] := 'With Tax';
-    oSheet.Cells[row,15] := 'Total Ded';
-    oSheet.Cells[row,16] := 'Net Pay';
+    oSheet.Cells[row,12] := 'Profit Sharing';
+    oSheet.Cells[row,13] := 'FreeField Bonus';
+    oSheet.Cells[row,14] := 'Gross Pay';
+    oSheet.Cells[row,15] := 'With Tax';
+    oSheet.Cells[row,16] := 'Total Ded';
+    oSheet.Cells[row,17] := 'Net Pay';
 
-    oSheet.Cells[row,17] := 'SSS EE';
-    oSheet.Cells[row,18] := 'SSS ER';
-    oSheet.Cells[row,19] := 'MP2 EE';
-    oSheet.Cells[row,20] := 'MP2 ER';
-    oSheet.Cells[row,21] := 'Total Payroll Expense';
-    oSheet.Cells[row,22] := 'No. of Employees';
-    oSheet.Cells[row,23] := 'Avg. Pay per Hour';
-    oSheet.Cells[row,24] := 'Average';
-    oSheet.Cells[row,25] := 'Percentage';
+    oSheet.Cells[row,18] := 'SSS EE';
+    oSheet.Cells[row,19] := 'SSS ER';
+    oSheet.Cells[row,20] := 'MP2 EE';
+    oSheet.Cells[row,21] := 'MP2 ER';
+    oSheet.Cells[row,22] := 'Total Payroll Expense';
+    oSheet.Cells[row,23] := 'No. of Employees';
+    oSheet.Cells[row,24] := 'Avg. Pay per Hour';
+    oSheet.Cells[row,25] := 'Average';
+    oSheet.Cells[row,26] := 'Percentage';
 
     row := 4;
 
@@ -482,30 +486,31 @@ begin
       oSheet.Cells[row,9] := AdoDataSet1.FieldByName('Bonus_Quality').AsString;
       oSheet.Cells[row,10] := AdoDataSet1.FieldByName('Bonus_Retention').AsString;
       oSheet.Cells[row,11] := AdoDataSet1.FieldByName('Bonus_Others').AsString;
-      oSheet.Cells[row,12] := AdoDataSet1.FieldByName('Bonus_FreeField1').AsString;
-      oSheet.Cells[row,13] := AdoDataSet1.FieldByName('Gross_Pay').AsString;
-      oSheet.Cells[row,14] := AdoDataSet1.FieldByName('With_Tax').AsString;
-      oSheet.Cells[row,15] := AdoDataSet1.FieldByName('Total_Ded').AsString;
-      oSheet.Cells[row,16] := AdoDataSet1.FieldByName('Net_Pay').AsString;
+      oSheet.Cells[row,12] := AdoDataSet1.FieldByName('Bonus_Profit_Sharing').AsString;
+      oSheet.Cells[row,13] := AdoDataSet1.FieldByName('Bonus_FreeField1').AsString;
+      oSheet.Cells[row,14] := AdoDataSet1.FieldByName('Gross_Pay').AsString;
+      oSheet.Cells[row,15] := AdoDataSet1.FieldByName('With_Tax').AsString;
+      oSheet.Cells[row,16] := AdoDataSet1.FieldByName('Total_Ded').AsString;
+      oSheet.Cells[row,17] := AdoDataSet1.FieldByName('Net_Pay').AsString;
 
-      oSheet.Cells[row,17] := AdoDataSet1.FieldByName('SSS_EE').AsString;
-      oSheet.Cells[row,18] := AdoDataSet1.FieldByName('SSS_ER').AsString;
-      oSheet.Cells[row,19] := AdoDataSet1.FieldByName('MP2_EE').AsString;
-      oSheet.Cells[row,20] := AdoDataSet1.FieldByName('MP2_ER').AsString;
-      oSheet.Cells[row,21] := AdoDataSet1.FieldByName('TPay_Exp').AsString;
-      oSheet.Cells[row,22] := AdoDataSet1.FieldByName('no_emp').AsString;
+      oSheet.Cells[row,18] := AdoDataSet1.FieldByName('SSS_EE').AsString;
+      oSheet.Cells[row,19] := AdoDataSet1.FieldByName('SSS_ER').AsString;
+      oSheet.Cells[row,20] := AdoDataSet1.FieldByName('MP2_EE').AsString;
+      oSheet.Cells[row,21] := AdoDataSet1.FieldByName('MP2_ER').AsString;
+      oSheet.Cells[row,22] := AdoDataSet1.FieldByName('TPay_Exp').AsString;
+      oSheet.Cells[row,23] := AdoDataSet1.FieldByName('no_emp').AsString;
 
 
       if (ADODataSet1.FieldByName('hrsWorked').Value > 0) then
       begin
         // Avg. Pay per Hour
-        oSheet.Cells[row,23] := FloatToStr(AdoDataSet1.FieldByName('TPay_Exp').Value /
+        oSheet.Cells[row,24] := FloatToStr(AdoDataSet1.FieldByName('TPay_Exp').Value /
           ADODataSet1.FieldByName('hrsWorked').Value);
       end
       else if (AdoDataSet1.FieldByName('Primary_Task_ID').AsString = 'ADMIN') then
       begin
         // Avg. Pay per Hour
-        oSheet.Cells[row,24] := FloatToStr(AdoDataSet1.FieldByName('TPay_Exp').Value /
+        oSheet.Cells[row,25] := FloatToStr(AdoDataSet1.FieldByName('TPay_Exp').Value /
           (AdoDataSet1.FieldByName('no_emp').Value * 86));
       end;
 
@@ -517,16 +522,16 @@ begin
           // percentage
           oSheet.Columns['AZ:AZ'].NumberFormat := '0.00%';
           // average / percentage
-          oSheet.Cells[row,24] := StrToFloat(ADODataSet1.FieldByName('TPay_Exp').AsString) / StrToFloat(ADODataSet1.FieldByName('No_Emp').AsString);
-          oSheet.Cells[row,25] := StrToFloat(ADODataSet1.FieldByName('TPay_Exp').AsString) / StrToFloat(ADODataSet1.FieldByName('No_Emp').AsString) / StrToFloat(varAve);
+          oSheet.Cells[row,25] := StrToFloat(ADODataSet1.FieldByName('TPay_Exp').AsString) / StrToFloat(ADODataSet1.FieldByName('No_Emp').AsString);
+          oSheet.Cells[row,26] := StrToFloat(ADODataSet1.FieldByName('TPay_Exp').AsString) / StrToFloat(ADODataSet1.FieldByName('No_Emp').AsString) / StrToFloat(varAve);
       end;
 
       // write down the hours worked
       // 86 is average hour per pay period
       if (AdoDataSet1.FieldByName('Primary_Task_ID').AsString = 'ADMIN') then
-        oSheet.Cells[row,25] := FloatToStr(AdoDataSet1.FieldByName('no_emp').Value * 86)
+        oSheet.Cells[row,26] := FloatToStr(AdoDataSet1.FieldByName('no_emp').Value * 86)
       else
-        oSheet.Cells[row,25] := StrToFloat(ADODataSet1.FieldByName('hrsWorked').AsString);
+        oSheet.Cells[row,26] := StrToFloat(ADODataSet1.FieldByName('hrsWorked').AsString);
 
 
       if (AdoDataSet1.FieldByName('Primary_Task_ID').AsString = 'ADMIN') then
@@ -534,7 +539,7 @@ begin
 
         // set background color to green
         // payroll total expense
-        oSheet.Range['W'+IntToStr(row)+':W'+IntToStr(row)].Interior.Color := clYELLOW;
+        oSheet.Range['X'+IntToStr(row)+':X'+IntToStr(row)].Interior.Color := clYELLOW;
 
         row := row + 2;
       end
@@ -543,7 +548,7 @@ begin
 
         // set background color to green
         // payroll total expense
-        oSheet.Range['W'+IntToStr(row)+':S'+IntToStr(row)].Interior.Color := clLIME;
+        oSheet.Range['X'+IntToStr(row)+':X'+IntToStr(row)].Interior.Color := clLIME;
 
         row := row + 1;
       end;
@@ -565,7 +570,7 @@ begin
     oSheet.Cells[row+1,9] := '=SUM(I6:I' + IntToStr(row) + ')';
     oSheet.Cells[row+1,10] := '=SUM(J6:J' + IntToStr(row) + ')';
     oSheet.Cells[row+1,11] := '=SUM(K6:K' + IntToStr(row) + ')';
-    oSheet.Cells[row+1,12] := '=SUM(L6:L' + IntToStr(row) + ')';
+    oSheet.Cells[row+1,12] := '=SUM(L6:L' + IntToStr(row) + ')'; // profit sharing
     oSheet.Cells[row+1,13] := '=SUM(M6:M' + IntToStr(row) + ')';
     oSheet.Cells[row+1,14] := '=SUM(N6:N' + IntToStr(row) + ')';
     oSheet.Cells[row+1,15] := '=SUM(O6:O' + IntToStr(row) + ')';
@@ -576,6 +581,7 @@ begin
     oSheet.Cells[row+1,20] := '=SUM(T6:T' + IntToStr(row) + ')';
     oSheet.Cells[row+1,21] := '=SUM(U6:U' + IntToStr(row) + ')';
     oSheet.Cells[row+1,22] := '=SUM(V6:V' + IntToStr(row) + ')';
+    oSheet.Cells[row+1,23] := '=SUM(W6:W' + IntToStr(row) + ')';
 
     // FORMATTING //
     // basic pay - no. of employees
@@ -591,27 +597,27 @@ begin
     // payroll cutoff header
     oSheet.Range['A1:B1'].Font.Bold := true;
     // header
-    oSheet.Range['A3:X3'].Font.Bold := true;
+    oSheet.Range['A3:Y3'].Font.Bold := true;
     // basic pay - hours worked
-    oSheet.Range['B'+IntToStr(row+1)+':X'+IntToStr(row+1)].Font.Bold := true;
+    oSheet.Range['B'+IntToStr(row+1)+':Y'+IntToStr(row+1)].Font.Bold := true;
     // header
-    oSheet.Columns['A:Y'].AutoFit;
+    oSheet.Columns['A:Z'].AutoFit;
 
     // average
-    oSheet.Range['W'+IntToStr(row+1)+':W'+IntToStr(32)].Font.Bold := true;
-    oSheet.Range['W'+IntToStr(row+1)+':W'+IntToStr(32)].Font.Color := clRED;
+    oSheet.Range['X'+IntToStr(row+1)+':X'+IntToStr(32)].Font.Bold := true;
+    oSheet.Range['X'+IntToStr(row+1)+':X'+IntToStr(32)].Font.Color := clRED;
 
     // average (bottom) AM-total payroll expense, AN-no. of employees
-    oSheet.Cells[row + 1,23] := '=SUM(T' + IntToStr(row + 1) + '/U' + IntToStr(row + 1) + ')';
+    oSheet.Cells[row + 1,23] := '=SUM(U' + IntToStr(row + 1) + '/V' + IntToStr(row + 1) + ')';
 
     // set background color to green
     // total payroll expense
-    oSheet.Range['T'+IntToStr(row+1)+':S'+IntToStr(row+1)].Interior.Color := clYELLOW;
+    oSheet.Range['U'+IntToStr(row+1)+':U'+IntToStr(row+1)].Interior.Color := clYELLOW;
 
     // total payroll expense
     // add up ADMIN and non-ADMIN total payroll expense
-    oSheet.Cells[row+3,20] := '=SUM(T4+T' + IntToStr(row+1) + ')';
-    oSheet.Range['T'+IntToStr(row+3)+':T'+IntToStr(row+3)].Interior.Color := clWebCornFlowerBlue;
+    oSheet.Cells[row+3,21] := '=SUM(U4+U' + IntToStr(row+1) + ')';
+    oSheet.Range['U'+IntToStr(row+3)+':U'+IntToStr(row+3)].Interior.Color := clWebCornFlowerBlue;
 
 
     {

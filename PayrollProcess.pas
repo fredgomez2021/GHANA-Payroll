@@ -126,7 +126,7 @@ var
 
   vBonusUPH, vBonusQuality, vBonusAttendance, vBonusRetention, vBonusPAttendance : Currency;
   vSBCashAdvance, vBonusAttendanceRate : Currency;
-  vBonusOthers, vBonusTraining, vBonusFreeField1 : Currency;
+  vBonusOthers, vBonusTraining, vBonusFreeField1, vBonusProfitSharing : Currency;
 
   sRemarks : String;
 
@@ -619,6 +619,7 @@ begin
 
       vBonusTraining := 0;
       vBonusFreeField1 := 0;
+      vBonusProfitSharing := 0;
 
       vNetBasic := 0;
 
@@ -765,7 +766,8 @@ begin
         SQL := 'SELECT ISNULL(Bonus_UPH,0) AS Bonus_UPH, ISNULL(Bonus_Quality,0) AS Bonus_Quality, ' +
           'ISNULL(Bonus_Retention,0) AS Bonus_Retention, ISNULL(Bonus_Attendance,0) AS Bonus_Attendance, ' +
           'ISNULL(Bonus_PerfectAttendance,0) AS Bonus_PerfectAttendance, ISNULL(Remarks,'''') AS Remarks, ' +
-          'ISNULL(Bonus_Others,0) AS Bonus_Others, ISNULL(Bonus_Training,0) AS Bonus_Training, ISNULL(Bonus_FreeField1,0) AS Bonus_FreeField1 ';
+          'ISNULL(Bonus_Others,0) AS Bonus_Others, ISNULL(Bonus_Training,0) AS Bonus_Training, ISNULL(Bonus_FreeField1,0) AS Bonus_FreeField1, ' +
+          'ISNULL(Bonus_Profit_Sharing,0) AS Bonus_Profit_Sharing ';
         SQL := SQL + 'FROM dtaBonusesDetails ';
         SQL := SQL + 'WHERE Period1 = ' + sPeriod1 + ' ';
         SQL := SQL + 'AND Deleted = 0 ';
@@ -789,6 +791,8 @@ begin
           vBonusTraining := dsBonusesDetails.FieldByName('Bonus_Training').Value;
           vBonusFreeField1 := dsBonusesDetails.FieldByName('Bonus_FreeField1').Value;
 
+          vBonusProfitSharing := dsBonusesDetails.FieldByName('Bonus_Profit_Sharing').Value;
+
           sRemarks := dsBonusesDetails.FieldByName('Remarks').AsString;
         end;
 
@@ -797,7 +801,7 @@ begin
         // add bonuses
         // added on 2021-10-18
         vGross_Pay := vGross_Pay + (vBonusUPH + vBonusQuality + vBonusRetention +
-          vBonusAttendance + vBonusPAttendance + vBonusOthers + vBonusTraining + vBonusFreeField1);
+          vBonusAttendance + vBonusPAttendance + vBonusOthers + vBonusTraining + vBonusFreeField1 + vBonusProfitSharing);
 
         vSBCashAdvance := 0;
 
@@ -885,7 +889,7 @@ begin
 
 
         vTotalBonus := (vBonusUPH + vBonusQuality + vBonusRetention +
-          vBonusAttendance + vBonusPAttendance + vBonusOthers + vBonusTraining + vBonusFreeField1);
+          vBonusAttendance + vBonusPAttendance + vBonusOthers + vBonusTraining + vBonusFreeField1 + vBonusProfitSharing);
 
         CalculateBonusTax(
           StrToInt(ADODataSet1.FieldByName('Employee_PIN').AsString),          // Employee PIN
@@ -1081,7 +1085,7 @@ begin
             ' empStatus, empLoc, atmNumber, taxCode, nightDiff, bonusAllowed, noHoliday, ' +
             ' noTax, noPagibig, noPhilhealth, noSSS, sssNo, phicNo, pagibigNo, tin,' +
             ' Bonus_UPH, Bonus_Quality, Bonus_Attendance, Bonus_PerfectAttendance, Bonus_Retention, SB_CashAdvance, ' +
-            ' Bonus_Others, Bonus_Training, Bonus_FreeField1, Remarks, MP2_EE, MP2_ER, ' +
+            ' Bonus_Others, Bonus_Training, Bonus_FreeField1, Bonus_Profit_Sharing, Remarks, MP2_EE, MP2_ER, ' +
             ' Other_Earn1_AfterTax, Other_Earn2_AfterTax, ' +
             ' Other_Earn_Desc1_AfterTax, Other_Earn_Desc2_AfterTax, ' +
             ' Other_Ded1_AfterTax, Other_Ded2_AfterTax, Other_Ded3_AfterTax, ' +
@@ -1120,7 +1124,7 @@ begin
               ''',''' + sSSSNo + ''',''' + sPhicNo + ''',''' + sPagibigNo + ''',''' + sTIN +
               ''', ' + CurrToStr(vBonusUPH) + ',' + CurrToStr(vBonusQuality) + ',' + CurrToStr(vBonusAttendance) + ',' + CurrToStr(vBonusPAttendance) +
               ',' + CurrToStr(vBonusRetention) + ',' + CurrToStr(vSBCashAdvance) + ',' +
-              CurrToStr(vBonusOthers) + ',' + CurrToStr(vBonusTraining) + ',' + CurrToStr(vBonusFreeField1) + ',''' + sRemarks +
+              CurrToStr(vBonusOthers) + ',' + CurrToStr(vBonusTraining) + ',' + CurrToStr(vBonusFreeField1) + ',' + CurrToStr(vBonusProfitSharing) + ',''' + sRemarks +
               ''',' + CurrToStr(vMP2EmployeeShare) + ',' + CurrToStr(vMP2EmployerShare) +
 
               ',' + CurrToStr(vOther_EarnAfterTax1) +',' + CurrToStr(vOther_EarnAfterTax2) +

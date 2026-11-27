@@ -10,6 +10,7 @@ uses
   function GetIPFromHost(var HostName, IPaddr, WSAErr: string): Boolean;
 
   function ReadInitConn_Snacks(const ConnTo:string): string;
+  function ReadInitConn_ESS(const ConnTo:string): string;
 
 var
   ActiveUserId : String;
@@ -38,6 +39,8 @@ begin
   sCorrectDir := ExtractFilePath(ParamStr(0));
   SetCurrentDir(sCorrectDir);
 
+  IniFile := nil;
+
   try
     if (FileExists('AppIniFile.ini')) then
     begin
@@ -45,7 +48,7 @@ begin
       ConnTo2 := 'Conn2';
 
       strConn :=  'Provider=' + IniFile.ReadString(ConnTo2, 'Provider','') +
-             'Password =ExactSt@r2010;' +
+             'Password =sql2026*gh;' +
              'Persist Security Info=' + IniFile.ReadString(ConnTo2,'Persist Security Info','') +
              'User ID=' + IniFile.ReadString(ConnTo2,'User ID','') +
              'Initial Catalog=' + IniFile.ReadString(ConnTo2,'Initial Catalog','') +
@@ -68,6 +71,8 @@ begin
   sCorrectDir := ExtractFilePath(ParamStr(0));
   SetCurrentDir(sCorrectDir);
 
+  IniFile := nil;
+  
   try
     if (FileExists('AppIniFile.ini')) then
     begin
@@ -75,13 +80,44 @@ begin
       ConnToSnacks := 'ConnSnacks';
 
       strConn :=  'Provider=' + IniFile.ReadString(ConnToSnacks, 'Provider','') +
-             'Password =ExactSt@r2010;' +
+             'Password=sql2022*;' +
              'Persist Security Info=' + IniFile.ReadString(ConnToSnacks,'Persist Security Info','') +
              'User ID=' + IniFile.ReadString(ConnToSnacks,'User ID','') +
              'Initial Catalog=' + IniFile.ReadString(ConnToSnacks,'Initial Catalog','') +
              'Data Source=' + IniFile.ReadString(ConnToSnacks,'Data Source','');
 
-      sVersion := IniFile.ReadString(ConnToSnacks,'Version','');
+      //sVersion := IniFile.ReadString(ConnToSnacks,'Version','');
+      Result := strConn;
+
+    end;
+  finally
+    IniFile.Free;
+  end;
+end;
+
+function ReadInitConn_ESS(const ConnTo:string): string;
+var
+  IniFile : TMemIniFile;
+  ConnToESS, strConn, sCorrectDir : string;
+begin
+  sCorrectDir := ExtractFilePath(ParamStr(0));
+  SetCurrentDir(sCorrectDir);
+
+  IniFile := nil;
+  
+  try
+    if (FileExists('AppIniFile.ini')) then
+    begin
+      IniFile := TMemIniFile.Create('AppIniFile.ini');
+      ConnToESS := 'ConnESS';
+
+      strConn :=  'Provider=' + IniFile.ReadString(ConnToESS, 'Provider','') +
+             'Password=sql2022*;' +
+             'Persist Security Info=' + IniFile.ReadString(ConnToESS,'Persist Security Info','') +
+             'User ID=' + IniFile.ReadString(ConnToESS,'User ID','') +
+             'Initial Catalog=' + IniFile.ReadString(ConnToESS,'Initial Catalog','') +
+             'Data Source=' + IniFile.ReadString(ConnToESS,'Data Source','');
+
       Result := strConn;
 
     end;

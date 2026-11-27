@@ -477,18 +477,14 @@ begin
   begin
     ADODataSet1.CommandText := 'SELECT * ' +
       'FROM dtaEmployees (nolock) ' +
-      'WHERE Emp_status = ''ACTIVE'' '+
-  //  'AND (Employee_PIN = 714 OR employee_pIN = 414) '+
-  //    'AND employee_pin = 607 ' +
-      'AND ProcessIncluded = 1 ' +
+      'WHERE ProcessIncluded = 1 ' +
       'AND Employee_PIN NOT IN (SELECT Employee_PIN FROM dtaPayrollProcess WHERE Period1=' + sPeriod1 + ') ' +
       'ORDER BY EMPLOYEE_NAME';
   end
   else
   begin
-    ADODataSet1.CommandText := 'SELECT * FROM dtaEmployees (nolock) WHERE Emp_status = ''ACTIVE'' '+
-      'AND ProcessIncluded = 1 ' +
-//      'AND employee_pin = 2330200 ' +
+    ADODataSet1.CommandText := 'SELECT * FROM dtaEmployees (nolock) WHERE ProcessIncluded = 1 ' +
+//      'AND employee_pin = 2330563 ' +
 //      'AND employee_pin = 2330755 ' +
       'ORDER BY EMPLOYEE_NAME';
   end;
@@ -759,7 +755,7 @@ begin
         // add 4th other earnings before tax
         vGross_Pay := vGross_Pay + vOther_Earn4;
 
-        vGross_Pay := vGross_Pay + ( vOther_Ded1 + vOther_Ded2);
+        vGross_Pay := vGross_Pay + ( vOther_Ded1 + vOther_Ded2 + vOther_Ded3);
         //vGross_Pay := vGross_Pay + ( vOther_Ded1 + vOther_Ded2 + vOther_Ded3 );
 
         // deduct from basic pay to get net basic and get sss ee/er and tier 1 ee/er
@@ -769,7 +765,8 @@ begin
         SQL := 'SELECT ISNULL(Bonus_UPH,0) AS Bonus_UPH, ISNULL(Bonus_Quality,0) AS Bonus_Quality, ' +
           'ISNULL(Bonus_Retention,0) AS Bonus_Retention, ISNULL(Bonus_Attendance,0) AS Bonus_Attendance, ' +
           'ISNULL(Bonus_PerfectAttendance,0) AS Bonus_PerfectAttendance, ISNULL(Remarks,'''') AS Remarks, ' +
-          'ISNULL(Bonus_Others,0) AS Bonus_Others, ISNULL(Bonus_Training,0) AS Bonus_Training, ISNULL(Bonus_FreeField1,0) AS Bonus_FreeField1 ';
+          'ISNULL(Bonus_Others,0) AS Bonus_Others, ISNULL(Bonus_Training,0) AS Bonus_Training, ISNULL(Bonus_FreeField1,0) AS Bonus_FreeField1, ' +
+          'ISNULL(Bonus_Profit_Sharing,0) AS Bonus_Profit_Sharing ';
         SQL := SQL + 'FROM dtaBonusesDetails ';
         SQL := SQL + 'WHERE Period1 = ' + sPeriod1 + ' ';
         SQL := SQL + 'AND Deleted = 0 ';
@@ -873,7 +870,7 @@ begin
         end
         else
         begin
-          vSSS_EE := vNetBasic * 0.055;
+          vSSS_EE := (vNetBasic * 0.055);
           vSSS_ER := vNetBasic * 0.13;
         end;
 
@@ -986,7 +983,7 @@ begin
         vNet_Pay := (vGross_Pay + vOther_EarnAfterTax1 + vOther_EarnAfterTax2) - vTotal_Ded;
 
         // add vOther_Ded3 (after tax)
-        vNet_Pay := vNet_Pay + vOther_Ded3;
+        //vNet_Pay := vNet_Pay + vOther_Ded3;
 
         //get project code - 05/28/08
         sProj := getProjectCode(ADODataSet1.FieldByName('primary_task_id').AsString);

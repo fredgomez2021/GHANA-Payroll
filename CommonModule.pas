@@ -80,7 +80,7 @@ begin
       ConnToSnacks := 'ConnSnacks';
 
       strConn :=  'Provider=' + IniFile.ReadString(ConnToSnacks, 'Provider','') +
-             'Password=sql2022*;' +
+             'Password=sql2026*gh;' +
              'Persist Security Info=' + IniFile.ReadString(ConnToSnacks,'Persist Security Info','') +
              'User ID=' + IniFile.ReadString(ConnToSnacks,'User ID','') +
              'Initial Catalog=' + IniFile.ReadString(ConnToSnacks,'Initial Catalog','') +
@@ -112,7 +112,7 @@ begin
       ConnToESS := 'ConnESS';
 
       strConn :=  'Provider=' + IniFile.ReadString(ConnToESS, 'Provider','') +
-             'Password=sql2022*;' +
+             'Password=sql2026*gh;' +
              'Persist Security Info=' + IniFile.ReadString(ConnToESS,'Persist Security Info','') +
              'User ID=' + IniFile.ReadString(ConnToESS,'User ID','') +
              'Initial Catalog=' + IniFile.ReadString(ConnToESS,'Initial Catalog','') +
